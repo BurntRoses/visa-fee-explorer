@@ -1,0 +1,12 @@
+{
+  "url": "https://burntroses.github.io/visa-fee-explorer/r13-preview/",
+  "sha256": "da6734132c6e34f41b6d3a6dda1373de023e8943ef87a9f9b88b9e750f15e017",
+  "checks": {
+    "preview document": true,
+    "strict default": true,
+    "active artifact": true,
+    "audit denominator": true,
+    "new overseas issuance evidence": true,
+    "page errors": true
+  }
+}
