@@ -1,0 +1,27 @@
+[
+  {
+    "file": "au-temp-graduate.xlsx",
+    "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/78b65fc4-5508-4279-94a8-ee0f723694ba/download/bp0016l-temporary-graduate-visas-lodged-report-locked-at-2026-10-31.xlsx",
+    "sha256": "1d352be35f5aece4ea36eb535c7ae40af33056fbb8807dc4e39622259d9c1b4c"
+  },
+  {
+    "file": "au-skilled-index.html",
+    "url": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/work",
+    "sha256": "80f6b3b6e5f914df1d2a0972ff38d2cd83a735465665c4fd8e2c20a3df7b42ed"
+  },
+  {
+    "file": "au-migration.html",
+    "url": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/live/migration-program",
+    "sha256": "2b35b47a03faa4e900deda47b242b89c806bab99c08bd52b64239c20b7e622cb"
+  },
+  {
+    "file": "th-mutual.html",
+    "url": "https://www.mfa.gov.cn/wjbzhd/202401/t20240128_11234161.shtml",
+    "sha256": "5f8c855fd9cba91d4f00dcebe1db418b74fe149d04824fe3dc3dfb20d7de8754"
+  },
+  {
+    "file": "us-tariff2012.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2012-03-29/pdf/2012-7569.pdf",
+    "sha256": "49f3fa1ff00c8197a67dda5e4740d7db5b7b474c9030a6b8bc2bce7d48eefeaf"
+  }
+]

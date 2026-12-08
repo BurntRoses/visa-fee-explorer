@@ -1,0 +1,695 @@
+﻿receiver,effective,section,raw_class,previous_label,amount,currency,source,locator
+GBR,2024-04-10,Visas and applications made outside the UK,Visa  for the purpose of joining a ship or aircraft as a member of the crew of that ship or aircraft,£64,64.0,GBP,uk_fees_apr2024,table 1 row 10
+GBR,2024-04-10,Visas and applications made outside the UK,Single-entry visa to replace a Biometric Residence Permit (BRP),£154,154.0,GBP,uk_fees_apr2024,table 1 row 11
+GBR,2024-04-10,Visas and applications made outside the UK,Certificate of Entitlement to Right of Abode (outside the UK),£388,550.0,GBP,uk_fees_apr2024,table 1 row 12
+GBR,2024-04-10,Visas and applications made outside the UK,Transfer of Conditions (Vignette Transfer) application made overseas,£154,154.0,GBP,uk_fees_apr2024,table 1 row 13
+GBR,2024-04-10,Visas and applications made outside the UK,Other visa,£637,637.0,GBP,uk_fees_apr2024,table 1 row 14
+GBR,2024-04-10,Visas and applications made outside the UK,Hong Kong British National (Overseas) for 30 months – main applicant and dependants,£180,180.0,GBP,uk_fees_apr2024,table 1 row 15
+GBR,2024-04-10,Visas and applications made outside the UK,Hong Kong British National (Overseas) for 5 years – main applicant and dependants,£250,250.0,GBP,uk_fees_apr2024,table 1 row 16
+GBR,2024-04-10,Visas and applications made outside the UK,Route to Settlement,"£1,846",1846.0,GBP,uk_fees_apr2024,table 1 row 17
+GBR,2024-04-10,Visas and applications made outside the UK,Route to Settlement – other dependant relative,"£3,250",3250.0,GBP,uk_fees_apr2024,table 1 row 18
+GBR,2024-04-10,Visas and applications made outside the UK,Route to Settlement – refugee dependant relative,£404,404.0,GBP,uk_fees_apr2024,table 1 row 19
+GBR,2024-04-10,Visas and applications made outside the UK,Visit visa – short up to 6 months,£115,115.0,GBP,uk_fees_apr2024,table 1 row 2
+GBR,2024-04-10,Visas and applications made outside the UK,Indefinite leave to enter the UK as the dependant of an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£2,885",2885.0,GBP,uk_fees_apr2024,table 1 row 20
+GBR,2024-04-10,Visas and applications made outside the UK,Indefinite leave to enter the UK as an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£2,885",2885.0,GBP,uk_fees_apr2024,table 1 row 21
+GBR,2024-04-10,Visas and applications made outside the UK,Call out/ out of hours fee (per hour/part hour) – service of consular officers,£142,142.0,GBP,uk_fees_apr2024,table 1 row 22
+GBR,2024-04-10,Visas and applications made outside the UK,"Receiving, preparing and forwarding documents – consular functions",£141,141.0,GBP,uk_fees_apr2024,table 1 row 23
+GBR,2024-04-10,Visas and applications made outside the UK,Administrative review,£80,80.0,GBP,uk_fees_apr2024,table 1 row 24
+GBR,2024-04-10,Visas and applications made outside the UK,Electronic travel authorisation (ETA),£10,10.0,GBP,uk_fees_apr2024,table 1 row 25
+GBR,2024-04-10,Visas and applications made outside the UK,Indefinite leave to enter the UK as a victim of domestic abuse and dependant children under Appendix Victim of Domestic Abuse to the Immigration Rules,"£2,885",2885.0,GBP,uk_fees_apr2024,table 1 row 26
+GBR,2024-04-10,Visas and applications made outside the UK,Visit visa – long up to 2 years [footnote 1],£400,432.0,GBP,uk_fees_apr2024,table 1 row 3
+GBR,2024-04-10,Visas and applications made outside the UK,Visit visa – long up to 5 years,£771,771.0,GBP,uk_fees_apr2024,table 1 row 4
+GBR,2024-04-10,Visas and applications made outside the UK,Visit visa – long up to 10 years,£963,963.0,GBP,uk_fees_apr2024,table 1 row 5
+GBR,2024-04-10,Visas and applications made outside the UK,Visiting academic – more than 6 months but no more than 12 months,£200,200.0,GBP,uk_fees_apr2024,table 1 row 6
+GBR,2024-04-10,Visas and applications made outside the UK,Private medical treatment visa – more than 6 months but not more than 11 months,£200,200.0,GBP,uk_fees_apr2024,table 1 row 7
+GBR,2024-04-10,Visas and applications made outside the UK,Transit visa  (direct airside transit),£35,35.0,GBP,uk_fees_apr2024,table 1 row 8
+GBR,2024-04-10,Visas and applications made outside the UK,Transit visit visa (landside transit),£64,64.0,GBP,uk_fees_apr2024,table 1 row 9
+GBR,2024-04-10,Nationality,Renunciation of nationality,£372,450.0,GBP,uk_fees_apr2024,table 10 row 10
+GBR,2024-04-10,Nationality,Certificate of Entitlement Nationality Right of Abode (In the UK),£372,550.0,GBP,uk_fees_apr2024,table 10 row 11
+GBR,2024-04-10,Nationality,Nationality review,£372,450.0,GBP,uk_fees_apr2024,table 10 row 12
+GBR,2024-04-10,Nationality,Status Letter (Nationality),£250,429.0,GBP,uk_fees_apr2024,table 10 row 13
+GBR,2024-04-10,Nationality,Non-acquisition Letter (Nationality),£250,429.0,GBP,uk_fees_apr2024,table 10 row 14
+GBR,2024-04-10,Nationality,Nationality correction to certificate,£250,400.0,GBP,uk_fees_apr2024,table 10 row 15
+GBR,2024-04-10,Nationality,"Nationality – supply of a certified copy of a notice, certificate, order or declaration",£250,400.0,GBP,uk_fees_apr2024,table 10 row 16
+GBR,2024-04-10,Nationality,Nationality reissued Certificate,£250,400.0,GBP,uk_fees_apr2024,table 10 row 17
+GBR,2024-04-10,Nationality,Naturalisation (British citizenship) [footnote 4],"£1,500",1500.0,GBP,uk_fees_apr2024,table 10 row 2
+GBR,2024-04-10,Nationality,Naturalisation British overseas territory citizens,"£1,000",1000.0,GBP,uk_fees_apr2024,table 10 row 3
+GBR,2024-04-10,Nationality,Nationality registration as a British citizen – adult [footnote 4],"£1,351",1351.0,GBP,uk_fees_apr2024,table 10 row 4
+GBR,2024-04-10,Nationality,Nationality registration as a British citizen – child [footnote 5],"£1,214",1214.0,GBP,uk_fees_apr2024,table 10 row 5
+GBR,2024-04-10,Nationality,The arrangement of a citizenship ceremony (including the administration of a citizenship oath and pledge at the ceremony).,£80,130.0,GBP,uk_fees_apr2024,table 10 row 6
+GBR,2024-04-10,Nationality,"The administration of a citizenship oath, or oath and pledge where the oath, or oath and pledge, are not administered at a citizenship ceremony or by a justice of the peace.",£5,5.0,GBP,uk_fees_apr2024,table 10 row 7
+GBR,2024-04-10,Nationality,"Nationality registration – British overseas territory citizen, British overseas citizens, British Subjects, British protected persons – adult",£901,901.0,GBP,uk_fees_apr2024,table 10 row 8
+GBR,2024-04-10,Nationality,"Nationality registration – British overseas territory citizen, British overseas citizens, British Subjects, British protected persons – child",£810,810.0,GBP,uk_fees_apr2024,table 10 row 9
+GBR,2024-04-10,Sponsorship,Temporary Worker sponsor licence,£536,536.0,GBP,uk_fees_apr2024,table 11 row 10
+GBR,2024-04-10,Sponsorship,Worker and Temporary Worker sponsor licence (large sponsor),"£1,476",1476.0,GBP,uk_fees_apr2024,table 11 row 11
+GBR,2024-04-10,Sponsorship,Worker and Student sponsor licence (large sponsor),"£1,476",1476.0,GBP,uk_fees_apr2024,table 11 row 12
+GBR,2024-04-10,Sponsorship,"Worker, Temporary Worker and Student sponsor licence  (large sponsor)","£1,476",1476.0,GBP,uk_fees_apr2024,table 11 row 13
+GBR,2024-04-10,Sponsorship,Temporary Worker and Student sponsor licence,£536,536.0,GBP,uk_fees_apr2024,table 11 row 14
+GBR,2024-04-10,Sponsorship,"Worker sponsor licence (large sponsor), where sponsor currently holds a Temporary Worker and/or Student Sponsor Licence",£940,940.0,GBP,uk_fees_apr2024,table 11 row 15
+GBR,2024-04-10,Sponsorship,Endorsement fee for a Scale-up sponsor licence under Endorsing Body Pathway (payable to the endorsing body) excluding VAT,"£1,500",1500.0,GBP,uk_fees_apr2024,table 11 row 16
+GBR,2024-04-10,Sponsorship,Student sponsor basic compliance assessment,£536,536.0,GBP,uk_fees_apr2024,table 11 row 17
+GBR,2024-04-10,Sponsorship,Sponsor action plan,"£1,476",1476.0,GBP,uk_fees_apr2024,table 11 row 18
+GBR,2024-04-10,Sponsorship,"Certificate of Sponsorship (CoS):  Skilled Worker, T2 Minister of Religion, Global Business Mobility – Senior or Specialist Worker",£239,239.0,GBP,uk_fees_apr2024,table 11 row 19
+GBR,2024-04-10,Sponsorship,Premium Sponsor Service (12 months) Worker sponsor and Temporary worker sponsor – large sponsors,"£25,000",25000.0,GBP,uk_fees_apr2024,table 11 row 2
+GBR,2024-04-10,Sponsorship,"Certificate of Sponsorship (CoS) – Temporary Worker including Global Business Mobility – Graduate Trainee, UK Expansion Worker, Service Supplier and Secondment Worker route, and Scale-up route",£25,25.0,GBP,uk_fees_apr2024,table 11 row 20
+GBR,2024-04-10,Sponsorship,Certificate of Sponsorship (CoS) for International Sportsperson route – Over 12 Months,£239,239.0,GBP,uk_fees_apr2024,table 11 row 21
+GBR,2024-04-10,Sponsorship,Certificate of Sponsorship (CoS) for International Sportsperson route – Up to 12 months or less,£25,25.0,GBP,uk_fees_apr2024,table 11 row 22
+GBR,2024-04-10,Sponsorship,"Confirmation of Acceptance for Study (CAS) for student, child student",£25,25.0,GBP,uk_fees_apr2024,table 11 row 23
+GBR,2024-04-10,Sponsorship,Premium Sponsor Service (12 months) Worker sponsor and Temporary worker sponsor – small sponsors,"£8,000",8000.0,GBP,uk_fees_apr2024,table 11 row 3
+GBR,2024-04-10,Sponsorship,Premium Sponsor Service (12 months) Student sponsors,"£8,000",8000.0,GBP,uk_fees_apr2024,table 11 row 4
+GBR,2024-04-10,Sponsorship,The expedited processing of a sponsorship management request made by a Worker sponsor or Temporary worker sponsor,£200,200.0,GBP,uk_fees_apr2024,table 11 row 5
+GBR,2024-04-10,Sponsorship,Priority service for expedited processing of sponsor licence applications,£500,500.0,GBP,uk_fees_apr2024,table 11 row 6
+GBR,2024-04-10,Sponsorship,Worker sponsor licence (large sponsor ),"£1,476",1476.0,GBP,uk_fees_apr2024,table 11 row 7
+GBR,2024-04-10,Sponsorship,Worker sponsor licence (small sponsor),£536,536.0,GBP,uk_fees_apr2024,table 11 row 8
+GBR,2024-04-10,Sponsorship,Student sponsor licence,£536,536.0,GBP,uk_fees_apr2024,table 11 row 9
+GBR,2024-04-10,Work – applications made outside the UK,Tier 1 (Exceptional Talent) – dependants only,£716,716.0,GBP,uk_fees_apr2024,table 2 row 10
+GBR,2024-04-10,Work – applications made outside the UK,Tier 1 (Entrepreneur) – dependants only,"£1,191",1191.0,GBP,uk_fees_apr2024,table 2 row 11
+GBR,2024-04-10,Work – applications made outside the UK,Tier 1 (Investor) – main applicant and dependants,"£1,884",1884.0,GBP,uk_fees_apr2024,table 2 row 12
+GBR,2024-04-10,Work – applications made outside the UK,"Skilled worker, where a certificate of sponsorship has been issued for 3 years or less – main applicant and dependants",£719,719.0,GBP,uk_fees_apr2024,table 2 row 13
+GBR,2024-04-10,Work – applications made outside the UK,"Skilled Worker, where a certificate of sponsorship has been issued for over  3 years – main applicant and dependants","£1,420",1420.0,GBP,uk_fees_apr2024,table 2 row 14
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - shortage occupation where a certificate of sponsorship has been issued for three years or less - main applicant and dependants for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 2 row 15
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued for three years or less - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 2 row 16
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - shortage occupation where a certificate of sponsorship has been issued for over three years - main applicant and dependants for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,"£1,084",1084.0,GBP,uk_fees_apr2024,table 2 row 17
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued for over three years - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,"£1,084",1084.0,GBP,uk_fees_apr2024,table 2 row 18
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued for 3 years or less [footnote 2] –  main applicant and dependants,£284,284.0,GBP,uk_fees_apr2024,table 2 row 19
+GBR,2024-04-10,Work – applications made outside the UK,Innovator Founder – main applicant and dependants,"£1,191",1191.0,GBP,uk_fees_apr2024,table 2 row 2
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued for over 3 years [footnote 2] –  main applicant and dependants,£551,551.0,GBP,uk_fees_apr2024,table 2 row 20
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - shortage occupation - Health and Care Visa - where a certificate of sponsorship has been issued for three years or less - main applicant and dependants for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,£284,284.0,GBP,uk_fees_apr2024,table 2 row 21
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued for three years or less - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,£284,284.0,GBP,uk_fees_apr2024,table 2 row 22
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - shortage occupation - Health and Care Visa - where a certificate of sponsorship has been issued for over three years - main applicant and dependants for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 2 row 23
+GBR,2024-04-10,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued for over three years - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 2 row 24
+GBR,2024-04-10,Work – applications made outside the UK,T2 Minister of Religion – main applicant and dependants,£719,719.0,GBP,uk_fees_apr2024,table 2 row 25
+GBR,2024-04-10,Work – applications made outside the UK,International Sportsperson where a certificate of sponsorship has been issued for 12 months or less – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 2 row 26
+GBR,2024-04-10,Work – applications made outside the UK,International Sportsperson where a certificate of sponsorship has been issued for over 12 months – main applicant and dependants,£719,719.0,GBP,uk_fees_apr2024,table 2 row 27
+GBR,2024-04-10,Work – applications made outside the UK,"Temporary Work – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement, Government Authorised Exchange and Youth Mobility Scheme – main applicant and dependants",£298,298.0,GBP,uk_fees_apr2024,table 2 row 28
+GBR,2024-04-10,Work – applications made outside the UK,Representative of an overseas business – main applicant and dependants,£719,719.0,GBP,uk_fees_apr2024,table 2 row 29
+GBR,2024-04-10,Work – applications made outside the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_apr2024,table 2 row 3
+GBR,2024-04-10,Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker – up to 3 years – main applicant and dependants,£719,719.0,GBP,uk_fees_apr2024,table 2 row 30
+GBR,2024-04-10,Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years – main applicant and dependants,"£1,420",1420.0,GBP,uk_fees_apr2024,table 2 row 31
+GBR,2024-04-10,Work – applications made outside the UK,Global Business Mobility – Graduate Trainee – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 2 row 32
+GBR,2024-04-10,Work – applications made outside the UK,Global Business Mobility – Service Supplier – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 2 row 33
+GBR,2024-04-10,Work – applications made outside the UK,Global Business Mobility – UK Expansion Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 2 row 34
+GBR,2024-04-10,Work – applications made outside the UK,Global Business Mobility – Secondment Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 2 row 35
+GBR,2024-04-10,Work – applications made outside the UK,Scale-up – main applicant and dependants,£822,822.0,GBP,uk_fees_apr2024,table 2 row 36
+GBR,2024-04-10,Work – applications made outside the UK,High Potential Individual – main applicant and dependants,£822,822.0,GBP,uk_fees_apr2024,table 2 row 37
+GBR,2024-04-10,Work – applications made outside the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,n/a,500.0,GBP,uk_fees_apr2024,table 2 row 4
+GBR,2024-04-10,Work – applications made outside the UK,Start-up – main applicant and dependants,£435,435.0,GBP,uk_fees_apr2024,table 2 row 5
+GBR,2024-04-10,Work – applications made outside the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£524,524.0,GBP,uk_fees_apr2024,table 2 row 6
+GBR,2024-04-10,Work – applications made outside the UK,Global Talent – main applicant – where Approval Letter is required,£192,192.0,GBP,uk_fees_apr2024,table 2 row 7
+GBR,2024-04-10,Work – applications made outside the UK,Global Talent – main applicant – where Approval Letter is not required,£716,716.0,GBP,uk_fees_apr2024,table 2 row 8
+GBR,2024-04-10,Work – applications made outside the UK,Global Talent – dependants only,£716,716.0,GBP,uk_fees_apr2024,table 2 row 9
+GBR,2024-04-10,Study – applications made outside the UK,Student – main applicant and dependants,£490,490.0,GBP,uk_fees_apr2024,table 3 row 2
+GBR,2024-04-10,Study – applications made outside the UK,Child Student,£490,490.0,GBP,uk_fees_apr2024,table 3 row 3
+GBR,2024-04-10,Study – applications made outside the UK,Short term student studying English language for more than 6 months but not more than 11 months,£200,200.0,GBP,uk_fees_apr2024,table 3 row 4
+GBR,2024-04-10,Optional premium services outside the UK,Priority Visa service – Settlement,£500,500.0,GBP,uk_fees_apr2024,table 4 row 2
+GBR,2024-04-10,Optional premium services outside the UK,Priority Visa service – Non-Settlement,£500,500.0,GBP,uk_fees_apr2024,table 4 row 3
+GBR,2024-04-10,Optional premium services outside the UK,Super Priority Visa service,"£1,000",1000.0,GBP,uk_fees_apr2024,table 4 row 4
+GBR,2024-04-10,Optional premium services outside the UK,User Pays Visa Application service,£76.50,76.5,GBP,uk_fees_apr2024,table 4 row 5
+GBR,2024-04-10,Optional premium services outside the UK,The provision of an immigration officer to provide any premium service relating to entry into or transit through the United Kingdom (per hour per officer),£77.40,77.4,GBP,uk_fees_apr2024,table 4 row 6
+GBR,2024-04-10,Optional premium services outside the UK,International Contact Centre – Email Service (per query),£2.74,2.74,GBP,uk_fees_apr2024,table 4 row 7
+GBR,2024-04-10,Optional premium services outside the UK,International Contact Centre – Telephone Helpline (per minute),£0.69,0.69,GBP,uk_fees_apr2024,table 4 row 8
+GBR,2024-04-10,Optional premium services in the UK,"Premium status checks, advice or training – Higher Executive Officer (inside office hours) (per minute) [footnote 3]",£0.97,0.97,GBP,uk_fees_apr2024,table 5 row 10
+GBR,2024-04-10,Optional premium services in the UK,"Premium status checks, advice or training – Higher Executive Officer (outside office hours) (per minute) [footnote 3]",£1.23,1.23,GBP,uk_fees_apr2024,table 5 row 11
+GBR,2024-04-10,Optional premium services in the UK,Super Priority service,"£1,000",1000.0,GBP,uk_fees_apr2024,table 5 row 2
+GBR,2024-04-10,Optional premium services in the UK,Expedited processing – Priority service,£500,500.0,GBP,uk_fees_apr2024,table 5 row 3
+GBR,2024-04-10,Optional premium services in the UK,On-Demand service (Mobile Biometric Enrolment) (per hour per representative of the contractor providing the service),£650,650.0,GBP,uk_fees_apr2024,table 5 row 4
+GBR,2024-04-10,Optional premium services in the UK,"The provision of an immigration officer to deliver any premium service, to a Government Department, relating to entry into or transit through the United Kingdom",£57.33,57.33,GBP,uk_fees_apr2024,table 5 row 5
+GBR,2024-04-10,Optional premium services in the UK,"The provision of an immigration officer to deliver any premium service, relating to entry into or transit through the United Kingdom (per hour per officer)",£77.40,77.4,GBP,uk_fees_apr2024,table 5 row 6
+GBR,2024-04-10,Optional premium services in the UK,Premium status checks and advice – Administrative Officer  (per minute) [footnote 3],£0.80,0.8,GBP,uk_fees_apr2024,table 5 row 7
+GBR,2024-04-10,Optional premium services in the UK,"Premium status checks, advice or training – Executive Officer (inside office hours) (per minute) [footnote 3]",£0.88,0.88,GBP,uk_fees_apr2024,table 5 row 8
+GBR,2024-04-10,Optional premium services in the UK,"Premium status checks, advice or training – Executive Officer (outside office hours) (per minute) [footnote 3]",£1.10,1.1,GBP,uk_fees_apr2024,table 5 row 9
+GBR,2024-04-10,Premium services at the border,Registered Traveller (Adult) – Yearly Subscription  (per year),£50,50.0,GBP,uk_fees_apr2024,table 6 row 2
+GBR,2024-04-10,Premium services at the border,Registered Traveller (Child) – Yearly Subscription  (per year),£24,24.0,GBP,uk_fees_apr2024,table 6 row 3
+GBR,2024-04-10,Premium services at the border,Registered Traveller – Registration of New Documents,£20,20.0,GBP,uk_fees_apr2024,table 6 row 4
+GBR,2024-04-10,Premium services at the border,Fast Track – Heathrow,£5.20,5.2,GBP,uk_fees_apr2024,table 6 row 5
+GBR,2024-04-10,Premium services at the border,Fast Track – Other ports of entry,£3.00,3.0,GBP,uk_fees_apr2024,table 6 row 6
+GBR,2024-04-10,Work – applications made in the UK,Graduate Route   – main applicant and dependants,£822,822.0,GBP,uk_fees_apr2024,table 7 row 10
+GBR,2024-04-10,Work – applications made in the UK,Tier 1 (Exceptional Talent) – dependants only,£716,716.0,GBP,uk_fees_apr2024,table 7 row 11
+GBR,2024-04-10,Work – applications made in the UK,Tier 1 (Entrepreneur) – main applicant and dependants,"£1,486",1486.0,GBP,uk_fees_apr2024,table 7 row 12
+GBR,2024-04-10,Work – applications made in the UK,Tier 1 (Investor) – main applicant and dependants,"£1,884",1884.0,GBP,uk_fees_apr2024,table 7 row 13
+GBR,2024-04-10,Work – applications made in the UK,"Skilled Worker, where a certificate of sponsorship has been issued for 3 years or less – main applicant and dependants",£827,827.0,GBP,uk_fees_apr2024,table 7 row 14
+GBR,2024-04-10,Work – applications made in the UK,"Skilled Worker,  where a certificate of sponsorship has been issued for over 3 years  – main applicant and dependants","£1,500",1636.0,GBP,uk_fees_apr2024,table 7 row 15
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - shortage occupation where a certificate of sponsorship has been issued for three years or less - main applicant and dependants for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 7 row 16
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued for three years or less - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 7 row 17
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - shortage occupation where a certificate of sponsorship has been issued for over three years - main applicant and dependants for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,"£1,084",1084.0,GBP,uk_fees_apr2024,table 7 row 18
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued for over three years - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,"£1,084",1084.0,GBP,uk_fees_apr2024,table 7 row 19
+GBR,2024-04-10,Work – applications made in the UK,Innovator Founder – main applicant and dependants,"£1,486",1486.0,GBP,uk_fees_apr2024,table 7 row 2
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued for 3 years or less [footnote 2] – main applicant and dependants,£284,284.0,GBP,uk_fees_apr2024,table 7 row 20
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued for over 3 years [footnote 2] – main applicant and dependants,£551,551.0,GBP,uk_fees_apr2024,table 7 row 21
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - shortage occupation - Health and Care Visa - where a certificate of sponsorship has been issued for three years or less - main applicant and dependants  for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,£284,284.0,GBP,uk_fees_apr2024,table 7 row 22
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List- Health and Care Visa - where a certificate of sponsorship has been issued for three years or less - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,£284,284.0,GBP,uk_fees_apr2024,table 7 row 23
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - shortage occupation - Health and Care Visa - where a certificate of sponsorship has been issued for over three years - main applicant and dependants  for the applications made until 3 July 2024 with a Certificate of Sponsorship issued before 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 7 row 24
+GBR,2024-04-10,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued for over three years - main applicant and dependants for the applications made with a Certificate of Sponsorship issued on or after 4 April 2024,£551,551.0,GBP,uk_fees_apr2024,table 7 row 25
+GBR,2024-04-10,Work – applications made in the UK,T2 Minister of Religion – main applicant and dependants,£827,827.0,GBP,uk_fees_apr2024,table 7 row 26
+GBR,2024-04-10,Work – applications made in the UK,International Sportsperson where a certificate of sponsorship has been issued for 12 months or less – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 7 row 27
+GBR,2024-04-10,Work – applications made in the UK,International Sportsperson where a certificate of sponsorship has been issued for over 12 months – main applicant and dependants,£827,827.0,GBP,uk_fees_apr2024,table 7 row 28
+GBR,2024-04-10,Work – applications made in the UK,"Temporary Worker – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement Worker, Government Authorised Exchange Worker and Youth Mobility Scheme – main applicant and dependants",£298,298.0,GBP,uk_fees_apr2024,table 7 row 29
+GBR,2024-04-10,Work – applications made in the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_apr2024,table 7 row 3
+GBR,2024-04-10,Work – applications made in the UK,Representative of an overseas business – main applicant and dependants,£827,827.0,GBP,uk_fees_apr2024,table 7 row 30
+GBR,2024-04-10,Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker – up to 3 years – main applicant and dependants,£827,827.0,GBP,uk_fees_apr2024,table 7 row 31
+GBR,2024-04-10,Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years – main applicant and dependants,"£1,500",1636.0,GBP,uk_fees_apr2024,table 7 row 32
+GBR,2024-04-10,Work – applications made in the UK,Global Business Mobility – Graduate Trainee – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 7 row 33
+GBR,2024-04-10,Work – applications made in the UK,Global Business Mobility – Service Supplier – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 7 row 34
+GBR,2024-04-10,Work – applications made in the UK,Global Business Mobility – UK Expansion Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 7 row 35
+GBR,2024-04-10,Work – applications made in the UK,Global Business Mobility – Secondment Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_apr2024,table 7 row 36
+GBR,2024-04-10,Work – applications made in the UK,Scale-up – main applicant and dependants,£822,822.0,GBP,uk_fees_apr2024,table 7 row 37
+GBR,2024-04-10,Work – applications made in the UK,High Potential Individual – main applicant and dependants,£822,822.0,GBP,uk_fees_apr2024,table 7 row 38
+GBR,2024-04-10,Work – applications made in the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,n/a,500.0,GBP,uk_fees_apr2024,table 7 row 4
+GBR,2024-04-10,Work – applications made in the UK,Start-up – main applicant and dependants,£584,584.0,GBP,uk_fees_apr2024,table 7 row 5
+GBR,2024-04-10,Work – applications made in the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£524,524.0,GBP,uk_fees_apr2024,table 7 row 6
+GBR,2024-04-10,Work – applications made in the UK,Global Talent – main applicant – where Approval Letter is required,£192,192.0,GBP,uk_fees_apr2024,table 7 row 7
+GBR,2024-04-10,Work – applications made in the UK,Global Talent – main applicant – where Approval Letter is not required,£716,716.0,GBP,uk_fees_apr2024,table 7 row 8
+GBR,2024-04-10,Work – applications made in the UK,Global Talent – dependants only,£716,716.0,GBP,uk_fees_apr2024,table 7 row 9
+GBR,2024-04-10,Study – applications made in the UK,Student – main applicant and dependants,£490,490.0,GBP,uk_fees_apr2024,table 8 row 2
+GBR,2024-04-10,Study – applications made in the UK,Child student,£490,490.0,GBP,uk_fees_apr2024,table 8 row 3
+GBR,2024-04-10,Other applications made in the UK,"Replacement Biometric Residence Permit which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_apr2024,table 9 row 10
+GBR,2024-04-10,Other applications made in the UK,Travel Document – Certificate of travel – adult,£280,280.0,GBP,uk_fees_apr2024,table 9 row 11
+GBR,2024-04-10,Other applications made in the UK,Travel Document – Certificate of travel – child,£141,141.0,GBP,uk_fees_apr2024,table 9 row 12
+GBR,2024-04-10,Other applications made in the UK,Travel Document – Convention travel document – adult,£82,82.0,GBP,uk_fees_apr2024,table 9 row 13
+GBR,2024-04-10,Other applications made in the UK,Travel Document – Convention travel document – child,£53,53.0,GBP,uk_fees_apr2024,table 9 row 14
+GBR,2024-04-10,Other applications made in the UK,Administrative Review,£80,80.0,GBP,uk_fees_apr2024,table 9 row 15
+GBR,2024-04-10,Other applications made in the UK,Life in the UK test,£50,50.0,GBP,uk_fees_apr2024,table 9 row 16
+GBR,2024-04-10,Other applications made in the UK,Visitor Extension – main applicant and dependants,"£1,000",1000.0,GBP,uk_fees_apr2024,table 9 row 2
+GBR,2024-04-10,Other applications made in the UK,Leave to enter for persons in the UK who are liable to immigration detention,"£1,048",1048.0,GBP,uk_fees_apr2024,table 9 row 3
+GBR,2024-04-10,Other applications made in the UK,Leave to remain– Other,"£1,048",1048.0,GBP,uk_fees_apr2024,table 9 row 4
+GBR,2024-04-10,Other applications made in the UK,Hong Kong British National (In-country) for 30 months – main applicant and dependants,£180,180.0,GBP,uk_fees_apr2024,table 9 row 5
+GBR,2024-04-10,Other applications made in the UK,Hong Kong British National (In-country) for 5 years – main applicant and dependants,£250,250.0,GBP,uk_fees_apr2024,table 9 row 6
+GBR,2024-04-10,Other applications made in the UK,Processing an application which is subsequently rejected as invalid,£25,25.0,GBP,uk_fees_apr2024,table 9 row 7
+GBR,2024-04-10,Other applications made in the UK,Indefinite leave to remain – main applicants and dependants,"£2,885",2885.0,GBP,uk_fees_apr2024,table 9 row 8
+GBR,2024-04-10,Other applications made in the UK,"Replacement Biometric Residence Card (issued under the EU Settlement Scheme) which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_apr2024,table 9 row 9
+GBR,2024-10-24,Visas and applications made outside the UK,Visa  for the purpose of joining a ship or aircraft as a member of the crew of that ship or aircraft,£64,64.0,GBP,uk_fees_oct2024,table 1 row 10
+GBR,2024-10-24,Visas and applications made outside the UK,Single-entry visa to replace a Biometric Residence Permit (BRP),£154,154.0,GBP,uk_fees_oct2024,table 1 row 11
+GBR,2024-10-24,Visas and applications made outside the UK,Certificate of Entitlement to Right of Abode (outside the UK),£550,550.0,GBP,uk_fees_oct2024,table 1 row 12
+GBR,2024-10-24,Visas and applications made outside the UK,Transfer of Conditions (Vignette Transfer) application made overseas,£154,154.0,GBP,uk_fees_oct2024,table 1 row 13
+GBR,2024-10-24,Visas and applications made outside the UK,Other visa,£637,637.0,GBP,uk_fees_oct2024,table 1 row 14
+GBR,2024-10-24,Visas and applications made outside the UK,Hong Kong British National (Overseas) for 30 months – main applicant and dependants,£180,180.0,GBP,uk_fees_oct2024,table 1 row 15
+GBR,2024-10-24,Visas and applications made outside the UK,Hong Kong British National (Overseas) for 5 years – main applicant and dependants,£250,250.0,GBP,uk_fees_oct2024,table 1 row 16
+GBR,2024-10-24,Visas and applications made outside the UK,Route to Settlement,"£1,846",1846.0,GBP,uk_fees_oct2024,table 1 row 17
+GBR,2024-10-24,Visas and applications made outside the UK,Route to Settlement – other dependant relative,"£3,250",3250.0,GBP,uk_fees_oct2024,table 1 row 18
+GBR,2024-10-24,Visas and applications made outside the UK,Route to Settlement – refugee dependant relative,£404,404.0,GBP,uk_fees_oct2024,table 1 row 19
+GBR,2024-10-24,Visas and applications made outside the UK,Visit visa – short up to 6 months,£115,115.0,GBP,uk_fees_oct2024,table 1 row 2
+GBR,2024-10-24,Visas and applications made outside the UK,Indefinite leave to enter the UK as the dependant of an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£2,885",2885.0,GBP,uk_fees_oct2024,table 1 row 20
+GBR,2024-10-24,Visas and applications made outside the UK,Indefinite leave to enter the UK as an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£2,885",2885.0,GBP,uk_fees_oct2024,table 1 row 21
+GBR,2024-10-24,Visas and applications made outside the UK,Call out/ out of hours fee (per hour/part hour) – service of consular officers,£142,142.0,GBP,uk_fees_oct2024,table 1 row 22
+GBR,2024-10-24,Visas and applications made outside the UK,"Receiving, preparing and forwarding documents – consular functions",£141,141.0,GBP,uk_fees_oct2024,table 1 row 23
+GBR,2024-10-24,Visas and applications made outside the UK,Administrative review,£80,80.0,GBP,uk_fees_oct2024,table 1 row 24
+GBR,2024-10-24,Visas and applications made outside the UK,Electronic travel authorisation (ETA),£10,10.0,GBP,uk_fees_oct2024,table 1 row 25
+GBR,2024-10-24,Visas and applications made outside the UK,Indefinite leave to enter the UK as a victim of domestic abuse and dependant children under Appendix Victim of Domestic Abuse to the Immigration Rules,"£2,885",2885.0,GBP,uk_fees_oct2024,table 1 row 26
+GBR,2024-10-24,Visas and applications made outside the UK,Visit visa – long up to 2 years [footnote 1],£432,432.0,GBP,uk_fees_oct2024,table 1 row 3
+GBR,2024-10-24,Visas and applications made outside the UK,Visit visa – long up to 5 years,£771,771.0,GBP,uk_fees_oct2024,table 1 row 4
+GBR,2024-10-24,Visas and applications made outside the UK,Visit visa – long up to 10 years,£963,963.0,GBP,uk_fees_oct2024,table 1 row 5
+GBR,2024-10-24,Visas and applications made outside the UK,Visiting academic – more than 6 months but no more than 12 months,£200,200.0,GBP,uk_fees_oct2024,table 1 row 6
+GBR,2024-10-24,Visas and applications made outside the UK,Private medical treatment visa – more than 6 months but not more than 11 months,£200,200.0,GBP,uk_fees_oct2024,table 1 row 7
+GBR,2024-10-24,Visas and applications made outside the UK,Transit visa  (direct airside transit),£35,35.0,GBP,uk_fees_oct2024,table 1 row 8
+GBR,2024-10-24,Visas and applications made outside the UK,Transit visit visa (landside transit),£64,64.0,GBP,uk_fees_oct2024,table 1 row 9
+GBR,2024-10-24,Nationality,Renunciation of nationality,£450,450.0,GBP,uk_fees_oct2024,table 10 row 10
+GBR,2024-10-24,Nationality,Certificate of Entitlement Nationality Right of Abode (In the UK),£550,550.0,GBP,uk_fees_oct2024,table 10 row 11
+GBR,2024-10-24,Nationality,Nationality review,£450,450.0,GBP,uk_fees_oct2024,table 10 row 12
+GBR,2024-10-24,Nationality,Status Letter (Nationality),£429,429.0,GBP,uk_fees_oct2024,table 10 row 13
+GBR,2024-10-24,Nationality,Non-acquisition Letter (Nationality),£429,429.0,GBP,uk_fees_oct2024,table 10 row 14
+GBR,2024-10-24,Nationality,Nationality correction to certificate,£400,400.0,GBP,uk_fees_oct2024,table 10 row 15
+GBR,2024-10-24,Nationality,"Nationality – supply of a certified copy of a notice, certificate, order or declaration",£400,400.0,GBP,uk_fees_oct2024,table 10 row 16
+GBR,2024-10-24,Nationality,Nationality reissued Certificate,£400,400.0,GBP,uk_fees_oct2024,table 10 row 17
+GBR,2024-10-24,Nationality,Naturalisation (British citizenship) [footnote 5],"£1,500",1500.0,GBP,uk_fees_oct2024,table 10 row 2
+GBR,2024-10-24,Nationality,Naturalisation British overseas territory citizens,"£1,000",1000.0,GBP,uk_fees_oct2024,table 10 row 3
+GBR,2024-10-24,Nationality,Nationality registration as a British citizen – adult [footnote 5],"£1,351",1351.0,GBP,uk_fees_oct2024,table 10 row 4
+GBR,2024-10-24,Nationality,Nationality registration as a British citizen – child [footnote 6],"£1,214",1214.0,GBP,uk_fees_oct2024,table 10 row 5
+GBR,2024-10-24,Nationality,The arrangement of a citizenship ceremony (including the administration of a citizenship oath and pledge at the ceremony).,£130,130.0,GBP,uk_fees_oct2024,table 10 row 6
+GBR,2024-10-24,Nationality,"The administration of a citizenship oath, or oath and pledge where the oath, or oath and pledge, are not administered at a citizenship ceremony or by a justice of the peace.",£5,5.0,GBP,uk_fees_oct2024,table 10 row 7
+GBR,2024-10-24,Nationality,"Nationality registration – British overseas territory citizen, British overseas citizens, British Subjects, British protected persons – adult",£901,901.0,GBP,uk_fees_oct2024,table 10 row 8
+GBR,2024-10-24,Nationality,"Nationality registration – British overseas territory citizen, British overseas citizens, British Subjects, British protected persons – child",£810,810.0,GBP,uk_fees_oct2024,table 10 row 9
+GBR,2024-10-24,Sponsorship,Temporary Worker sponsor licence,£536,536.0,GBP,uk_fees_oct2024,table 11 row 10
+GBR,2024-10-24,Sponsorship,Worker and Temporary Worker sponsor licence (large sponsor),"£1,476",1476.0,GBP,uk_fees_oct2024,table 11 row 11
+GBR,2024-10-24,Sponsorship,Worker and Student sponsor licence (large sponsor),"£1,476",1476.0,GBP,uk_fees_oct2024,table 11 row 12
+GBR,2024-10-24,Sponsorship,"Worker, Temporary Worker and Student sponsor licence  (large sponsor)","£1,476",1476.0,GBP,uk_fees_oct2024,table 11 row 13
+GBR,2024-10-24,Sponsorship,Temporary Worker and Student sponsor licence,£536,536.0,GBP,uk_fees_oct2024,table 11 row 14
+GBR,2024-10-24,Sponsorship,"Worker sponsor licence (large sponsor), where sponsor currently holds a Temporary Worker and/or Student Sponsor Licence",£940,940.0,GBP,uk_fees_oct2024,table 11 row 15
+GBR,2024-10-24,Sponsorship,Endorsement fee for a Scale-up sponsor licence under Endorsing Body Pathway (payable to the endorsing body) excluding VAT,"£1,500",1500.0,GBP,uk_fees_oct2024,table 11 row 16
+GBR,2024-10-24,Sponsorship,Student sponsor basic compliance assessment,£536,536.0,GBP,uk_fees_oct2024,table 11 row 17
+GBR,2024-10-24,Sponsorship,Sponsor action plan,"£1,476",1476.0,GBP,uk_fees_oct2024,table 11 row 18
+GBR,2024-10-24,Sponsorship,"Certificate of Sponsorship (CoS) or approval under Sponsor a Worker [footnote 2] :  Skilled Worker, T2 Minister of Religion, Global Business Mobility – Senior or Specialist Worker",£239,239.0,GBP,uk_fees_oct2024,table 11 row 19
+GBR,2024-10-24,Sponsorship,Premium Sponsor Service (12 months) Worker sponsor and Temporary worker sponsor – large sponsors,"£25,000",25000.0,GBP,uk_fees_oct2024,table 11 row 2
+GBR,2024-10-24,Sponsorship,"Certificate of Sponsorship (CoS) or approval under Sponsor a Worker [footnote 2] – Temporary Worker including Global Business Mobility – Graduate Trainee, UK Expansion Worker, Service Supplier and Secondment Worker route, and Scale-up route",£25,25.0,GBP,uk_fees_oct2024,table 11 row 20
+GBR,2024-10-24,Sponsorship,Certificate of Sponsorship (CoS) or approval under Sponsor a Worker for International Sportsperson route – Over 12 months [footnote 2],£239,239.0,GBP,uk_fees_oct2024,table 11 row 21
+GBR,2024-10-24,Sponsorship,Certificate of Sponsorship (CoS) or approval under Sponsor a Worker for International Sportsperson route – Up to 12 months or less [footnote 2],£25,25.0,GBP,uk_fees_oct2024,table 11 row 22
+GBR,2024-10-24,Sponsorship,"Confirmation of Acceptance for Study (CAS) for student, child student",£25,25.0,GBP,uk_fees_oct2024,table 11 row 23
+GBR,2024-10-24,Sponsorship,Premium Sponsor Service (12 months) Worker sponsor and Temporary worker sponsor – small sponsors,"£8,000",8000.0,GBP,uk_fees_oct2024,table 11 row 3
+GBR,2024-10-24,Sponsorship,Premium Sponsor Service (12 months) Student sponsors,"£8,000",8000.0,GBP,uk_fees_oct2024,table 11 row 4
+GBR,2024-10-24,Sponsorship,The expedited processing of a sponsorship management request made by a Worker sponsor or Temporary worker sponsor,£200,200.0,GBP,uk_fees_oct2024,table 11 row 5
+GBR,2024-10-24,Sponsorship,Priority service for expedited processing of sponsor licence applications,£500,500.0,GBP,uk_fees_oct2024,table 11 row 6
+GBR,2024-10-24,Sponsorship,Worker sponsor licence (large sponsor ),"£1,476",1476.0,GBP,uk_fees_oct2024,table 11 row 7
+GBR,2024-10-24,Sponsorship,Worker sponsor licence (small sponsor),£536,536.0,GBP,uk_fees_oct2024,table 11 row 8
+GBR,2024-10-24,Sponsorship,Student sponsor licence,£536,536.0,GBP,uk_fees_oct2024,table 11 row 9
+GBR,2024-10-24,Work – applications made outside the UK,Tier 1 (Exceptional Talent) – dependants only,£716,716.0,GBP,uk_fees_oct2024,table 2 row 10
+GBR,2024-10-24,Work – applications made outside the UK,Tier 1 (Entrepreneur) – dependants only,"£1,191",1191.0,GBP,uk_fees_oct2024,table 2 row 11
+GBR,2024-10-24,Work – applications made outside the UK,Tier 1 (Investor) – main applicant and dependants,"£1,884",1884.0,GBP,uk_fees_oct2024,table 2 row 12
+GBR,2024-10-24,Work – applications made outside the UK,"Skilled worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] – main applicant and dependants",£719,719.0,GBP,uk_fees_oct2024,table 2 row 13
+GBR,2024-10-24,Work – applications made outside the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over  3 years [footnote 2] – main applicant and dependants","£1,420",1420.0,GBP,uk_fees_oct2024,table 2 row 14
+GBR,2024-10-24,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] - main applicant and dependants,£551,551.0,GBP,uk_fees_oct2024,table 2 row 15
+GBR,2024-10-24,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been  issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] - main applicant and dependants,"£1,084",1084.0,GBP,uk_fees_oct2024,table 2 row 16
+GBR,2024-10-24,Work – applications made outside the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] –  main applicant and dependants,£284,284.0,GBP,uk_fees_oct2024,table 2 row 17
+GBR,2024-10-24,Work – applications made outside the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to  sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] [footnote 3] –  main applicant and dependants,£551,551.0,GBP,uk_fees_oct2024,table 2 row 18
+GBR,2024-10-24,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to  sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] - main applicant and dependants,£284,284.0,GBP,uk_fees_oct2024,table 2 row 19
+GBR,2024-10-24,Work – applications made outside the UK,Innovator Founder – main applicant and dependants,"£1,191",1191.0,GBP,uk_fees_oct2024,table 2 row 2
+GBR,2024-10-24,Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3  years [footnote 2] [footnote 3] - main applicant and dependants,£551,551.0,GBP,uk_fees_oct2024,table 2 row 20
+GBR,2024-10-24,Work – applications made outside the UK,T2 Minister of Religion – main applicant and dependants,£719,719.0,GBP,uk_fees_oct2024,table 2 row 21
+GBR,2024-10-24,Work – applications made outside the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 12 months or less [footnote 2] - main applicant and dependants",£298,298.0,GBP,uk_fees_oct2024,table 2 row 22
+GBR,2024-10-24,Work – applications made outside the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 12 months [footnote 2] - main applicant and dependants",£719,719.0,GBP,uk_fees_oct2024,table 2 row 23
+GBR,2024-10-24,Work – applications made outside the UK,"Temporary Work – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement, Government Authorised Exchange and Youth Mobility Scheme – main applicant and dependants",£298,298.0,GBP,uk_fees_oct2024,table 2 row 24
+GBR,2024-10-24,Work – applications made outside the UK,Representative of an overseas business – main applicant and dependants,£719,719.0,GBP,uk_fees_oct2024,table 2 row 25
+GBR,2024-10-24,Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker – up to 3 years – main applicant and dependants,£719,719.0,GBP,uk_fees_oct2024,table 2 row 26
+GBR,2024-10-24,Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years – main applicant and dependants,"£1,420",1420.0,GBP,uk_fees_oct2024,table 2 row 27
+GBR,2024-10-24,Work – applications made outside the UK,Global Business Mobility – Graduate Trainee – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 2 row 28
+GBR,2024-10-24,Work – applications made outside the UK,Global Business Mobility – Service Supplier – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 2 row 29
+GBR,2024-10-24,Work – applications made outside the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_oct2024,table 2 row 3
+GBR,2024-10-24,Work – applications made outside the UK,Global Business Mobility – UK Expansion Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 2 row 30
+GBR,2024-10-24,Work – applications made outside the UK,Global Business Mobility – Secondment Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 2 row 31
+GBR,2024-10-24,Work – applications made outside the UK,Scale-up – main applicant and dependants,£822,822.0,GBP,uk_fees_oct2024,table 2 row 32
+GBR,2024-10-24,Work – applications made outside the UK,High Potential Individual – main applicant and dependants,£822,822.0,GBP,uk_fees_oct2024,table 2 row 33
+GBR,2024-10-24,Work – applications made outside the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,£500,500.0,GBP,uk_fees_oct2024,table 2 row 4
+GBR,2024-10-24,Work – applications made outside the UK,Start-up – main applicant and dependants,£435,435.0,GBP,uk_fees_oct2024,table 2 row 5
+GBR,2024-10-24,Work – applications made outside the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£524,524.0,GBP,uk_fees_oct2024,table 2 row 6
+GBR,2024-10-24,Work – applications made outside the UK,Global Talent – main applicant – where Approval Letter is required,£192,192.0,GBP,uk_fees_oct2024,table 2 row 7
+GBR,2024-10-24,Work – applications made outside the UK,Global Talent – main applicant – where Approval Letter is not required,£716,716.0,GBP,uk_fees_oct2024,table 2 row 8
+GBR,2024-10-24,Work – applications made outside the UK,Global Talent – dependants only,£716,716.0,GBP,uk_fees_oct2024,table 2 row 9
+GBR,2024-10-24,Study – applications made outside the UK,Student – main applicant and dependants,£490,490.0,GBP,uk_fees_oct2024,table 3 row 2
+GBR,2024-10-24,Study – applications made outside the UK,Child Student,£490,490.0,GBP,uk_fees_oct2024,table 3 row 3
+GBR,2024-10-24,Study – applications made outside the UK,Short term student studying English language for more than 6 months but not more than 11 months,£200,200.0,GBP,uk_fees_oct2024,table 3 row 4
+GBR,2024-10-24,Optional premium services outside the UK,Priority Visa service – Settlement,£500,500.0,GBP,uk_fees_oct2024,table 4 row 2
+GBR,2024-10-24,Optional premium services outside the UK,Priority Visa service – Non-Settlement,£500,500.0,GBP,uk_fees_oct2024,table 4 row 3
+GBR,2024-10-24,Optional premium services outside the UK,Super Priority Visa service,"£1,000",1000.0,GBP,uk_fees_oct2024,table 4 row 4
+GBR,2024-10-24,Optional premium services outside the UK,User Pays Visa Application service,£76.50,76.5,GBP,uk_fees_oct2024,table 4 row 5
+GBR,2024-10-24,Optional premium services outside the UK,The provision of an immigration officer to provide any premium service relating to entry into or transit through the United Kingdom (per hour per officer),£150,150.0,GBP,uk_fees_oct2024,table 4 row 6
+GBR,2024-10-24,Optional premium services outside the UK,International Contact Centre – Email Service (per query),£2.74,2.74,GBP,uk_fees_oct2024,table 4 row 7
+GBR,2024-10-24,Optional premium services outside the UK,International Contact Centre – Telephone Helpline (per minute),£0.69,0.69,GBP,uk_fees_oct2024,table 4 row 8
+GBR,2024-10-24,Optional premium services in the UK,"Premium status checks, advice or training – Higher Executive Officer (inside office hours) (per minute) [footnote 4]",£0.97,0.97,GBP,uk_fees_oct2024,table 5 row 10
+GBR,2024-10-24,Optional premium services in the UK,"Premium status checks, advice or training – Higher Executive Officer (outside office hours) (per minute) [footnote 4]",£1.23,1.23,GBP,uk_fees_oct2024,table 5 row 11
+GBR,2024-10-24,Optional premium services in the UK,Super Priority service,"£1,000",1000.0,GBP,uk_fees_oct2024,table 5 row 2
+GBR,2024-10-24,Optional premium services in the UK,Expedited processing – Priority service,£500,500.0,GBP,uk_fees_oct2024,table 5 row 3
+GBR,2024-10-24,Optional premium services in the UK,On-Demand service (Mobile Biometric Enrolment) (per hour per representative of the contractor providing the service),£650,650.0,GBP,uk_fees_oct2024,table 5 row 4
+GBR,2024-10-24,Optional premium services in the UK,"The provision of an immigration officer to deliver any premium service, to a Government Department, relating to entry into or transit through the United Kingdom",£72.27,72.27,GBP,uk_fees_oct2024,table 5 row 5
+GBR,2024-10-24,Optional premium services in the UK,"The provision of an immigration officer to deliver any premium service, relating to entry into or transit through the United Kingdom (per hour per officer)",£150,150.0,GBP,uk_fees_oct2024,table 5 row 6
+GBR,2024-10-24,Optional premium services in the UK,Premium status checks and advice – Administrative Officer  (per minute) [footnote 4],£0.80,0.8,GBP,uk_fees_oct2024,table 5 row 7
+GBR,2024-10-24,Optional premium services in the UK,"Premium status checks, advice or training – Executive Officer (inside office hours) (per minute) [footnote 4]",£0.88,0.88,GBP,uk_fees_oct2024,table 5 row 8
+GBR,2024-10-24,Optional premium services in the UK,"Premium status checks, advice or training – Executive Officer (outside office hours) (per minute) [footnote 4]",£1.10,1.1,GBP,uk_fees_oct2024,table 5 row 9
+GBR,2024-10-24,Premium services at the border,Registered Traveller (Adult) – Yearly Subscription  (per year),£50,50.0,GBP,uk_fees_oct2024,table 6 row 2
+GBR,2024-10-24,Premium services at the border,Registered Traveller (Child) – Yearly Subscription  (per year),£24,24.0,GBP,uk_fees_oct2024,table 6 row 3
+GBR,2024-10-24,Premium services at the border,Registered Traveller – Registration of New Documents,£20,20.0,GBP,uk_fees_oct2024,table 6 row 4
+GBR,2024-10-24,Premium services at the border,Fast Track – Heathrow,£10,10.0,GBP,uk_fees_oct2024,table 6 row 5
+GBR,2024-10-24,Premium services at the border,Fast Track – Other ports of entry,£10,10.0,GBP,uk_fees_oct2024,table 6 row 6
+GBR,2024-10-24,Work – applications made in the UK,Graduate Route   – main applicant and dependants,£822,822.0,GBP,uk_fees_oct2024,table 7 row 10
+GBR,2024-10-24,Work – applications made in the UK,Tier 1 (Exceptional Talent) – dependants only,£716,716.0,GBP,uk_fees_oct2024,table 7 row 11
+GBR,2024-10-24,Work – applications made in the UK,Tier 1 (Entrepreneur) – main applicant and dependants,"£1,486",1486.0,GBP,uk_fees_oct2024,table 7 row 12
+GBR,2024-10-24,Work – applications made in the UK,Tier 1 (Investor) – main applicant and dependants,"£1,884",1884.0,GBP,uk_fees_oct2024,table 7 row 13
+GBR,2024-10-24,Work – applications made in the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] - main applicant and dependants",£827,827.0,GBP,uk_fees_oct2024,table 7 row 14
+GBR,2024-10-24,Work – applications made in the UK,"Skilled Worker,  where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] - main applicant and dependants","£1,636",1636.0,GBP,uk_fees_oct2024,table 7 row 15
+GBR,2024-10-24,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] - main applicant and dependants,£551,551.0,GBP,uk_fees_oct2024,table 7 row 16
+GBR,2024-10-24,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] - main applicant and dependants,"£1,084",1084.0,GBP,uk_fees_oct2024,table 7 row 17
+GBR,2024-10-24,Work – applications made in the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] – main applicant and dependants,£284,284.0,GBP,uk_fees_oct2024,table 7 row 18
+GBR,2024-10-24,Work – applications made in the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] [footnote 3] – main applicant and dependants,£551,551.0,GBP,uk_fees_oct2024,table 7 row 19
+GBR,2024-10-24,Work – applications made in the UK,Innovator Founder – main applicant and dependants,"£1,486",1486.0,GBP,uk_fees_oct2024,table 7 row 2
+GBR,2024-10-24,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List- Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] - main applicant and dependants,£284,284.0,GBP,uk_fees_oct2024,table 7 row 20
+GBR,2024-10-24,Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] [footnote 3] - main applicant and dependants,£551,551.0,GBP,uk_fees_oct2024,table 7 row 21
+GBR,2024-10-24,Work – applications made in the UK,T2 Minister of Religion – main applicant and dependants,£827,827.0,GBP,uk_fees_oct2024,table 7 row 22
+GBR,2024-10-24,Work – applications made in the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 12 months or less [footnote 2] - main applicant and dependants",£298,298.0,GBP,uk_fees_oct2024,table 7 row 23
+GBR,2024-10-24,Work – applications made in the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 12 months [footnote 2] - main applicant and dependants",£827,827.0,GBP,uk_fees_oct2024,table 7 row 24
+GBR,2024-10-24,Work – applications made in the UK,"Temporary Worker – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement Worker, Government Authorised Exchange Worker and Youth Mobility Scheme – main applicant and dependants",£298,298.0,GBP,uk_fees_oct2024,table 7 row 25
+GBR,2024-10-24,Work – applications made in the UK,Representative of an overseas business – main applicant and dependants,£827,827.0,GBP,uk_fees_oct2024,table 7 row 26
+GBR,2024-10-24,Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker – up to 3 years – main applicant and dependants,£827,827.0,GBP,uk_fees_oct2024,table 7 row 27
+GBR,2024-10-24,Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years – main applicant and dependants,"£1,636",1636.0,GBP,uk_fees_oct2024,table 7 row 28
+GBR,2024-10-24,Work – applications made in the UK,Global Business Mobility – Graduate Trainee – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 7 row 29
+GBR,2024-10-24,Work – applications made in the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_oct2024,table 7 row 3
+GBR,2024-10-24,Work – applications made in the UK,Global Business Mobility – Service Supplier – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 7 row 30
+GBR,2024-10-24,Work – applications made in the UK,Global Business Mobility – UK Expansion Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 7 row 31
+GBR,2024-10-24,Work – applications made in the UK,Global Business Mobility – Secondment Worker – main applicant and dependants,£298,298.0,GBP,uk_fees_oct2024,table 7 row 32
+GBR,2024-10-24,Work – applications made in the UK,Scale-up – main applicant and dependants,£822,822.0,GBP,uk_fees_oct2024,table 7 row 33
+GBR,2024-10-24,Work – applications made in the UK,High Potential Individual – main applicant and dependants,£822,822.0,GBP,uk_fees_oct2024,table 7 row 34
+GBR,2024-10-24,Work – applications made in the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,£500,500.0,GBP,uk_fees_oct2024,table 7 row 4
+GBR,2024-10-24,Work – applications made in the UK,Start-up – main applicant and dependants,£584,584.0,GBP,uk_fees_oct2024,table 7 row 5
+GBR,2024-10-24,Work – applications made in the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£524,524.0,GBP,uk_fees_oct2024,table 7 row 6
+GBR,2024-10-24,Work – applications made in the UK,Global Talent – main applicant – where Approval Letter is required,£192,192.0,GBP,uk_fees_oct2024,table 7 row 7
+GBR,2024-10-24,Work – applications made in the UK,Global Talent – main applicant – where Approval Letter is not required,£716,716.0,GBP,uk_fees_oct2024,table 7 row 8
+GBR,2024-10-24,Work – applications made in the UK,Global Talent – dependants only,£716,716.0,GBP,uk_fees_oct2024,table 7 row 9
+GBR,2024-10-24,Study – applications made in the UK,Student – main applicant and dependants,£490,490.0,GBP,uk_fees_oct2024,table 8 row 2
+GBR,2024-10-24,Study – applications made in the UK,Child student,£490,490.0,GBP,uk_fees_oct2024,table 8 row 3
+GBR,2024-10-24,Other applications made in the UK,"Replacement Biometric Residence Permit which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_oct2024,table 9 row 10
+GBR,2024-10-24,Other applications made in the UK,Travel Document – Certificate of travel – adult,£280,280.0,GBP,uk_fees_oct2024,table 9 row 11
+GBR,2024-10-24,Other applications made in the UK,Travel Document – Certificate of travel – child,£141,141.0,GBP,uk_fees_oct2024,table 9 row 12
+GBR,2024-10-24,Other applications made in the UK,Travel Document – Convention travel document – adult,£82,82.0,GBP,uk_fees_oct2024,table 9 row 13
+GBR,2024-10-24,Other applications made in the UK,Travel Document – Convention travel document – child,£53,53.0,GBP,uk_fees_oct2024,table 9 row 14
+GBR,2024-10-24,Other applications made in the UK,Administrative Review,£80,80.0,GBP,uk_fees_oct2024,table 9 row 15
+GBR,2024-10-24,Other applications made in the UK,Life in the UK test,£50,50.0,GBP,uk_fees_oct2024,table 9 row 16
+GBR,2024-10-24,Other applications made in the UK,Visitor Extension – main applicant and dependants,"£1,000",1000.0,GBP,uk_fees_oct2024,table 9 row 2
+GBR,2024-10-24,Other applications made in the UK,Leave to enter for persons in the UK who are liable to immigration detention,"£1,258",1258.0,GBP,uk_fees_oct2024,table 9 row 3
+GBR,2024-10-24,Other applications made in the UK,Leave to remain– Other,"£1,258",1258.0,GBP,uk_fees_oct2024,table 9 row 4
+GBR,2024-10-24,Other applications made in the UK,Hong Kong British National (In-country) for 30 months – main applicant and dependants,£180,180.0,GBP,uk_fees_oct2024,table 9 row 5
+GBR,2024-10-24,Other applications made in the UK,Hong Kong British National (In-country) for 5 years – main applicant and dependants,£250,250.0,GBP,uk_fees_oct2024,table 9 row 6
+GBR,2024-10-24,Other applications made in the UK,Processing an application which is subsequently rejected as invalid,£25,25.0,GBP,uk_fees_oct2024,table 9 row 7
+GBR,2024-10-24,Other applications made in the UK,Indefinite leave to remain – main applicants and dependants,"£2,885",2885.0,GBP,uk_fees_oct2024,table 9 row 8
+GBR,2024-10-24,Other applications made in the UK,"Replacement Biometric Residence Card (issued under the EU Settlement Scheme) which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_oct2024,table 9 row 9
+GBR,2025-04-09,1. Visas and applications made outside the UK,Visa  for the purpose of joining a ship or aircraft as a member of the crew of that ship or aircraft,£64,70.0,GBP,uk_fees_apr2025,table 1 row 10
+GBR,2025-04-09,1. Visas and applications made outside the UK,Single-entry visa to replace a Biometric Residence Permit (BRP),£154,154.0,GBP,uk_fees_apr2025,table 1 row 11
+GBR,2025-04-09,1. Visas and applications made outside the UK,Certificate of Entitlement to Right of Abode (outside the UK),£550,589.0,GBP,uk_fees_apr2025,table 1 row 12
+GBR,2025-04-09,1. Visas and applications made outside the UK,Transfer of Conditions (Vignette Transfer) application made overseas,£154,154.0,GBP,uk_fees_apr2025,table 1 row 13
+GBR,2025-04-09,1. Visas and applications made outside the UK,Other visa,£637,682.0,GBP,uk_fees_apr2025,table 1 row 14
+GBR,2025-04-09,1. Visas and applications made outside the UK,Hong Kong British National (Overseas) for 30 months – main applicant and dependants,£180,193.0,GBP,uk_fees_apr2025,table 1 row 15
+GBR,2025-04-09,1. Visas and applications made outside the UK,Hong Kong British National (Overseas) for 5 years – main applicant and dependants,£250,268.0,GBP,uk_fees_apr2025,table 1 row 16
+GBR,2025-04-09,1. Visas and applications made outside the UK,Route to Settlement,"£1,846",1938.0,GBP,uk_fees_apr2025,table 1 row 17
+GBR,2025-04-09,1. Visas and applications made outside the UK,Route to Settlement – other dependant relative,"£3,250",3413.0,GBP,uk_fees_apr2025,table 1 row 18
+GBR,2025-04-09,1. Visas and applications made outside the UK,Route to Settlement – refugee dependant relative,£404,424.0,GBP,uk_fees_apr2025,table 1 row 19
+GBR,2025-04-09,1. Visas and applications made outside the UK,Visit visa – short up to 6 months,£115,127.0,GBP,uk_fees_apr2025,table 1 row 2
+GBR,2025-04-09,1. Visas and applications made outside the UK,Indefinite leave to enter the UK as the dependant of an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£2,885",3029.0,GBP,uk_fees_apr2025,table 1 row 20
+GBR,2025-04-09,1. Visas and applications made outside the UK,Indefinite leave to enter the UK as an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£2,885",3029.0,GBP,uk_fees_apr2025,table 1 row 21
+GBR,2025-04-09,1. Visas and applications made outside the UK,Call out / out of hours fee (per hour/part hour) – service of consular officers,£142,142.0,GBP,uk_fees_apr2025,table 1 row 22
+GBR,2025-04-09,1. Visas and applications made outside the UK,"Receiving, preparing and forwarding documents – consular functions",£141,141.0,GBP,uk_fees_apr2025,table 1 row 23
+GBR,2025-04-09,1. Visas and applications made outside the UK,Administrative review,£80,80.0,GBP,uk_fees_apr2025,table 1 row 24
+GBR,2025-04-09,1. Visas and applications made outside the UK,Electronic travel authorisation (ETA),£10,16.0,GBP,uk_fees_apr2025,table 1 row 25
+GBR,2025-04-09,1. Visas and applications made outside the UK,Indefinite leave to enter the UK as a victim of domestic abuse and dependant children under Appendix Victim of Domestic Abuse to the Immigration Rules,"£2,885",3029.0,GBP,uk_fees_apr2025,table 1 row 26
+GBR,2025-04-09,1. Visas and applications made outside the UK,Visit visa – long up to 2 years [footnote 1],£432,475.0,GBP,uk_fees_apr2025,table 1 row 3
+GBR,2025-04-09,1. Visas and applications made outside the UK,Visit visa – long up to 5 years,£771,848.0,GBP,uk_fees_apr2025,table 1 row 4
+GBR,2025-04-09,1. Visas and applications made outside the UK,Visit visa – long up to 10 years,£963,1059.0,GBP,uk_fees_apr2025,table 1 row 5
+GBR,2025-04-09,1. Visas and applications made outside the UK,Visiting academic – more than 6 months but no more than 12 months,£200,220.0,GBP,uk_fees_apr2025,table 1 row 6
+GBR,2025-04-09,1. Visas and applications made outside the UK,Private medical treatment visa – more than 6 months but not more than 11 months,£200,220.0,GBP,uk_fees_apr2025,table 1 row 7
+GBR,2025-04-09,1. Visas and applications made outside the UK,Transit visa  (direct airside transit),£35,39.0,GBP,uk_fees_apr2025,table 1 row 8
+GBR,2025-04-09,1. Visas and applications made outside the UK,Transit visit visa (landside transit),£64,70.0,GBP,uk_fees_apr2025,table 1 row 9
+GBR,2025-04-09,10. Nationality,Renunciation of nationality,£450,482.0,GBP,uk_fees_apr2025,table 10 row 10
+GBR,2025-04-09,10. Nationality,Certificate of Entitlement Nationality Right of Abode (In the UK),£550,589.0,GBP,uk_fees_apr2025,table 10 row 11
+GBR,2025-04-09,10. Nationality,Nationality review,£450,482.0,GBP,uk_fees_apr2025,table 10 row 12
+GBR,2025-04-09,10. Nationality,Status Letter (Nationality),£429,459.0,GBP,uk_fees_apr2025,table 10 row 13
+GBR,2025-04-09,10. Nationality,Non-acquisition Letter (Nationality),£429,459.0,GBP,uk_fees_apr2025,table 10 row 14
+GBR,2025-04-09,10. Nationality,Nationality correction to certificate,£400,428.0,GBP,uk_fees_apr2025,table 10 row 15
+GBR,2025-04-09,10. Nationality,"Nationality – supply of a certified copy of a notice, certificate, order or declaration",£400,428.0,GBP,uk_fees_apr2025,table 10 row 16
+GBR,2025-04-09,10. Nationality,Nationality reissued Certificate,£400,428.0,GBP,uk_fees_apr2025,table 10 row 17
+GBR,2025-04-09,10. Nationality,Naturalisation (British citizenship) [footnote 5],"£1,500",1605.0,GBP,uk_fees_apr2025,table 10 row 2
+GBR,2025-04-09,10. Nationality,Naturalisation British overseas territory citizens,"£1,000",1070.0,GBP,uk_fees_apr2025,table 10 row 3
+GBR,2025-04-09,10. Nationality,Nationality registration as a British citizen – adult [footnote 5],"£1,351",1446.0,GBP,uk_fees_apr2025,table 10 row 4
+GBR,2025-04-09,10. Nationality,Nationality registration as a British citizen – child [footnote 6],"£1,214",1214.0,GBP,uk_fees_apr2025,table 10 row 5
+GBR,2025-04-09,10. Nationality,The arrangement of a citizenship ceremony (including the administration of a citizenship oath and pledge at the ceremony).,£130,130.0,GBP,uk_fees_apr2025,table 10 row 6
+GBR,2025-04-09,10. Nationality,"The administration of a citizenship oath, or oath and pledge where the oath, or oath and pledge, are not administered at a citizenship ceremony or by a justice of the peace.",£5,5.0,GBP,uk_fees_apr2025,table 10 row 7
+GBR,2025-04-09,10. Nationality,"Nationality registration – British overseas territory citizen, British overseas citizens, British Subjects, British protected persons – adult",£901,964.0,GBP,uk_fees_apr2025,table 10 row 8
+GBR,2025-04-09,10. Nationality,"Nationality registration – British overseas territory citizen, British overseas citizens, British Subjects, British protected persons – child",£810,810.0,GBP,uk_fees_apr2025,table 10 row 9
+GBR,2025-04-09,11. Sponsorship,Temporary Worker sponsor licence,£536,574.0,GBP,uk_fees_apr2025,table 11 row 10
+GBR,2025-04-09,11. Sponsorship,Worker and Temporary Worker sponsor licence (large sponsor),"£1,476",1579.0,GBP,uk_fees_apr2025,table 11 row 11
+GBR,2025-04-09,11. Sponsorship,Worker and Student sponsor licence (large sponsor),"£1,476",1579.0,GBP,uk_fees_apr2025,table 11 row 12
+GBR,2025-04-09,11. Sponsorship,"Worker, Temporary Worker and Student sponsor licence  (large sponsor)","£1,476",1579.0,GBP,uk_fees_apr2025,table 11 row 13
+GBR,2025-04-09,11. Sponsorship,Temporary Worker and Student sponsor licence,£536,574.0,GBP,uk_fees_apr2025,table 11 row 14
+GBR,2025-04-09,11. Sponsorship,"Worker sponsor licence (large sponsor), where sponsor currently holds a Temporary Worker and/or Student Sponsor Licence",£940,1005.0,GBP,uk_fees_apr2025,table 11 row 15
+GBR,2025-04-09,11. Sponsorship,Endorsement fee for a Scale-up sponsor licence under Endorsing Body Pathway (payable to the endorsing body) excluding VAT,"£1,500",1500.0,GBP,uk_fees_apr2025,table 11 row 16
+GBR,2025-04-09,11. Sponsorship,Student sponsor basic compliance assessment,£536,574.0,GBP,uk_fees_apr2025,table 11 row 17
+GBR,2025-04-09,11. Sponsorship,Sponsor action plan,"£1,476",1579.0,GBP,uk_fees_apr2025,table 11 row 18
+GBR,2025-04-09,11. Sponsorship,"Certificate of Sponsorship (CoS) or approval under Sponsor a Worker [footnote 2] :  Skilled Worker, T2 Minister of Religion, Global Business Mobility – Senior or Specialist Worker",£239,525.0,GBP,uk_fees_apr2025,table 11 row 19
+GBR,2025-04-09,11. Sponsorship,Premium Sponsor Service (12 months) Worker sponsor and Temporary worker sponsor – large sponsors,"£25,000",25000.0,GBP,uk_fees_apr2025,table 11 row 2
+GBR,2025-04-09,11. Sponsorship,"Certificate of Sponsorship (CoS) or approval under Sponsor a Worker [footnote 2] – Temporary Worker including Global Business Mobility – Graduate Trainee, UK Expansion Worker, Service Supplier and Secondment Worker route, and Scale-up route",£25,55.0,GBP,uk_fees_apr2025,table 11 row 20
+GBR,2025-04-09,11. Sponsorship,Certificate of Sponsorship (CoS) or approval under Sponsor a Worker for International Sportsperson route – Over 12 months [footnote 2],£239,525.0,GBP,uk_fees_apr2025,table 11 row 21
+GBR,2025-04-09,11. Sponsorship,Certificate of Sponsorship (CoS) or approval under Sponsor a Worker for International Sportsperson route – Up to 12 months or less [footnote 2],£25,55.0,GBP,uk_fees_apr2025,table 11 row 22
+GBR,2025-04-09,11. Sponsorship,"Confirmation of Acceptance for Study (CAS) for student, child student",£25,55.0,GBP,uk_fees_apr2025,table 11 row 23
+GBR,2025-04-09,11. Sponsorship,Premium Sponsor Service (12 months) Worker sponsor and Temporary worker sponsor – small sponsors,"£8,000",8000.0,GBP,uk_fees_apr2025,table 11 row 3
+GBR,2025-04-09,11. Sponsorship,Premium Sponsor Service (12 months) Student sponsors,"£8,000",8000.0,GBP,uk_fees_apr2025,table 11 row 4
+GBR,2025-04-09,11. Sponsorship,The expedited processing of a sponsorship management request made by a Worker sponsor or Temporary worker sponsor,£200,200.0,GBP,uk_fees_apr2025,table 11 row 5
+GBR,2025-04-09,11. Sponsorship,Priority service for expedited processing of sponsor licence applications,£500,500.0,GBP,uk_fees_apr2025,table 11 row 6
+GBR,2025-04-09,11. Sponsorship,Worker sponsor licence (large sponsor ),"£1,476",1579.0,GBP,uk_fees_apr2025,table 11 row 7
+GBR,2025-04-09,11. Sponsorship,Worker sponsor licence (small sponsor),£536,574.0,GBP,uk_fees_apr2025,table 11 row 8
+GBR,2025-04-09,11. Sponsorship,Student sponsor licence,£536,574.0,GBP,uk_fees_apr2025,table 11 row 9
+GBR,2025-04-09,12. Assessment of an overseas qualification – (payable directly to the supplier) – applications made both outside the UK and in the UK,For a recognised appropriate level of English language,£140,140.0,GBP,uk_fees_apr2025,table 12 row 2
+GBR,2025-04-09,12. Assessment of an overseas qualification – (payable directly to the supplier) – applications made both outside the UK and in the UK,For a recognised appropriate level of English language with a downloadable digital statement of the outcome,£147.50,147.5,GBP,uk_fees_apr2025,table 12 row 3
+GBR,2025-04-09,12. Assessment of an overseas qualification – (payable directly to the supplier) – applications made both outside the UK and in the UK,"For a recognised standard of overseas qualification including, if requested, a recognised appropriate level of English language",£210,210.0,GBP,uk_fees_apr2025,table 12 row 4
+GBR,2025-04-09,12. Assessment of an overseas qualification – (payable directly to the supplier) – applications made both outside the UK and in the UK,"For  a recognised standard of overseas qualification including, if requested, a recognised appropriate level of English language, with a downloadable digital statement of the outcome",£217.50,217.5,GBP,uk_fees_apr2025,table 12 row 5
+GBR,2025-04-09,13. Optional premium services for assessment of an overseas qualification – (payable directly to the supplier) – applications made both outside the UK and in the UK,Priority service for a recognised appropriate level of English language,£124,124.0,GBP,uk_fees_apr2025,table 13 row 2
+GBR,2025-04-09,13. Optional premium services for assessment of an overseas qualification – (payable directly to the supplier) – applications made both outside the UK and in the UK,Super priority service for a recognised appropriate level of English language,£174,174.0,GBP,uk_fees_apr2025,table 13 row 3
+GBR,2025-04-09,2. Work – applications made outside the UK,Tier 1 (Exceptional Talent) – dependants only,£716,766.0,GBP,uk_fees_apr2025,table 2 row 10
+GBR,2025-04-09,2. Work – applications made outside the UK,Tier 1 (Entrepreneur) – dependants only,"£1,191",1274.0,GBP,uk_fees_apr2025,table 2 row 11
+GBR,2025-04-09,2. Work – applications made outside the UK,Tier 1 (Investor) – main applicant and dependants,"£1,884",2000.0,GBP,uk_fees_apr2025,table 2 row 12
+GBR,2025-04-09,2. Work – applications made outside the UK,"Skilled worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] – main applicant and dependants",£719,769.0,GBP,uk_fees_apr2025,table 2 row 13
+GBR,2025-04-09,2. Work – applications made outside the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over  3 years [footnote 2] – main applicant and dependants","£1,420",1519.0,GBP,uk_fees_apr2025,table 2 row 14
+GBR,2025-04-09,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] - main applicant and dependants,£551,590.0,GBP,uk_fees_apr2025,table 2 row 15
+GBR,2025-04-09,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been  issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] - main applicant and dependants,"£1,084",1160.0,GBP,uk_fees_apr2025,table 2 row 16
+GBR,2025-04-09,2. Work – applications made outside the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] –  main applicant and dependants,£284,304.0,GBP,uk_fees_apr2025,table 2 row 17
+GBR,2025-04-09,2. Work – applications made outside the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to  sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] [footnote 3] –  main applicant and dependants,£551,590.0,GBP,uk_fees_apr2025,table 2 row 18
+GBR,2025-04-09,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to  sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] - main applicant and dependants,£284,304.0,GBP,uk_fees_apr2025,table 2 row 19
+GBR,2025-04-09,2. Work – applications made outside the UK,Innovator Founder – main applicant and dependants,"£1,191",1274.0,GBP,uk_fees_apr2025,table 2 row 2
+GBR,2025-04-09,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3  years [footnote 2] [footnote 3] - main applicant and dependants,£551,590.0,GBP,uk_fees_apr2025,table 2 row 20
+GBR,2025-04-09,2. Work – applications made outside the UK,T2 Minister of Religion – main applicant and dependants,£719,769.0,GBP,uk_fees_apr2025,table 2 row 21
+GBR,2025-04-09,2. Work – applications made outside the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 12 months or less [footnote 2] - main applicant and dependants",£298,319.0,GBP,uk_fees_apr2025,table 2 row 22
+GBR,2025-04-09,2. Work – applications made outside the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 12 months [footnote 2] - main applicant and dependants",£719,769.0,GBP,uk_fees_apr2025,table 2 row 23
+GBR,2025-04-09,2. Work – applications made outside the UK,"Temporary Work – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement, Government Authorised Exchange and Youth Mobility Scheme – main applicant and dependants",£298,319.0,GBP,uk_fees_apr2025,table 2 row 24
+GBR,2025-04-09,2. Work – applications made outside the UK,Representative of an overseas business – main applicant and dependants,£719,769.0,GBP,uk_fees_apr2025,table 2 row 25
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker – up to 3 years – main applicant and dependants,£719,769.0,GBP,uk_fees_apr2025,table 2 row 26
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years – main applicant and dependants,"£1,420",1519.0,GBP,uk_fees_apr2025,table 2 row 27
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Business Mobility – Graduate Trainee – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 2 row 28
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Business Mobility – Service Supplier – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 2 row 29
+GBR,2025-04-09,2. Work – applications made outside the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_apr2025,table 2 row 3
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Business Mobility – UK Expansion Worker – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 2 row 30
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Business Mobility – Secondment Worker – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 2 row 31
+GBR,2025-04-09,2. Work – applications made outside the UK,Scale-up – main applicant and dependants,£822,880.0,GBP,uk_fees_apr2025,table 2 row 32
+GBR,2025-04-09,2. Work – applications made outside the UK,High Potential Individual – main applicant and dependants,£822,880.0,GBP,uk_fees_apr2025,table 2 row 33
+GBR,2025-04-09,2. Work – applications made outside the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,£500,500.0,GBP,uk_fees_apr2025,table 2 row 4
+GBR,2025-04-09,2. Work – applications made outside the UK,Start-up – main applicant and dependants,£435,465.0,GBP,uk_fees_apr2025,table 2 row 5
+GBR,2025-04-09,2. Work – applications made outside the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£524,561.0,GBP,uk_fees_apr2025,table 2 row 6
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Talent – main applicant – where Approval Letter is required,£192,205.0,GBP,uk_fees_apr2025,table 2 row 7
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Talent – main applicant – where Approval Letter is not required,£716,766.0,GBP,uk_fees_apr2025,table 2 row 8
+GBR,2025-04-09,2. Work – applications made outside the UK,Global Talent – dependants only,£716,766.0,GBP,uk_fees_apr2025,table 2 row 9
+GBR,2025-04-09,3. Study – applications made outside the UK,Student – main applicant and dependants,£490,524.0,GBP,uk_fees_apr2025,table 3 row 2
+GBR,2025-04-09,3. Study – applications made outside the UK,Child Student,£490,524.0,GBP,uk_fees_apr2025,table 3 row 3
+GBR,2025-04-09,3. Study – applications made outside the UK,Short term student studying English language for more than 6 months but not more than 11 months,£200,214.0,GBP,uk_fees_apr2025,table 3 row 4
+GBR,2025-04-09,4. Optional premium services outside the UK,Priority Visa service – Settlement,£500,500.0,GBP,uk_fees_apr2025,table 4 row 2
+GBR,2025-04-09,4. Optional premium services outside the UK,Priority Visa service – Non-Settlement,£500,500.0,GBP,uk_fees_apr2025,table 4 row 3
+GBR,2025-04-09,4. Optional premium services outside the UK,Super Priority Visa service,"£1,000",1000.0,GBP,uk_fees_apr2025,table 4 row 4
+GBR,2025-04-09,4. Optional premium services outside the UK,User Pays Visa Application service,£76.50,76.5,GBP,uk_fees_apr2025,table 4 row 5
+GBR,2025-04-09,4. Optional premium services outside the UK,The provision of an immigration officer to provide any premium service relating to entry into or transit through the United Kingdom (per hour per officer),£150,150.0,GBP,uk_fees_apr2025,table 4 row 6
+GBR,2025-04-09,4. Optional premium services outside the UK,International Contact Centre – Email Service (per query),£2.74,2.74,GBP,uk_fees_apr2025,table 4 row 7
+GBR,2025-04-09,4. Optional premium services outside the UK,International Contact Centre – Telephone Helpline (per minute),£0.69,0.69,GBP,uk_fees_apr2025,table 4 row 8
+GBR,2025-04-09,5. Optional premium services in the UK,"Premium status checks, advice or training – Higher Executive Officer (inside office hours) (per minute) [footnote 4]",£0.97,0.97,GBP,uk_fees_apr2025,table 5 row 10
+GBR,2025-04-09,5. Optional premium services in the UK,"Premium status checks, advice or training – Higher Executive Officer (outside office hours) (per minute) [footnote 4]",£1.23,1.23,GBP,uk_fees_apr2025,table 5 row 11
+GBR,2025-04-09,5. Optional premium services in the UK,Super Priority service,"£1,000",1000.0,GBP,uk_fees_apr2025,table 5 row 2
+GBR,2025-04-09,5. Optional premium services in the UK,Expedited processing – Priority service,£500,500.0,GBP,uk_fees_apr2025,table 5 row 3
+GBR,2025-04-09,5. Optional premium services in the UK,On-Demand service (Mobile Biometric Enrolment) (per hour per representative of the contractor providing the service),£650,650.0,GBP,uk_fees_apr2025,table 5 row 4
+GBR,2025-04-09,5. Optional premium services in the UK,"The provision of an immigration officer to deliver any premium service, to a Government Department, relating to entry into or transit through the United Kingdom",£72.27,72.27,GBP,uk_fees_apr2025,table 5 row 5
+GBR,2025-04-09,5. Optional premium services in the UK,"The provision of an immigration officer to deliver any premium service, relating to entry into or transit through the United Kingdom (per hour per officer)",£150,150.0,GBP,uk_fees_apr2025,table 5 row 6
+GBR,2025-04-09,5. Optional premium services in the UK,Premium status checks and advice – Administrative Officer  (per minute) [footnote 4],£0.80,0.8,GBP,uk_fees_apr2025,table 5 row 7
+GBR,2025-04-09,5. Optional premium services in the UK,"Premium status checks, advice or training – Executive Officer (inside office hours) (per minute) [footnote 4]",£0.88,0.88,GBP,uk_fees_apr2025,table 5 row 8
+GBR,2025-04-09,5. Optional premium services in the UK,"Premium status checks, advice or training – Executive Officer (outside office hours) (per minute) [footnote 4]",£1.10,1.1,GBP,uk_fees_apr2025,table 5 row 9
+GBR,2025-04-09,6. Premium services at the border,Registered Traveller (Adult) – Yearly Subscription  (per year),£50,50.0,GBP,uk_fees_apr2025,table 6 row 2
+GBR,2025-04-09,6. Premium services at the border,Registered Traveller (Child) – Yearly Subscription  (per year),£24,24.0,GBP,uk_fees_apr2025,table 6 row 3
+GBR,2025-04-09,6. Premium services at the border,Registered Traveller – Registration of New Documents,£20,20.0,GBP,uk_fees_apr2025,table 6 row 4
+GBR,2025-04-09,6. Premium services at the border,Fast Track – Heathrow,£10,10.0,GBP,uk_fees_apr2025,table 6 row 5
+GBR,2025-04-09,6. Premium services at the border,Fast Track – Other ports of entry,£10,10.0,GBP,uk_fees_apr2025,table 6 row 6
+GBR,2025-04-09,7. Work – applications made in the UK,Graduate Route   – main applicant and dependants,£822,880.0,GBP,uk_fees_apr2025,table 7 row 10
+GBR,2025-04-09,7. Work – applications made in the UK,Tier 1 (Exceptional Talent) – dependants only,£716,766.0,GBP,uk_fees_apr2025,table 7 row 11
+GBR,2025-04-09,7. Work – applications made in the UK,Tier 1 (Entrepreneur) – main applicant and dependants,"£1,486",1590.0,GBP,uk_fees_apr2025,table 7 row 12
+GBR,2025-04-09,7. Work – applications made in the UK,Tier 1 (Investor) – main applicant and dependants,"£1,884",2000.0,GBP,uk_fees_apr2025,table 7 row 13
+GBR,2025-04-09,7. Work – applications made in the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] - main applicant and dependants",£827,885.0,GBP,uk_fees_apr2025,table 7 row 14
+GBR,2025-04-09,7. Work – applications made in the UK,"Skilled Worker,  where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] - main applicant and dependants","£1,636",1751.0,GBP,uk_fees_apr2025,table 7 row 15
+GBR,2025-04-09,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] - main applicant and dependants,£551,590.0,GBP,uk_fees_apr2025,table 7 row 16
+GBR,2025-04-09,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] - main applicant and dependants,"£1,084",1160.0,GBP,uk_fees_apr2025,table 7 row 17
+GBR,2025-04-09,7. Work – applications made in the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] – main applicant and dependants,£284,304.0,GBP,uk_fees_apr2025,table 7 row 18
+GBR,2025-04-09,7. Work – applications made in the UK,Skilled Worker – Health and Care Visa – where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] [footnote 3] – main applicant and dependants,£551,590.0,GBP,uk_fees_apr2025,table 7 row 19
+GBR,2025-04-09,7. Work – applications made in the UK,Innovator Founder – main applicant and dependants,"£1,486",1590.0,GBP,uk_fees_apr2025,table 7 row 2
+GBR,2025-04-09,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List- Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 3 years or less [footnote 2] [footnote 3] - main applicant and dependants,£284,304.0,GBP,uk_fees_apr2025,table 7 row 20
+GBR,2025-04-09,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 3 years [footnote 2] [footnote 3] - main applicant and dependants,£551,590.0,GBP,uk_fees_apr2025,table 7 row 21
+GBR,2025-04-09,7. Work – applications made in the UK,T2 Minister of Religion – main applicant and dependants,£827,885.0,GBP,uk_fees_apr2025,table 7 row 22
+GBR,2025-04-09,7. Work – applications made in the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 12 months or less [footnote 2] - main applicant and dependants",£298,319.0,GBP,uk_fees_apr2025,table 7 row 23
+GBR,2025-04-09,7. Work – applications made in the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 12 months [footnote 2] - main applicant and dependants",£827,885.0,GBP,uk_fees_apr2025,table 7 row 24
+GBR,2025-04-09,7. Work – applications made in the UK,"Temporary Worker – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement Worker, Government Authorised Exchange Worker and Youth Mobility Scheme – main applicant and dependants",£298,319.0,GBP,uk_fees_apr2025,table 7 row 25
+GBR,2025-04-09,7. Work – applications made in the UK,Representative of an overseas business – main applicant and dependants,£827,885.0,GBP,uk_fees_apr2025,table 7 row 26
+GBR,2025-04-09,7. Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker – up to 3 years – main applicant and dependants,£827,885.0,GBP,uk_fees_apr2025,table 7 row 27
+GBR,2025-04-09,7. Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years – main applicant and dependants,"£1,636",1751.0,GBP,uk_fees_apr2025,table 7 row 28
+GBR,2025-04-09,7. Work – applications made in the UK,Global Business Mobility – Graduate Trainee – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 7 row 29
+GBR,2025-04-09,7. Work – applications made in the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_apr2025,table 7 row 3
+GBR,2025-04-09,7. Work – applications made in the UK,Global Business Mobility – Service Supplier – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 7 row 30
+GBR,2025-04-09,7. Work – applications made in the UK,Global Business Mobility – UK Expansion Worker – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 7 row 31
+GBR,2025-04-09,7. Work – applications made in the UK,Global Business Mobility – Secondment Worker – main applicant and dependants,£298,319.0,GBP,uk_fees_apr2025,table 7 row 32
+GBR,2025-04-09,7. Work – applications made in the UK,Scale-up – main applicant and dependants,£822,880.0,GBP,uk_fees_apr2025,table 7 row 33
+GBR,2025-04-09,7. Work – applications made in the UK,High Potential Individual – main applicant and dependants,£822,880.0,GBP,uk_fees_apr2025,table 7 row 34
+GBR,2025-04-09,7. Work – applications made in the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,£500,500.0,GBP,uk_fees_apr2025,table 7 row 4
+GBR,2025-04-09,7. Work – applications made in the UK,Start-up – main applicant and dependants,£584,625.0,GBP,uk_fees_apr2025,table 7 row 5
+GBR,2025-04-09,7. Work – applications made in the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£524,561.0,GBP,uk_fees_apr2025,table 7 row 6
+GBR,2025-04-09,7. Work – applications made in the UK,Global Talent – main applicant – where Approval Letter is required,£192,205.0,GBP,uk_fees_apr2025,table 7 row 7
+GBR,2025-04-09,7. Work – applications made in the UK,Global Talent – main applicant – where Approval Letter is not required,£716,766.0,GBP,uk_fees_apr2025,table 7 row 8
+GBR,2025-04-09,7. Work – applications made in the UK,Global Talent – dependants only,£716,766.0,GBP,uk_fees_apr2025,table 7 row 9
+GBR,2025-04-09,8. Study – applications made in the UK,Student – main applicant and dependants,£490,524.0,GBP,uk_fees_apr2025,table 8 row 2
+GBR,2025-04-09,8. Study – applications made in the UK,Child student,£490,524.0,GBP,uk_fees_apr2025,table 8 row 3
+GBR,2025-04-09,9. Other applications made in the UK,"Replacement Biometric Residence Permit which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_apr2025,table 9 row 10
+GBR,2025-04-09,9. Other applications made in the UK,Travel Document – Certificate of travel – adult  (effective from 10 April 2025),£280,300.0,GBP,uk_fees_apr2025,table 9 row 11
+GBR,2025-04-09,9. Other applications made in the UK,Travel Document – Certificate of travel – child (effective from 10 April 2025),£141,151.0,GBP,uk_fees_apr2025,table 9 row 12
+GBR,2025-04-09,9. Other applications made in the UK,Travel Document – Convention travel document – adult (effective from 10 April 2025),£82,94.5,GBP,uk_fees_apr2025,table 9 row 13
+GBR,2025-04-09,9. Other applications made in the UK,Travel Document – Convention travel document – child (effective from 10 April 2025),£53,61.5,GBP,uk_fees_apr2025,table 9 row 14
+GBR,2025-04-09,9. Other applications made in the UK,Administrative Review,£80,80.0,GBP,uk_fees_apr2025,table 9 row 15
+GBR,2025-04-09,9. Other applications made in the UK,Life in the UK test,£50,50.0,GBP,uk_fees_apr2025,table 9 row 16
+GBR,2025-04-09,9. Other applications made in the UK,Visitor Extension – main applicant and dependants,"£1,000",1100.0,GBP,uk_fees_apr2025,table 9 row 2
+GBR,2025-04-09,9. Other applications made in the UK,Leave to enter for persons in the UK who are liable to immigration detention,"£1,258",1321.0,GBP,uk_fees_apr2025,table 9 row 3
+GBR,2025-04-09,9. Other applications made in the UK,Leave to remain– Other,"£1,258",1321.0,GBP,uk_fees_apr2025,table 9 row 4
+GBR,2025-04-09,9. Other applications made in the UK,Hong Kong British National (In-country) for 30 months – main applicant and dependants,£180,193.0,GBP,uk_fees_apr2025,table 9 row 5
+GBR,2025-04-09,9. Other applications made in the UK,Hong Kong British National (In-country) for 5 years – main applicant and dependants,£250,268.0,GBP,uk_fees_apr2025,table 9 row 6
+GBR,2025-04-09,9. Other applications made in the UK,Processing an application which is subsequently rejected as invalid,£25,28.0,GBP,uk_fees_apr2025,table 9 row 7
+GBR,2025-04-09,9. Other applications made in the UK,Indefinite leave to remain – main applicants and dependants,"£2,885",3029.0,GBP,uk_fees_apr2025,table 9 row 8
+GBR,2025-04-09,9. Other applications made in the UK,"Replacement Biometric Residence Card (issued under the EU Settlement Scheme) which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_apr2025,table 9 row 9
+GBR,2026-04-08,1. Visas and applications made outside the UK,Visa for the purpose of joining a ship or aircraft as a member of the crew of that ship or aircraft,£70,74.5,GBP,uk_fees_apr2026,table 1 row 10
+GBR,2026-04-08,1. Visas and applications made outside the UK,Single-entry visa to replace a Biometric Residence Permit (BRP),£154,154.0,GBP,uk_fees_apr2026,table 1 row 11
+GBR,2026-04-08,1. Visas and applications made outside the UK,Certificate of Entitlement Nationality Right of Abode (outside the UK),£589,589.0,GBP,uk_fees_apr2026,table 1 row 12
+GBR,2026-04-08,1. Visas and applications made outside the UK,Transfer of Conditions (Vignette Transfer) application made overseas,£154,154.0,GBP,uk_fees_apr2026,table 1 row 13
+GBR,2026-04-08,1. Visas and applications made outside the UK,Other visa,£682,726.0,GBP,uk_fees_apr2026,table 1 row 14
+GBR,2026-04-08,1. Visas and applications made outside the UK,Hong Kong British National (Overseas) for 30 months - main applicant and dependants,£193,206.0,GBP,uk_fees_apr2026,table 1 row 15
+GBR,2026-04-08,1. Visas and applications made outside the UK,Hong Kong British National (Overseas) for 5 years - main applicant and dependants,£268,285.0,GBP,uk_fees_apr2026,table 1 row 16
+GBR,2026-04-08,1. Visas and applications made outside the UK,Route to Settlement,"£1,938",2064.0,GBP,uk_fees_apr2026,table 1 row 17
+GBR,2026-04-08,1. Visas and applications made outside the UK,Route to Settlement - other dependant relative,"£3,413",3635.0,GBP,uk_fees_apr2026,table 1 row 18
+GBR,2026-04-08,1. Visas and applications made outside the UK,Route to Settlement - refugee dependant relative,£424,452.0,GBP,uk_fees_apr2026,table 1 row 19
+GBR,2026-04-08,1. Visas and applications made outside the UK,Visit visa – short up to 6 months,£127,135.0,GBP,uk_fees_apr2026,table 1 row 2
+GBR,2026-04-08,1. Visas and applications made outside the UK,Indefinite leave to enter the UK as the dependant of an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£3,029",3226.0,GBP,uk_fees_apr2026,table 1 row 20
+GBR,2026-04-08,1. Visas and applications made outside the UK,Indefinite leave to enter the UK as an HM Armed Forces service leaver or a member of HM Armed Forces under Appendix HM Armed Forces to the Immigration Rules,"£3,029",3226.0,GBP,uk_fees_apr2026,table 1 row 21
+GBR,2026-04-08,1. Visas and applications made outside the UK,Call out/out of hours fee (per hour/part hour) - service of consular officers,£142,142.0,GBP,uk_fees_apr2026,table 1 row 22
+GBR,2026-04-08,1. Visas and applications made outside the UK,"Receiving, preparing and forwarding documents - consular functions",£141,141.0,GBP,uk_fees_apr2026,table 1 row 23
+GBR,2026-04-08,1. Visas and applications made outside the UK,Administrative review,£80,80.0,GBP,uk_fees_apr2026,table 1 row 24
+GBR,2026-04-08,1. Visas and applications made outside the UK,electronic travel authorisation (ETA),£16,20.0,GBP,uk_fees_apr2026,table 1 row 25
+GBR,2026-04-08,1. Visas and applications made outside the UK,Indefinite leave to enter the UK as a victim of domestic abuse and dependent children under Appendix Victim of Domestic Abuse to the Immigration Rules,"£3,029",3226.0,GBP,uk_fees_apr2026,table 1 row 26
+GBR,2026-04-08,1. Visas and applications made outside the UK,Visit visa – long up to 2 years [footnote 1],£475,506.0,GBP,uk_fees_apr2026,table 1 row 3
+GBR,2026-04-08,1. Visas and applications made outside the UK,Visit visa – long up to 5 years,£848,903.0,GBP,uk_fees_apr2026,table 1 row 4
+GBR,2026-04-08,1. Visas and applications made outside the UK,Visit visa – long up to 10 years,"£1,059",1128.0,GBP,uk_fees_apr2026,table 1 row 5
+GBR,2026-04-08,1. Visas and applications made outside the UK,Visiting academic - more than 6 months but no more than 12 months,£220,234.0,GBP,uk_fees_apr2026,table 1 row 6
+GBR,2026-04-08,1. Visas and applications made outside the UK,Private medical treatment visa - more than 6 months but not more than 11 months,£220,234.0,GBP,uk_fees_apr2026,table 1 row 7
+GBR,2026-04-08,1. Visas and applications made outside the UK,Transit visa - (direct airside transit),£39,41.5,GBP,uk_fees_apr2026,table 1 row 8
+GBR,2026-04-08,1. Visas and applications made outside the UK,Transit visit visa - (landside transit),£70,74.5,GBP,uk_fees_apr2026,table 1 row 9
+GBR,2026-04-08,10. Nationality,"Nationality registration - British overseas territory citizen, British overseas citizens, British Subjects, British protected persons - adult",£964,1027.0,GBP,uk_fees_apr2026,table 10 row 10
+GBR,2026-04-08,10. Nationality,"Nationality registration - British overseas territory citizen, British overseas citizens, British Subjects, British protected persons - child",£810,863.0,GBP,uk_fees_apr2026,table 10 row 11
+GBR,2026-04-08,10. Nationality,Renunciation of nationality,£482,513.0,GBP,uk_fees_apr2026,table 10 row 12
+GBR,2026-04-08,10. Nationality,Certificate of Entitlement Nationality Right of Abode (In the UK),£589,589.0,GBP,uk_fees_apr2026,table 10 row 13
+GBR,2026-04-08,10. Nationality,Nationality review,£482,513.0,GBP,uk_fees_apr2026,table 10 row 14
+GBR,2026-04-08,10. Nationality,Status Letter (Nationality),£459,489.0,GBP,uk_fees_apr2026,table 10 row 15
+GBR,2026-04-08,10. Nationality,Non-acquisition Letter (Nationality),£459,489.0,GBP,uk_fees_apr2026,table 10 row 16
+GBR,2026-04-08,10. Nationality,Nationality correction to certificate,£428,456.0,GBP,uk_fees_apr2026,table 10 row 17
+GBR,2026-04-08,10. Nationality,"Nationality - supply of a certified copy of a notice, certificate, order or declaration",£428,456.0,GBP,uk_fees_apr2026,table 10 row 18
+GBR,2026-04-08,10. Nationality,Nationality reissued Certificate,£428,456.0,GBP,uk_fees_apr2026,table 10 row 19
+GBR,2026-04-08,10. Nationality,Naturalisation (British citizenship) [footnote 5],"£1,605",1709.0,GBP,uk_fees_apr2026,table 10 row 2
+GBR,2026-04-08,10. Nationality,Naturalisation British overseas territory citizens,"£1,070",1140.0,GBP,uk_fees_apr2026,table 10 row 3
+GBR,2026-04-08,10. Nationality,Nationality registration as a British citizen - adult [footnote 5],"£1,446",1540.0,GBP,uk_fees_apr2026,table 10 row 4
+GBR,2026-04-08,10. Nationality,Nationality registration as a British citizen - child [footnote 6],"£1,214",1000.0,GBP,uk_fees_apr2026,table 10 row 5
+GBR,2026-04-08,10. Nationality,Nationality registration as a British citizen (under provisions for Irish citizens) - adult [footnote 5],£723,723.0,GBP,uk_fees_apr2026,table 10 row 6
+GBR,2026-04-08,10. Nationality,Nationality Registration as a British citizen (under provisions for Irish citizens) - child [footnote 6],£607,607.0,GBP,uk_fees_apr2026,table 10 row 7
+GBR,2026-04-08,10. Nationality,The arrangement of a citizenship ceremony (including the administration of a citizenship oath and pledge at the ceremony).,£130,130.0,GBP,uk_fees_apr2026,table 10 row 8
+GBR,2026-04-08,10. Nationality,"The administration of a citizenship oath, or oath and pledge where the oath, or oath and pledge, are not administered at a citizenship ceremony or by a justice of the peace.",£5,5.0,GBP,uk_fees_apr2026,table 10 row 9
+GBR,2026-04-08,11. Sponsorship,"Worker, Temporary Worker and Student sponsor licence (large sponsor)","£1,579",1682.0,GBP,uk_fees_apr2026,table 11 row 10
+GBR,2026-04-08,11. Sponsorship,Temporary Worker and Student sponsor licence,£574,611.0,GBP,uk_fees_apr2026,table 11 row 11
+GBR,2026-04-08,11. Sponsorship,"Worker sponsor licence (large sponsor), where sponsor currently holds a Temporary Worker and/or Student Sponsor Licence","£1,005",1071.0,GBP,uk_fees_apr2026,table 11 row 12
+GBR,2026-04-08,11. Sponsorship,Endorsement fee for a Scale-up sponsor licence under Endorsing Body Pathway (payable to the endorsing body) excluding VAT,"£1,500",1500.0,GBP,uk_fees_apr2026,table 11 row 13
+GBR,2026-04-08,11. Sponsorship,Student sponsor basic compliance assessment,£574,574.0,GBP,uk_fees_apr2026,table 11 row 14
+GBR,2026-04-08,11. Sponsorship,Sponsor action plan,"£1,579",1579.0,GBP,uk_fees_apr2026,table 11 row 15
+GBR,2026-04-08,11. Sponsorship,"Certificate of Sponsorship (CoS), or approval under Sponsor a Worker [footnote 2] :  Skilled Worker, T2 Minister of Religion, Global Business Mobility – Senior or Specialist Worker",£525,525.0,GBP,uk_fees_apr2026,table 11 row 16
+GBR,2026-04-08,11. Sponsorship,"Certificate of Sponsorship (CoS),  or approval under Sponsor a Worker [footnote 2] :- Temporary Worker including Global Business Mobility - Graduate Trainee, UK expansion Worker, Service Supplier and Secondment Worker route and Scale-up route",£55,55.0,GBP,uk_fees_apr2026,table 11 row 17
+GBR,2026-04-08,11. Sponsorship,"Certificate of Sponsorship (CoS), or approval under Sponsor a Worker for International Sportsperson route - Over 12 Months [footnote 2]",£525,525.0,GBP,uk_fees_apr2026,table 11 row 18
+GBR,2026-04-08,11. Sponsorship,"Certificate of Sponsorship (CoS), or approval under Sponsor a Worker for International Sportsperson route - Up to 12 months or less [footnote 2]",£55,55.0,GBP,uk_fees_apr2026,table 11 row 19
+GBR,2026-04-08,11. Sponsorship,The expedited processing of a sponsorship management request made by a Worker sponsor or Temporary worker sponsor,£350,350.0,GBP,uk_fees_apr2026,table 11 row 2
+GBR,2026-04-08,11. Sponsorship,"Confirmation of Acceptance for Study (CAS) for student, child student",£55,55.0,GBP,uk_fees_apr2026,table 11 row 20
+GBR,2026-04-08,11. Sponsorship,Priority service for expedited processing of sponsor licence applications,£750,750.0,GBP,uk_fees_apr2026,table 11 row 3
+GBR,2026-04-08,11. Sponsorship,Worker sponsor licence (large sponsor ),"£1,579",1682.0,GBP,uk_fees_apr2026,table 11 row 4
+GBR,2026-04-08,11. Sponsorship,Worker sponsor licence (small sponsor),£574,611.0,GBP,uk_fees_apr2026,table 11 row 5
+GBR,2026-04-08,11. Sponsorship,Student sponsor licence,£574,611.0,GBP,uk_fees_apr2026,table 11 row 6
+GBR,2026-04-08,11. Sponsorship,Temporary Worker sponsor licence,£574,611.0,GBP,uk_fees_apr2026,table 11 row 7
+GBR,2026-04-08,11. Sponsorship,Worker and Temporary Worker sponsor licence (large sponsor),"£1,579",1682.0,GBP,uk_fees_apr2026,table 11 row 8
+GBR,2026-04-08,11. Sponsorship,Worker and Student sponsor licence (large sponsor),"£1,579",1682.0,GBP,uk_fees_apr2026,table 11 row 9
+GBR,2026-04-08,12. Assessment of an overseas qualification – applications made both outside the UK and in the UK,"For a recognised standard of overseas qualification including, if requested, a recognised appropriate level of English language",£210,210.0,GBP,uk_fees_apr2026,table 12 row 2
+GBR,2026-04-08,2. Work – applications made outside the UK,Tier 1 (Exceptional Talent) - dependants only,£766,766.0,GBP,uk_fees_apr2026,table 2 row 10
+GBR,2026-04-08,2. Work – applications made outside the UK,Tier 1 (Entrepreneur) - dependants only,"£1,274",1357.0,GBP,uk_fees_apr2026,table 2 row 11
+GBR,2026-04-08,2. Work – applications made outside the UK,Tier 1 (Investor) - main applicant and dependants,"£2,000",2000.0,GBP,uk_fees_apr2026,table 2 row 12
+GBR,2026-04-08,2. Work – applications made outside the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for three years or less [footnote 2] - main applicant and dependants",£769,819.0,GBP,uk_fees_apr2026,table 2 row 13
+GBR,2026-04-08,2. Work – applications made outside the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over three years [footnote 2] - main applicant and dependants","£1,519",1618.0,GBP,uk_fees_apr2026,table 2 row 14
+GBR,2026-04-08,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for three years or less [footnote 2] - main applicant and dependants,£590,628.0,GBP,uk_fees_apr2026,table 2 row 15
+GBR,2026-04-08,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been  issued or approval to sponsor under Sponsor a Worker has been given for over three years [footnote 2] - main applicant and dependants,"£1,160",1235.0,GBP,uk_fees_apr2026,table 2 row 16
+GBR,2026-04-08,2. Work – applications made outside the UK,Skilled Worker - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for three years or less [footnote 2] [footnote 3] - main applicant and dependants,£304,324.0,GBP,uk_fees_apr2026,table 2 row 17
+GBR,2026-04-08,2. Work – applications made outside the UK,Skilled Worker - Health and Care Visa - where a certificate of sponsorship has been issued or approval to  sponsor under Sponsor a Worker has been given for over three years [footnote 2] [footnote 3] - main applicant and dependants,£590,628.0,GBP,uk_fees_apr2026,table 2 row 18
+GBR,2026-04-08,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to  sponsor under Sponsor a Worker has been given for three years or less [footnote 2] [footnote 3] - main applicant and dependants,£304,324.0,GBP,uk_fees_apr2026,table 2 row 19
+GBR,2026-04-08,2. Work – applications made outside the UK,Innovator Founder - main applicant and dependants,"£1,274",1357.0,GBP,uk_fees_apr2026,table 2 row 2
+GBR,2026-04-08,2. Work – applications made outside the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over three years [footnote 2] [footnote 3] - main applicant and dependants,£590,628.0,GBP,uk_fees_apr2026,table 2 row 20
+GBR,2026-04-08,2. Work – applications made outside the UK,T2 Minister of Religion - main applicant and dependants,£769,819.0,GBP,uk_fees_apr2026,table 2 row 21
+GBR,2026-04-08,2. Work – applications made outside the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 12 months or less [footnote 2] - main applicant and dependants",£319,340.0,GBP,uk_fees_apr2026,table 2 row 22
+GBR,2026-04-08,2. Work – applications made outside the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 12 months [footnote 2] - main applicant and dependants",£769,819.0,GBP,uk_fees_apr2026,table 2 row 23
+GBR,2026-04-08,2. Work – applications made outside the UK,"Temporary Work – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement, Government Authorised Exchange, Youth Mobility Scheme and India young professionals scheme visa - main applicant and dependants",£319,340.0,GBP,uk_fees_apr2026,table 2 row 24
+GBR,2026-04-08,2. Work – applications made outside the UK,Representative of an overseas business - main applicant and dependants,£769,819.0,GBP,uk_fees_apr2026,table 2 row 25
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker - up to 3 years - main applicant and dependants,£769,819.0,GBP,uk_fees_apr2026,table 2 row 26
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years -main applicant and dependants,"£1,519",1618.0,GBP,uk_fees_apr2026,table 2 row 27
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Business Mobility – Graduate Trainee - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 2 row 28
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Business Mobility – Service Supplier - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 2 row 29
+GBR,2026-04-08,2. Work – applications made outside the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_apr2026,table 2 row 3
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Business Mobility – UK Expansion Worker - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 2 row 30
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Business Mobility – Secondment Worker - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 2 row 31
+GBR,2026-04-08,2. Work – applications made outside the UK,Scale-up - main applicant and dependants,£880,937.0,GBP,uk_fees_apr2026,table 2 row 32
+GBR,2026-04-08,2. Work – applications made outside the UK,High Potential Individual - main applicant and dependants,£880,880.0,GBP,uk_fees_apr2026,table 2 row 33
+GBR,2026-04-08,2. Work – applications made outside the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,£500,500.0,GBP,uk_fees_apr2026,table 2 row 4
+GBR,2026-04-08,2. Work – applications made outside the UK,Start-up - main applicant and dependants,£465,495.0,GBP,uk_fees_apr2026,table 2 row 5
+GBR,2026-04-08,2. Work – applications made outside the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£561,561.0,GBP,uk_fees_apr2026,table 2 row 6
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Talent - main applicant - where Approval Letter is required,£205,205.0,GBP,uk_fees_apr2026,table 2 row 7
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Talent - main applicant - where Approval Letter is not required,£766,766.0,GBP,uk_fees_apr2026,table 2 row 8
+GBR,2026-04-08,2. Work – applications made outside the UK,Global Talent - dependants only,£766,766.0,GBP,uk_fees_apr2026,table 2 row 9
+GBR,2026-04-08,3. Study – applications made outside the UK,Student - main applicant and dependants,£524,558.0,GBP,uk_fees_apr2026,table 3 row 2
+GBR,2026-04-08,3. Study – applications made outside the UK,Child Student,£524,558.0,GBP,uk_fees_apr2026,table 3 row 3
+GBR,2026-04-08,3. Study – applications made outside the UK,Short term student studying English language for more than 6 months but not more than 11 months,£214,228.0,GBP,uk_fees_apr2026,table 3 row 4
+GBR,2026-04-08,4. Optional premium services outside the UK,Priority Visa service - Settlement,£500,500.0,GBP,uk_fees_apr2026,table 4 row 2
+GBR,2026-04-08,4. Optional premium services outside the UK,Priority Visa service - Non-Settlement,£500,500.0,GBP,uk_fees_apr2026,table 4 row 3
+GBR,2026-04-08,4. Optional premium services outside the UK,Super priority visa service,"£1,000",1000.0,GBP,uk_fees_apr2026,table 4 row 4
+GBR,2026-04-08,4. Optional premium services outside the UK,User Pays Visa Application service,£76.50,76.5,GBP,uk_fees_apr2026,table 4 row 5
+GBR,2026-04-08,4. Optional premium services outside the UK,The provision of an immigration officer to provide any premium service relating to entry into or transit through the United Kingdom (per hour per officer),£150,150.0,GBP,uk_fees_apr2026,table 4 row 6
+GBR,2026-04-08,4. Optional premium services outside the UK,International Contact Centre - Email Service (per query),£2.74,2.74,GBP,uk_fees_apr2026,table 4 row 7
+GBR,2026-04-08,4. Optional premium services outside the UK,International Contact Centre - Telephone Helpline (per minute),£0.69,0.69,GBP,uk_fees_apr2026,table 4 row 8
+GBR,2026-04-08,5. Optional premium services in the UK,Super Priority service,"£1,000",1000.0,GBP,uk_fees_apr2026,table 5 row 2
+GBR,2026-04-08,5. Optional premium services in the UK,Expedited processing - Priority service,£500,500.0,GBP,uk_fees_apr2026,table 5 row 3
+GBR,2026-04-08,5. Optional premium services in the UK,On-Demand service (Mobile Biometric Enrolment) (per hour per representative of the contractor providing the service),£650,650.0,GBP,uk_fees_apr2026,table 5 row 4
+GBR,2026-04-08,5. Optional premium services in the UK,Premium status checks and advice - Administrative Officer (per minute) [footnote 4],£0.80,0.8,GBP,uk_fees_apr2026,table 5 row 5
+GBR,2026-04-08,5. Optional premium services in the UK,"Premium status checks, advice or training - Executive Officer (inside office hours) (per minute) [footnote 4]",£0.88,0.88,GBP,uk_fees_apr2026,table 5 row 6
+GBR,2026-04-08,5. Optional premium services in the UK,"Premium status checks, advice or training - Executive Officer (outside office hours) (per minute) [footnote 4]",£1.10,1.1,GBP,uk_fees_apr2026,table 5 row 7
+GBR,2026-04-08,5. Optional premium services in the UK,"Premium status checks, advice or training - Higher Executive Officer (inside office hours) (per minute) [footnote 4]",£0.97,0.97,GBP,uk_fees_apr2026,table 5 row 8
+GBR,2026-04-08,5. Optional premium services in the UK,"Premium status checks, advice or training - Higher Executive Officer (outside office hours) (per minute) [footnote 4]",£1.23,1.23,GBP,uk_fees_apr2026,table 5 row 9
+GBR,2026-04-08,6. Optional premium services at the border,Registered Traveller (Adult) - Yearly Subscription (per year),£50,50.0,GBP,uk_fees_apr2026,table 6 row 2
+GBR,2026-04-08,6. Optional premium services at the border,Registered Traveller (Child) - Yearly Subscription (per year),£24,24.0,GBP,uk_fees_apr2026,table 6 row 3
+GBR,2026-04-08,6. Optional premium services at the border,Registered Traveller - Registration of New Documents,£20,20.0,GBP,uk_fees_apr2026,table 6 row 4
+GBR,2026-04-08,6. Optional premium services at the border,Fast Track - Heathrow,£10,10.0,GBP,uk_fees_apr2026,table 6 row 5
+GBR,2026-04-08,6. Optional premium services at the border,Fast track - Other ports of entry,£10,10.0,GBP,uk_fees_apr2026,table 6 row 6
+GBR,2026-04-08,6. Optional premium services at the border,"The provision of an immigration officer to deliver any premium service, to a Government Department, relating to entry into or transit through the United Kingdom",£72.27,72.27,GBP,uk_fees_apr2026,table 6 row 7
+GBR,2026-04-08,6. Optional premium services at the border,"The provision of an immigration officer to deliver any premium service, relating to entry into or transit through the United Kingdom (per hour per officer)",£150,150.0,GBP,uk_fees_apr2026,table 6 row 8
+GBR,2026-04-08,7. Work – applications made in the UK,Graduate Route – main applicant and dependants,£880,937.0,GBP,uk_fees_apr2026,table 7 row 10
+GBR,2026-04-08,7. Work – applications made in the UK,Tier 1 (Exceptional Talent) - dependants only,£766,766.0,GBP,uk_fees_apr2026,table 7 row 11
+GBR,2026-04-08,7. Work – applications made in the UK,Tier 1 (Entrepreneur) - main applicant and dependants,"£1,590",1693.0,GBP,uk_fees_apr2026,table 7 row 12
+GBR,2026-04-08,7. Work – applications made in the UK,Tier 1 (Investor) - main applicant and dependants,"£2,000",2000.0,GBP,uk_fees_apr2026,table 7 row 13
+GBR,2026-04-08,7. Work – applications made in the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for three years or less [footnote 2] - main applicant and dependants",£885,943.0,GBP,uk_fees_apr2026,table 7 row 14
+GBR,2026-04-08,7. Work – applications made in the UK,"Skilled Worker, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over three years [footnote 2] - main applicant and dependants","£1,751",1865.0,GBP,uk_fees_apr2026,table 7 row 15
+GBR,2026-04-08,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for three years or less [footnote 2] - main applicant and dependants,£590,628.0,GBP,uk_fees_apr2026,table 7 row 16
+GBR,2026-04-08,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over three years [footnote 2] - main applicant and dependants,"£1,160",1235.0,GBP,uk_fees_apr2026,table 7 row 17
+GBR,2026-04-08,7. Work – applications made in the UK,Skilled Worker - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for three years or less [footnote 2] [footnote 3] - main applicant and dependants,£304,324.0,GBP,uk_fees_apr2026,table 7 row 18
+GBR,2026-04-08,7. Work – applications made in the UK,Skilled Worker - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over three years [footnote 2] [footnote 3] - main applicant and dependants,£590,628.0,GBP,uk_fees_apr2026,table 7 row 19
+GBR,2026-04-08,7. Work – applications made in the UK,Innovator Founder - main applicant and dependants,"£1,590",1693.0,GBP,uk_fees_apr2026,table 7 row 2
+GBR,2026-04-08,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for three years or less [footnote 2] [footnote 3] - main applicant and dependants,£304,324.0,GBP,uk_fees_apr2026,table 7 row 20
+GBR,2026-04-08,7. Work – applications made in the UK,Skilled Worker - a job on the Immigration Salary List - Health and Care Visa - where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over three years [footnote 2] [footnote 3] - main applicant and dependants,£590,628.0,GBP,uk_fees_apr2026,table 7 row 21
+GBR,2026-04-08,7. Work – applications made in the UK,T2 Minister of Religion  - main applicant and dependants,£885,943.0,GBP,uk_fees_apr2026,table 7 row 22
+GBR,2026-04-08,7. Work – applications made in the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for 12 months or less [footnote 2] - main applicant and dependants",£319,340.0,GBP,uk_fees_apr2026,table 7 row 23
+GBR,2026-04-08,7. Work – applications made in the UK,"International Sportsperson, where a certificate of sponsorship has been issued or approval to sponsor under Sponsor a Worker has been given for over 12 months [footnote 2] - main applicant and dependants",£885,943.0,GBP,uk_fees_apr2026,table 7 row 24
+GBR,2026-04-08,7. Work – applications made in the UK,"Temporary Work – Seasonal Worker, Religious Worker, Charity Worker, Creative Worker, International Agreement, Government Authorised Exchange and Youth Mobility Scheme - main applicant and dependants",£319,340.0,GBP,uk_fees_apr2026,table 7 row 25
+GBR,2026-04-08,7. Work – applications made in the UK,Representative of an overseas business - main applicant and dependants,£885,943.0,GBP,uk_fees_apr2026,table 7 row 26
+GBR,2026-04-08,7. Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker - up to 3 years - main applicant and dependants,£885,943.0,GBP,uk_fees_apr2026,table 7 row 27
+GBR,2026-04-08,7. Work – applications made in the UK,Global Business Mobility – Senior or Specialist Worker – more than 3 years - main applicant and dependants,"£1,751",1865.0,GBP,uk_fees_apr2026,table 7 row 28
+GBR,2026-04-08,7. Work – applications made in the UK,Global Business Mobility – Graduate Trainee - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 7 row 29
+GBR,2026-04-08,7. Work – applications made in the UK,Endorsement fee under Innovator Founder route (payable to endorsing body) excluding VAT,"£1,000",1000.0,GBP,uk_fees_apr2026,table 7 row 3
+GBR,2026-04-08,7. Work – applications made in the UK,Global Business Mobility – Service Supplier - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 7 row 30
+GBR,2026-04-08,7. Work – applications made in the UK,Global Business Mobility – UK Expansion Worker - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 7 row 31
+GBR,2026-04-08,7. Work – applications made in the UK,Global Business Mobility – Secondment Worker - main applicant and dependants,£319,340.0,GBP,uk_fees_apr2026,table 7 row 32
+GBR,2026-04-08,7. Work – applications made in the UK,Scale-up - main applicant and dependants,£880,937.0,GBP,uk_fees_apr2026,table 7 row 33
+GBR,2026-04-08,7. Work – applications made in the UK,High Potential Individual - main applicant and dependants,£880,880.0,GBP,uk_fees_apr2026,table 7 row 34
+GBR,2026-04-08,7. Work – applications made in the UK,Contact point meeting with endorsing body under Innovator Founder route (payable to endorsing body) excluding VAT,£500,500.0,GBP,uk_fees_apr2026,table 7 row 4
+GBR,2026-04-08,7. Work – applications made in the UK,Start-up - main applicant and dependants,£625,666.0,GBP,uk_fees_apr2026,table 7 row 5
+GBR,2026-04-08,7. Work – applications made in the UK,Approval letter from a competent body in respect of an initial application for Global Talent,£561,561.0,GBP,uk_fees_apr2026,table 7 row 6
+GBR,2026-04-08,7. Work – applications made in the UK,Global Talent - main applicant - where Approval Letter is required,£205,205.0,GBP,uk_fees_apr2026,table 7 row 7
+GBR,2026-04-08,7. Work – applications made in the UK,Global Talent  - main applicant - where Approval Letter is not required,£766,766.0,GBP,uk_fees_apr2026,table 7 row 8
+GBR,2026-04-08,7. Work – applications made in the UK,Global Talent - dependants only,£766,766.0,GBP,uk_fees_apr2026,table 7 row 9
+GBR,2026-04-08,8. Study – applications made in the UK,Student - main applicant and dependants,£524,558.0,GBP,uk_fees_apr2026,table 8 row 2
+GBR,2026-04-08,8. Study – applications made in the UK,Child student,£524,558.0,GBP,uk_fees_apr2026,table 8 row 3
+GBR,2026-04-08,9. Other applications made in the UK,"Replacement Biometric Residence Permit which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_apr2026,table 9 row 10
+GBR,2026-04-08,9. Other applications made in the UK,Travel Document - Certificate of travel - adult,£300,320.0,GBP,uk_fees_apr2026,table 9 row 11
+GBR,2026-04-08,9. Other applications made in the UK,Travel Document - Certificate of travel - child,£151,161.0,GBP,uk_fees_apr2026,table 9 row 12
+GBR,2026-04-08,9. Other applications made in the UK,Travel Document - Convention travel document - adult,£94.50,102.0,GBP,uk_fees_apr2026,table 9 row 13
+GBR,2026-04-08,9. Other applications made in the UK,Travel Document - Convention travel document - child,£61.50,66.5,GBP,uk_fees_apr2026,table 9 row 14
+GBR,2026-04-08,9. Other applications made in the UK,Administrative Review,£80,80.0,GBP,uk_fees_apr2026,table 9 row 15
+GBR,2026-04-08,9. Other applications made in the UK,Life in the UK test,£50,50.0,GBP,uk_fees_apr2026,table 9 row 16
+GBR,2026-04-08,9. Other applications made in the UK,Visitor Extension - main applicant and dependants,"£1,100",1172.0,GBP,uk_fees_apr2026,table 9 row 2
+GBR,2026-04-08,9. Other applications made in the UK,Leave to enter for persons in the UK who are liable to immigration detention,"£1,321",1407.0,GBP,uk_fees_apr2026,table 9 row 3
+GBR,2026-04-08,9. Other applications made in the UK,Leave to remain - Other,"£1,321",1407.0,GBP,uk_fees_apr2026,table 9 row 4
+GBR,2026-04-08,9. Other applications made in the UK,Hong Kong British National (In-Country) for 30 months - main applicant and dependants,£193,206.0,GBP,uk_fees_apr2026,table 9 row 5
+GBR,2026-04-08,9. Other applications made in the UK,Hong Kong British National (In-Country) for 5 years - main applicant and dependants,£268,285.0,GBP,uk_fees_apr2026,table 9 row 6
+GBR,2026-04-08,9. Other applications made in the UK,Processing an application which is subsequently rejected as invalid,£28,30.0,GBP,uk_fees_apr2026,table 9 row 7
+GBR,2026-04-08,9. Other applications made in the UK,Indefinite leave to remain - main applicant and dependants,"£3,029",3226.0,GBP,uk_fees_apr2026,table 9 row 8
+GBR,2026-04-08,9. Other applications made in the UK,"Replacement Biometric Residence Card (issued under the EU Settlement Scheme) which has been lost, stolen, damaged or destroyed",£19,19.0,GBP,uk_fees_apr2026,table 9 row 9

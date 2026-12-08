@@ -1,0 +1,80 @@
+[
+  {
+    "file": "us-history.xlsx",
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FYs97-24_NIVDetailTable.xlsx",
+    "attempts": [
+      [
+        "--proxy",
+        56
+      ],
+      [
+        "--noproxy",
+        56
+      ]
+    ]
+  },
+  {
+    "file": "au-study-index.json",
+    "url": "https://data.gov.au/data/api/3/action/package_show?id=student-visas",
+    "sha256": "b1ce87c3b8fa34da689cfa07fbef8066a0d23acfdbae1101489136156d3a7193",
+    "attempts": [
+      [
+        "--proxy",
+        0
+      ]
+    ]
+  },
+  {
+    "file": "idn-semester.html",
+    "url": "https://bontang.imigrasi.go.id/public/berita/di-tengah-isu-global-imigrasi-catatkan-kenaikan-pnbp-642-dari-sektor-visa-pada-semester-i-tahun-2026",
+    "attempts": [
+      [
+        "--proxy",
+        56
+      ],
+      [
+        "--noproxy",
+        56
+      ]
+    ]
+  },
+  {
+    "file": "usa-index.html",
+    "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-statistics/nonimmigrant-visa-statistics.html",
+    "attempts": [
+      [
+        "--proxy",
+        56
+      ],
+      [
+        "--noproxy",
+        56
+      ]
+    ]
+  },
+  {
+    "file": "us-2023.pdf",
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY23NIVDetailTable.pdf",
+    "attempts": [
+      [
+        "--proxy",
+        56
+      ],
+      [
+        "--noproxy",
+        56
+      ]
+    ]
+  },
+  {
+    "file": "au-study-program.html",
+    "url": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study",
+    "sha256": "9ae09a2295d5b9abb2d3d9dbede41f4894528d13f7d0cacb9da71c8f9c06f4f1",
+    "attempts": [
+      [
+        "--proxy",
+        0
+      ]
+    ]
+  }
+]

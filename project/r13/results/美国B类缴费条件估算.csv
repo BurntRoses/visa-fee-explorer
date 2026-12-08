@@ -1,0 +1,2 @@
+﻿receiver,payer,period,category,unit,scenario_amount,formula,inputs,assumptions
+USA,CHN,FY2024,B non-BCC,USD,160939340.7476886,"B1, B2 and B1/B2 issuances / (1 - reported adjusted B refusal rate) × statutory MRV tariff",us-wayback.xlsx; us_refusal2024; us_refusal_method; us_mrv2023_notice,每人一次缴费，签发量等于去重后的终态签发人数，免缴、跨年、重复缴费和退款均忽略；官方拒签率按年度最后一次决定去重。条件未证实。

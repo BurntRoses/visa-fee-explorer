@@ -1,0 +1,37 @@
+[
+  {
+    "file": "us-niv-1997-2024.xlsx",
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FYs97-24_NIVDetailTable.xlsx",
+    "status": 56,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "file": "gb-vis-sep2026.xlsx",
+    "url": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+    "status": 28,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "file": "jp-2025.pdf",
+    "url": "https://www.mofa.go.jp/files/101048482.pdf",
+    "status": 56,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "file": "au-2025.pdf",
+    "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/administration-immigration-programs-15th-edition.pdf",
+    "status": 0,
+    "bytes": 2040940,
+    "sha256": "c1d493b09c4c5972d60f1a9ac6407c4741b45308fc0945b6d9406d8128afb6e5"
+  },
+  {
+    "file": "us-refusal-method.html",
+    "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-statistics/nonimmigrant-visa-statistics/nonimmigrant-b-visa-adjusted-refusal-rates-by-nationality.html",
+    "status": 56,
+    "bytes": null,
+    "sha256": null
+  }
+]

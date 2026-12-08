@@ -1,0 +1,44 @@
+[
+  {
+    "file": "vn-mofa-2025-h1.pdf",
+    "url": "https://mofa.gov.vn/documents/11471/0/NG%C3%82N%2BS%C3%81CH%2BSAU-K%C3%8DTUYEN%2BHOAN%2BTHANH.pdf/c2d7a4d8-fab8-0610-d01c-1e50ffda6321?download=true",
+    "status": "HTTP Error 404: ",
+    "accessed": "2026-12-09"
+  },
+  {
+    "file": "tr-budget-2025.html",
+    "url": "https://www.sbb.gov.tr/2025-yili-aralik-ayi-merkezi-yonetim-butce-gerceklesmeleri/",
+    "status": "HTTP Error 404: Not Found",
+    "accessed": "2026-12-09"
+  },
+  {
+    "file": "ca-open-vf.html",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/open-data.html",
+    "status": "The read operation timed out",
+    "accessed": "2026-12-09"
+  },
+  {
+    "file": "us-annual-index-live.html",
+    "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-statistics/annual-reports.html",
+    "status": "HTTP Error 403: Forbidden",
+    "accessed": "2026-12-09"
+  },
+  {
+    "file": "cn-nia-2025-release.html",
+    "url": "https://www.nia.gov.cn/n741435/n1194535/n1888924/n1888926/c1768599/content.html",
+    "status": "HTTP Error 404: Not Found",
+    "accessed": "2026-12-09"
+  },
+  {
+    "file": "vn-mofa-h1-2025.pdf",
+    "url": "https://mofa.gov.vn/documents/11471/0/NG%C3%82N+S%C3%81CH+SAU-K%C3%8DTUYEN+HOAN+THANH.pdf/c2d7a4d8-fab8-0610-d01c-1e50ffda6321?download=true&version=1.0",
+    "status": "no valid PDF",
+    "accessed": "2026-12-09"
+  },
+  {
+    "file": "vn-mofa-h1-2025.pdf",
+    "url": "https://mofa.gov.vn/documents/11471/0/NG%C3%82N+S%C3%81CH+SAU-K%C3%8DTUYEN+HOAN+THANH.pdf/c2d7a4d8-fab8-0610-d01c-1e50ffda6321?t=1754585119188",
+    "status": "no valid PDF",
+    "accessed": "2026-12-09"
+  }
+]

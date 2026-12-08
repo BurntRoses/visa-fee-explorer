@@ -1,0 +1,122 @@
+[
+  {
+    "check": "静态网页 默认严格模式",
+    "pass": true
+  },
+  {
+    "check": "静态网页 两地短访零值",
+    "pass": true
+  },
+  {
+    "check": "静态网页 短访导出",
+    "pass": true
+  },
+  {
+    "check": "静态网页 缺年",
+    "pass": true
+  },
+  {
+    "check": "静态网页 法国固定账户",
+    "pass": true
+  },
+  {
+    "check": "静态网页 缺失账户",
+    "pass": true
+  },
+  {
+    "check": "静态网页 保留完整分母",
+    "pass": true
+  },
+  {
+    "check": "静态网页 澳洲未归属",
+    "pass": true
+  },
+  {
+    "check": "静态网页 韩国签发原表",
+    "pass": true
+  },
+  {
+    "check": "静态网页 澳洲标准费",
+    "pass": true
+  },
+  {
+    "check": "静态网页 情景导出溯源",
+    "pass": true
+  },
+  {
+    "check": "静态网页 澳洲确认收入",
+    "pass": true
+  },
+  {
+    "check": "静态网页 页面宽度",
+    "pass": true
+  },
+  {
+    "check": "静态网页 历史图形可见",
+    "pass": true
+  },
+  {
+    "check": "静态网页 浏览器脚本错误",
+    "pass": true
+  },
+  {
+    "check": "离线手机 默认严格模式",
+    "pass": true
+  },
+  {
+    "check": "离线手机 两地短访零值",
+    "pass": true
+  },
+  {
+    "check": "离线手机 短访导出",
+    "pass": true
+  },
+  {
+    "check": "离线手机 缺年",
+    "pass": true
+  },
+  {
+    "check": "离线手机 法国固定账户",
+    "pass": true
+  },
+  {
+    "check": "离线手机 缺失账户",
+    "pass": true
+  },
+  {
+    "check": "离线手机 保留完整分母",
+    "pass": true
+  },
+  {
+    "check": "离线手机 澳洲未归属",
+    "pass": true
+  },
+  {
+    "check": "离线手机 韩国签发原表",
+    "pass": true
+  },
+  {
+    "check": "离线手机 澳洲标准费",
+    "pass": true
+  },
+  {
+    "check": "离线手机 情景导出溯源",
+    "pass": true
+  },
+  {
+    "check": "离线手机 澳洲确认收入",
+    "pass": true
+  },
+  {
+    "check": "离线手机 页面宽度",
+    "pass": true
+  },
+  {
+    "check": "离线手机 历史图形可见",
+    "pass": true
+  },
+  {
+    "check": "离线手机 浏览器脚本错误",
+    "pass": true
+  }
+]

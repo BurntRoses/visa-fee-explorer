@@ -1,0 +1,1575 @@
+﻿receiver,raw_class,source,unified_class
+AUS,Family stream,au-migration-2025.pdf,family
+AUS,Skill stream,au-migration-2025.pdf,skilled_migration
+AUS,Foreign Affairs or Defence Sector | Primary | In Australia,au-student-lodged.xlsx,student
+AUS,Foreign Affairs or Defence Sector | Primary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Foreign Affairs or Defence Sector | Secondary | In Australia,au-student-lodged.xlsx,student
+AUS,Foreign Affairs or Defence Sector | Secondary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Higher Education Sector | Primary | In Australia,au-student-lodged.xlsx,student
+AUS,Higher Education Sector | Primary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Higher Education Sector | Secondary | In Australia,au-student-lodged.xlsx,student
+AUS,Higher Education Sector | Secondary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Independent ELICOS Sector | Primary | In Australia,au-student-lodged.xlsx,student
+AUS,Independent ELICOS Sector | Primary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Independent ELICOS Sector | Secondary | In Australia,au-student-lodged.xlsx,student
+AUS,Independent ELICOS Sector | Secondary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Non-Award Sector | Primary | In Australia,au-student-lodged.xlsx,student
+AUS,Non-Award Sector | Primary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Non-Award Sector | Secondary | In Australia,au-student-lodged.xlsx,student
+AUS,Non-Award Sector | Secondary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Postgraduate Research Sector | Primary | In Australia,au-student-lodged.xlsx,student
+AUS,Postgraduate Research Sector | Primary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Postgraduate Research Sector | Secondary | In Australia,au-student-lodged.xlsx,student
+AUS,Postgraduate Research Sector | Secondary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Schools Sector | Primary | In Australia,au-student-lodged.xlsx,student
+AUS,Schools Sector | Primary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Schools Sector | Secondary | In Australia,au-student-lodged.xlsx,student
+AUS,Schools Sector | Secondary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Vocational Education and Training Sector | Primary | In Australia,au-student-lodged.xlsx,student
+AUS,Vocational Education and Training Sector | Primary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Vocational Education and Training Sector | Secondary | In Australia,au-student-lodged.xlsx,student
+AUS,Vocational Education and Training Sector | Secondary | Outside Australia,au-student-lodged.xlsx,student
+AUS,Graduate Work Replacement | Primary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Graduate Work Replacement | Secondary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Post-Higher Education Work | Primary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Post-Higher Education Work | Secondary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Post-Study Work Replacement | Primary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Post-Study Work Replacement | Secondary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Post-Vocational Education Work | Primary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Post-Vocational Education Work | Secondary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Second Post-Higher Education Work | Primary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Second Post-Higher Education Work | Secondary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Skilled Australian Sponsored | Primary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Skilled Graduate | Primary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Skilled Graduate | Secondary | not identified,au-temp-graduate.xlsx,post_study_work
+AUS,Child | 101 Child | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 101 Child | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 101 Child | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 102 Adoption | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 445 Dependent Child | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 445 Dependent Child | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 445 Dependent Child | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 445 Dependent Child | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 802 Child | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Child | 802 Child | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 100 Partner | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 100 Partner | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 100 Partner | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 100 Partner | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 101 Child | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 101 Child | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 102 Adoption | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 103 Parent | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 103 Parent | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 103 Parent | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 103 Parent | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 110 Interdependency | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 115 Remaining Relative | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 115 Remaining Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 116 Carer | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 116 Carer | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 117 Orphan Relative | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 117 Orphan Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 300 Prospective Marriage | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 300 Prospective Marriage | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 300 Prospective Marriage | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 300 Prospective Marriage | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 445 Dependent Child | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 445 Dependent Child | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 445 Dependent Child | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 445 Dependent Child | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 801 Partner | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 801 Partner | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 802 Child | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 802 Child | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 804 Aged Parent | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 804 Aged Parent | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 806 Family | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 820 Partner | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 820 Partner | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 835 Remaining Relative | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 835 Remaining Relative | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 836 Carer | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 836 Carer | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 837 Orphan Relative | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 838 Aged Dependent Relative | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,family
+AUS,Skilled | 124 Distinguished Talent | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 191 Permanent Residence (Skilled Regional) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 191 Permanent Residence (Skilled Regional) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 191 Permanent Residence (Skilled Regional) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 191 Permanent Residence (Skilled Regional) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 491 Skilled Work Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 491 Skilled Work Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 491 Skilled Work Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 491 Skilled Work Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 494 Skilled Employer Sponsored Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 494 Skilled Employer Sponsored Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 494 Skilled Employer Sponsored Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 494 Skilled Employer Sponsored Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 858 National Innovation | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 858 National Innovation | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 858 National Innovation | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 858 National Innovation | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 887 Skilled - Regional | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 887 Skilled - Regional | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 888 Business Innovation and Investment (Permanent) | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 888 Business Innovation and Investment (Permanent) | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 888 Business Innovation and Investment (Permanent) | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 890 Business Owner | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 890 Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 893 State/Territory Sponsored Business Investor | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Skilled | 893 State/Territory Sponsored Business Investor | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,skilled_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | Outside Australia,permanent-migration-program-skilled-family0.xlsx,other_migration
+AUS,Special Eligibility | 816 Special Permanent Entry Permit | Primary | In Australia,permanent-migration-program-skilled-family0.xlsx,other_migration
+AUS,Special Eligibility | 816 Special Permanent Entry Permit | Secondary | In Australia,permanent-migration-program-skilled-family0.xlsx,other_migration
+AUS,Child | 101 Child | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Child | 101 Child | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Child | 102 Adoption | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Child | 445 Dependent Child | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Child | 445 Dependent Child | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Child | 802 Child | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Child | 802 Child | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 100 Partner | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 100 Partner | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 101 Child | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 101 Child | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 102 Adoption | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 103 Parent | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 103 Parent | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 115 Remaining Relative | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 115 Remaining Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 116 Carer | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 116 Carer | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 117 Orphan Relative | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 117 Orphan Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 300 Prospective Marriage | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 300 Prospective Marriage | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 310 Interdependency (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 445 Dependent Child | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 445 Dependent Child | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 445 Dependent Child | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 802 Child | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 804 Aged Parent | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 804 Aged Parent | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 820 Partner | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 820 Partner | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 835 Remaining Relative | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 835 Remaining Relative | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 836 Carer | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 836 Carer | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 837 Orphan Relative | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 838 Aged Dependent Relative | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,family
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 881 Skilled - Australian-sponsored Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 882 Skilled - Designated Area-sponsored Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 882 Skilled - Designated Area-sponsored Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 887 Skilled - Regional | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 888 Business Innovation and Investment (Permanent) | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 890 Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 893 State/Territory Sponsored Business Investor | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Skilled | 893 State/Territory Sponsored Business Investor | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,skilled_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | In Australia,permanent-migration-program-skilled-family1.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | In Australia,permanent-migration-program-skilled-family1.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | Outside Australia,permanent-migration-program-skilled-family1.xlsx,other_migration
+AUS,Expert Panel Family | 100 Partner | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 100 Partner | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 300 Prospective Marriage | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 309 Partner (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 309 Partner (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_or_unresolved
+AUS,Family | 100 Partner | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 100 Partner | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 101 Child | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 101 Child | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 102 Adoption | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 102 Adoption | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 103 Parent | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 103 Parent | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 115 Remaining Relative | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 115 Remaining Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 116 Carer | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 116 Carer | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 117 Orphan Relative | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 117 Orphan Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 300 Prospective Marriage | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 300 Prospective Marriage | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 310 Interdependency (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 445 Dependent Child | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 445 Dependent Child | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 802 Child | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 802 Child | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 804 Aged Parent | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 804 Aged Parent | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 820 Partner | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 820 Partner | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 835 Remaining Relative | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 835 Remaining Relative | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 836 Carer | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 836 Carer | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 837 Orphan Relative | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 838 Aged Dependent Relative | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,family
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 162 Investor | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 162 Investor | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 881 Skilled - Australian-sponsored Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 882 Skilled - Designated Area-sponsored Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 888 Business Innovation and Investment (Permanent) | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 888 Business Innovation and Investment (Permanent) | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 890 Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 893 State/Territory Sponsored Business Investor | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Skilled | 893 State/Territory Sponsored Business Investor | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,skilled_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | In Australia,permanent-migration-program-skilled-family2.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | In Australia,permanent-migration-program-skilled-family2.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_migration
+AUS,Special Eligibility | 302 Emergency (Permanent Visa Applicant) | Primary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_migration
+AUS,Special Eligibility | 302 Emergency (Permanent Visa Applicant) | Secondary | Outside Australia,permanent-migration-program-skilled-family2.xlsx,other_migration
+AUS,Expert Panel Family | 100 Partner | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 100 Partner | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 300 Prospective Marriage | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 300 Prospective Marriage | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 309 Partner (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_or_unresolved
+AUS,Expert Panel Family | 309 Partner (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_or_unresolved
+AUS,Family | 100 Partner | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 100 Partner | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 101 Child | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 101 Child | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 102 Adoption | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 103 Parent | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 103 Parent | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 115 Remaining Relative | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 115 Remaining Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 116 Carer | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 116 Carer | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 117 Orphan Relative | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 117 Orphan Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 300 Prospective Marriage | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 300 Prospective Marriage | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 310 Interdependency (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 445 Dependent Child | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 445 Dependent Child | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 802 Child | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 802 Child | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 804 Aged Parent | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 804 Aged Parent | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 806 Family | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 820 Partner | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 820 Partner | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 826 Interdependency | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 835 Remaining Relative | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 835 Remaining Relative | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 836 Carer | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 836 Carer | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 837 Orphan Relative | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 838 Aged Dependent Relative | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,family
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 120 Labour Agreement | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 120 Labour Agreement | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 161 Senior Executive | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 161 Senior Executive | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 162 Investor | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 186 Employer Nomination Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 187 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 188 Business Innovation and Investment (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 189 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 190 Skilled - Nominated | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 489 Skilled - Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 816 Special Permanent Entry Permit | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 816 Special Permanent Entry Permit | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 862 Skilled - Onshore Australian-sponsored New Zealand Citizen | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 881 Skilled - Australian-sponsored Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 882 Skilled - Designated Area-sponsored Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Skilled | 893 State/Territory Sponsored Business Investor | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,skilled_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | Outside Australia,permanent-migration-program-skilled-family3.xlsx,other_migration
+AUS,Special Eligibility | 832 Close Ties | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,other_migration
+AUS,Special Eligibility | 851 Resolution of Status | Primary | In Australia,permanent-migration-program-skilled-family3.xlsx,other_migration
+AUS,Special Eligibility | 851 Resolution of Status | Secondary | In Australia,permanent-migration-program-skilled-family3.xlsx,other_migration
+AUS,Family | 100 Partner | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 100 Partner | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 101 Child | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 101 Child | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 102 Adoption | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 102 Adoption | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 103 Parent | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 103 Parent | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 114 Aged Dependent Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 115 Remaining Relative | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 115 Remaining Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 116 Carer | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 116 Carer | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 117 Orphan Relative | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 117 Orphan Relative | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 143 Contributory Parent (Migrant) | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 173 Contributory Parent (Temporary) | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 300 Prospective Marriage | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 300 Prospective Marriage | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 309 Partner (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 310 Interdependency (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 445 Dependent Child | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 445 Dependent Child | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 802 Child | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 804 Aged Parent | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 804 Aged Parent | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 820 Partner | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 820 Partner | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 826 Interdependency | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 826 Interdependency | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 835 Remaining Relative | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 835 Remaining Relative | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 836 Carer | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 836 Carer | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 837 Orphan Relative | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 838 Aged Dependent Relative | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 838 Aged Dependent Relative | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 864 Contributory Aged-Parent (Residence) | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Family | 884 Contributory Aged-Parent (Temporary) | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,family
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 119 Regional Sponsored Migration Scheme | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 120 Labour Agreement | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 120 Labour Agreement | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 121 Employer Nomination | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 124 Distinguished Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 132 Business Talent | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 160 Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 161 Senior Executive | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 161 Senior Executive | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 162 Investor | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 162 Investor | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 163 State/Territory Sponsored Business Owner | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 164 State/Territory Sponsored Senior Executive | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 165 State/Territory Sponsored Investor | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 175 Skilled - Independent | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 176 Skilled - Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 475 Skilled - Regional Sponsored | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 487 Skilled - Regional Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 495 Skilled - Independent Regional (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 496 Skilled - Designated Area Sponsored (Provisional) | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 845 Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 846 State/Territory Sponsored Regional Established Business in Australia | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 855 Labour Agreement | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 856 Employer Nomination Scheme | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 857 Regional Sponsored Migration Scheme | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 858 Global Talent | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 880 Skilled - Independent Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 881 Skilled - Australian-sponsored Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 881 Skilled - Australian-sponsored Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 882 Skilled - Designated Area-sponsored Overseas Student | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 882 Skilled - Designated Area-sponsored Overseas Student | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 885 Skilled - Independent | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 886 Skilled - Sponsored | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 890 Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Skilled | 892 State/Territory Sponsored Business Owner | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,skilled_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | In Australia,permanent-migration-program-skilled-family4.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Primary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | In Australia,permanent-migration-program-skilled-family4.xlsx,other_migration
+AUS,Special Eligibility | 151 Former Resident | Secondary | Outside Australia,permanent-migration-program-skilled-family4.xlsx,other_migration
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+AUT,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+BEL,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+BGR,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+BGR,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+CAN,new study permits,ca_study-processed,student_permit
+CAN,temporary residents incl extensions,ca_tr-approved,mixed_or_unresolved
+CAN,visitor V-1,ca_visitor_v1,visitor
+CAN,temporary residents incl extensions,r12_ircc_processed_sep2026,mixed_or_unresolved
+CAN,temporary residents incl extensions,r12_ircc_received_sep2026,mixed_or_unresolved
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+CHE,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+CHN,外国人签证证件,cn_nia_2024,mixed_or_unresolved
+CHN,外国人签证证件,cn_nia_2025,mixed_or_unresolved
+COL,PERMANENTE,amx6_co_nationality_month,mixed_or_unresolved
+COL,TEMPORAL,amx6_co_nationality_month,mixed_or_unresolved
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+CZE,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+DEU,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+DNK,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+ESP,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+EST,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+FIN,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+FRA,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+GBR,Family | Family: Child | Family: Child (for immediate settlement) | All,gb-vis-sep2026.xlsx,family
+GBR,Family | Family: Child | Family: Child | All,gb-vis-sep2026.xlsx,family
+GBR,Family | Family: Other | Family: Other (for immediate settlement) | All,gb-vis-sep2026.xlsx,family
+GBR,Family | Family: Other | Family: Other | All,gb-vis-sep2026.xlsx,family
+GBR,Family | Family: Partner | Family: Partner (for immediate settlement) | All,gb-vis-sep2026.xlsx,family
+GBR,Family | Family: Partner | Family: Partner | All,gb-vis-sep2026.xlsx,family
+GBR,Family | Refugee Family Reunion | Refugee Family Reunion | All,gb-vis-sep2026.xlsx,family
+GBR,Other | BN(O) route | BN(O) route | Dependant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | BN(O) route | BN(O) route | Main Applicant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Dep. joining or accompanying | Joining or accompanying: Child | Dependant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Dep. joining or accompanying | Joining or accompanying: Other | Dependant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Dep. joining or accompanying | Joining or accompanying: Partner | Dependant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | EEA Family Permit | EEA Family Permit | All,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | EU Settlement Scheme permits | EU Settlement Scheme Family Permit | All,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | EU Settlement Scheme permits | EU Settlement Scheme Travel Permit | All,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Other settlement visas | Certificate of entitlement to right of abode | Main Applicant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Other settlement visas | Other settlement (indefinite leave) | All,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Other settlement visas | Other settlement (indefinite leave) | Dependant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Other settlement visas | Other settlement (indefinite leave) | Main Applicant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Other temporary visas | Other temporary visas | All,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Other temporary visas | Other temporary visas | Main Applicant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Other temporary visas | Transit | All,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Ukraine Visa Schemes | Ukraine Family Scheme | Main Applicant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Other | Ukraine Visa Schemes | Ukraine Sponsorship Scheme | Main Applicant,gb-vis-sep2026.xlsx,other_or_unresolved
+GBR,Study | Other study | Short-term study (previously Student Visitor) | Main Applicant,gb-vis-sep2026.xlsx,student
+GBR,Study | Other study | Student - legacy route | Dependant,gb-vis-sep2026.xlsx,student
+GBR,Study | Other study | Student - legacy route | Main Applicant,gb-vis-sep2026.xlsx,student
+GBR,Study | Other study | Trainees - doctors & dentists | Main Applicant,gb-vis-sep2026.xlsx,student
+GBR,Study | Sponsored study | Child Student | Main Applicant,gb-vis-sep2026.xlsx,student
+GBR,Study | Sponsored study | Student | Dependant,gb-vis-sep2026.xlsx,student
+GBR,Study | Sponsored study | Student | Main Applicant,gb-vis-sep2026.xlsx,student
+GBR,Study | Sponsored study | Tier 4 - Child Student | Main Applicant,gb-vis-sep2026.xlsx,student
+GBR,Study | Sponsored study | Tier 4 - General Student | Dependant,gb-vis-sep2026.xlsx,student
+GBR,Study | Sponsored study | Tier 4 - General Student | Main Applicant,gb-vis-sep2026.xlsx,student
+GBR,Visitor | Visitor | Visitor | All,gb-vis-sep2026.xlsx,visitor
+GBR,"Work | Investor, business development and talent | Global Talent | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Global Talent | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Innovator Founder | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Innovator Founder | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Investor (previously Tier 1) | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Investor (previously Tier 1) | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Start-up | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Start-up | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Entrepreneur | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Entrepreneur | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Exceptional Talent | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Exceptional Talent | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - General | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - General | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Graduate Entrepreneur | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Graduate Entrepreneur | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Graduate Entrepreneurs | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Other | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Other | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Post Study | Dependant",gb-vis-sep2026.xlsx,work
+GBR,"Work | Investor, business development and talent | Tier 1 - Post Study | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | ECAA Businessperson | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Frontier Worker | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | High Potential Individual | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | High Potential Individual | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | International Graduates Scheme | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,"Work | Other work visas and exemptions | Minister of Religion, Missionary or Member of a Religious Order | Main Applicant",gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Other permit free employment | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Other permit free employment | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Overseas Domestic Worker | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Overseas Domestic Worker | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Private Servants in Diplomatic Households | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Religious Worker | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | UK Ancestry | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | UK Ancestry | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Work Permit | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Work Permit | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Other work visas and exemptions | Working Holidaymakers | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Charity Worker (previously Tier 5) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Creative Worker | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Creative and Sporting (previously Tier 5) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Dependant - Temporary Worker (previously Tier 5) | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Government Authorised Exchange (previously Tier 5) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Graduate Trainee (Global Business Mobility) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | International Agreement (previously Tier 5) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Religious Worker (previously Tier 5) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Seasonal Worker (previously Tier 5) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Secondment Worker (Global Business Mobility) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Service Supplier (Global Business Mobility) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | UK Expansion Worker (Global Business Mobility) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Temporary Worker | Youth Mobility Scheme (previously Tier 5) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Dependant - Global Business Mobility | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Health and Care Worker | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Health and Care Worker | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | International Sportsperson | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | International Sportsperson | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Intra-company Transfer | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Intra-company Transfer | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Minister of Religion (previously Tier 2) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Scale-up Worker | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Scale-up Worker | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Senior or Specialist Worker (Global Business Mobility) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Skilled Worker | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Skilled Worker | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Sportsperson (previously Tier 2) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Tier 2 - Dependant | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Tier 2 - General | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Tier 2 - Intra-company Transfer (Long-term Staff) | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Tier 2 - Intra-company Transfer (Long-term Staff) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Tier 2 - Intra-company Transfer (Short-term Staff) | Dependant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Tier 2 - Intra-company Transfer (Short-term Staff) | Main Applicant,gb-vis-sep2026.xlsx,work
+GBR,Work | Worker | Tier 2 - Intra-company Transfer | Main Applicant,gb-vis-sep2026.xlsx,work
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+GRC,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+HRV,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+HRV,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+HRV,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+HUN,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+ISL,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+ITA,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+JPN,all,hxp_jpn_issued2011,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2012,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2013,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2014,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2015,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2016,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2017,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2018,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2019,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2020,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2021,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2022,mixed_or_unresolved
+JPN,all,hxp_jpn_issued2023,mixed_or_unresolved
+JPN,all,jp_2024_workbook,mixed_or_unresolved
+JPN,all,jp_2025_workbook,mixed_or_unresolved
+KOR,all_overseas_post_visas,kr-nabo-2026.pdf,mixed_or_unresolved
+KOR,A2-00(공무),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,A2-02(국제기구),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C3-01(단기일반),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C3-03(의료관광),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C3-04(일반상용),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C3-06(단기상용),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C4-01(농업단기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C4-02(농업단기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C4-03(어업단기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C4-04(어업단기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,C4-05(기타단기취업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D1-00(문화예술),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D10-03(첨단기술인턴),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D2-01(전문학사),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D2-02(학사유학),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D2-03(석사유학),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D2-04(박사유학),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D2-05(연구유학),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D2-06(교환학생),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D3-01(해투기술연수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D3-11(해외직접),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D4-01(대학부설어학원연수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D4-02(기타기관연수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D4-03(초중고생),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D4-06(사설기관연수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D4-07(외국어연수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D5-00(취재),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D6-00(종교),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D7-01(외국기업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D7-02(내국기업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D8-01(법인에 투자),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D8-03(개인기업투자),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D9-02(수출설비),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,D9-03(선박설비),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E1-00(교수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E10-01(내항선원),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E10-02(어 선 원),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E10-03(순항선원),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E2-01(일반회화강사),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E2-02(학교보조교사),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E3-00(연구),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E4-00(기술지도),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E6-01(예술연예),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E6-02(호텔유흥),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E6-03(운    동),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E7-01(전문인력),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E7-02(준전문인력),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E7-03(일반기능인력),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E7-S1(네거티브고소득자),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E7-S2(네거티브첨단분야종사자점수제),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E8-01(농업장기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E8-02(농업장기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E8-03(어업장기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E8-04(어업장기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E8-05(농업장기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E8-06(어업장기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E8-99(계절근로보조인력),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E9-01(제 조 업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E9-02(건 설 업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E9-03(농  업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E9-04(어    업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E9-05(서비스업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E9-09(임업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,E9-10(광업),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F1-01(방문동거),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F1-05(결혼이민자본국가족),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F1-12(거주배우자등),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F1-15(우수인재 등의 부모),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F1-21(외교가사보조),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F1-22(고액가사보조),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F1-24(전문가사보조),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F2-07(점수우수인력),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F2-71(점수가족),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F2-99(기타장기),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-01(동반),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-02(문화예술),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-04(일반연수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-05(취재),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-06(종교),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-07(주재),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-08(기업투자),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-09(무역경영),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-11(교수),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-12(회화지도),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-13(연구),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-14(기술지도),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-16(예술흥행),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-17(특정활동),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,F3-18(거주가족),kr_yearbook2024_excel,mixed_or_unresolved
+KOR,A2-02(국제기구),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,C3-01(단기일반),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,C3-03(의료관광),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D1-00(문화예술),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D10-03(첨단기술인턴),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D2-01(전문학사),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D2-02(학사유학),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D2-03(석사유학),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D2-04(박사유학),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D2-05(연구유학),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D2-06(교환학생),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D3-11(해외직접),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D4-01(대학부설어학원연수),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D4-02(기타기관연수),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D4-03(초중고생),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D4-06(사설기관연수),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D4-07(외국어연수),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D5-00(취재),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D6-00(종교),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D7-01(외국기업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D7-02(내국기업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D8-01(법인에 투자),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D8-03(개인기업투자),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D9-01(무역고유거래),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D9-02(수출설비),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,D9-03(선박설비),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E1-00(교수),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E10-01(내항선원),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E10-02(어 선 원),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E10-03(순항선원),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E2-01(일반회화강사),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E2-02(학교보조교사),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E3-00(연구),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E4-00(기술지도),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E6-01(예술연예),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E6-02(호텔유흥),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E6-03(운    동),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E7-01(전문인력),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E7-02(준전문인력),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E7-03(일반기능인력),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E7-S1(네거티브고소득자),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E7-S2(네거티브첨단분야종사자점수제),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-01(농업장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-02(농업장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-03(어업장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-04(어업장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-05(농업장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-06(어업장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-07(농업장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E8-99(계절근로보조인력),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E9-01(제 조 업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E9-02(건 설 업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E9-03(농  업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E9-04(어    업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E9-05(서비스업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E9-09(임업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,E9-10(광업),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F1-15(우수인재 등의 부모),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F1-21(외교가사보조),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F1-22(고액가사보조),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F1-24(전문가사보조),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F2-07(점수우수인력),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F2-71(점수가족),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F2-99(기타장기),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-01(동반),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-02(문화예술),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-04(일반연수),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-05(취재),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-06(종교),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-07(주재),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-08(기업투자),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-09(무역경영),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-11(교수),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-12(회화지도),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-13(연구),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-14(기술지도),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-16(예술흥행),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-17(특정활동),kr_yearbook2025_excel,mixed_or_unresolved
+KOR,F3-18(거주가족),kr_yearbook2025_excel,mixed_or_unresolved
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+LTU,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+LUX,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+LVA,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+MLT,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+NLD,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+NOR,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+NZL,student,nz_student_decisions,student
+NZL,visitor,nz_visitor_decisions,visitor
+NZL,work,nz_work_decisions,work
+POL,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+POL,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+PRT,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+ROU,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+ROU,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+SVK,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+SVN,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2015,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2016,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2017,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2018,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2019,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2020,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2021,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2022,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2023,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2024,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,refine_sch_workbook_2025,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,tsx_schengen_2011_xlsx,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,tsx_schengen_2012_xlsx,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,tsx_schengen_2013_xlsx,short_stay_mixed_purposes
+SWE,schengen_uniform_short_stay,tsx_schengen_2014_xlsx,short_stay_mixed_purposes
+USA,A-1,us-wayback.xlsx,mixed_or_unresolved
+USA,A-2,us-wayback.xlsx,mixed_or_unresolved
+USA,A-3,us-wayback.xlsx,mixed_or_unresolved
+USA,A1,us-wayback.xlsx,mixed_or_unresolved
+USA,A2,us-wayback.xlsx,mixed_or_unresolved
+USA,A3,us-wayback.xlsx,mixed_or_unresolved
+USA,B-1,us-wayback.xlsx,visitor
+USA,"B-1,2",us-wayback.xlsx,visitor
+USA,"B-1,2/BCC",us-wayback.xlsx,mixed_or_unresolved
+USA,"B-1,2/BCV",us-wayback.xlsx,mixed_or_unresolved
+USA,B-2,us-wayback.xlsx,visitor
+USA,B1,us-wayback.xlsx,visitor
+USA,B1/B2,us-wayback.xlsx,visitor
+USA,B2,us-wayback.xlsx,visitor
+USA,BBBCC,us-wayback.xlsx,mixed_or_unresolved
+USA,BBBCV,us-wayback.xlsx,mixed_or_unresolved
+USA,BCC,us-wayback.xlsx,mixed_or_unresolved
+USA,C-1,us-wayback.xlsx,mixed_or_unresolved
+USA,C-1/D,us-wayback.xlsx,mixed_or_unresolved
+USA,C-2,us-wayback.xlsx,mixed_or_unresolved
+USA,C-3,us-wayback.xlsx,mixed_or_unresolved
+USA,C1,us-wayback.xlsx,mixed_or_unresolved
+USA,C1/D,us-wayback.xlsx,mixed_or_unresolved
+USA,C2,us-wayback.xlsx,mixed_or_unresolved
+USA,C3,us-wayback.xlsx,mixed_or_unresolved
+USA,C4,us-wayback.xlsx,mixed_or_unresolved
+USA,C4/D3,us-wayback.xlsx,mixed_or_unresolved
+USA,CW-1,us-wayback.xlsx,mixed_or_unresolved
+USA,CW-2,us-wayback.xlsx,mixed_or_unresolved
+USA,CW1,us-wayback.xlsx,mixed_or_unresolved
+USA,CW2,us-wayback.xlsx,mixed_or_unresolved
+USA,D,us-wayback.xlsx,mixed_or_unresolved
+USA,D-CREW,us-wayback.xlsx,mixed_or_unresolved
+USA,E-1,us-wayback.xlsx,mixed_or_unresolved
+USA,E-2,us-wayback.xlsx,mixed_or_unresolved
+USA,E-2C,us-wayback.xlsx,mixed_or_unresolved
+USA,E-3,us-wayback.xlsx,mixed_or_unresolved
+USA,E-3D,us-wayback.xlsx,mixed_or_unresolved
+USA,E-3R,us-wayback.xlsx,mixed_or_unresolved
+USA,E1,us-wayback.xlsx,mixed_or_unresolved
+USA,E2,us-wayback.xlsx,mixed_or_unresolved
+USA,E2C,us-wayback.xlsx,mixed_or_unresolved
+USA,E3,us-wayback.xlsx,mixed_or_unresolved
+USA,E3D,us-wayback.xlsx,mixed_or_unresolved
+USA,E3R,us-wayback.xlsx,mixed_or_unresolved
+USA,F-1,us-wayback.xlsx,student
+USA,F-2,us-wayback.xlsx,student_dependant
+USA,F-3,us-wayback.xlsx,student_dependant
+USA,F1,us-wayback.xlsx,student
+USA,F2,us-wayback.xlsx,student_dependant
+USA,G-1,us-wayback.xlsx,mixed_or_unresolved
+USA,G-2,us-wayback.xlsx,mixed_or_unresolved
+USA,G-3,us-wayback.xlsx,mixed_or_unresolved
+USA,G-4,us-wayback.xlsx,mixed_or_unresolved
+USA,G-5,us-wayback.xlsx,mixed_or_unresolved
+USA,G1,us-wayback.xlsx,mixed_or_unresolved
+USA,G2,us-wayback.xlsx,mixed_or_unresolved
+USA,G3,us-wayback.xlsx,mixed_or_unresolved
+USA,G4,us-wayback.xlsx,mixed_or_unresolved
+USA,G5,us-wayback.xlsx,mixed_or_unresolved
+USA,H-1A,us-wayback.xlsx,mixed_or_unresolved
+USA,H-1B,us-wayback.xlsx,mixed_or_unresolved
+USA,H-1B1,us-wayback.xlsx,mixed_or_unresolved
+USA,H-1C,us-wayback.xlsx,mixed_or_unresolved
+USA,H-2A,us-wayback.xlsx,mixed_or_unresolved
+USA,H-2B,us-wayback.xlsx,mixed_or_unresolved
+USA,H-2R,us-wayback.xlsx,mixed_or_unresolved
+USA,H-3,us-wayback.xlsx,mixed_or_unresolved
+USA,H-4,us-wayback.xlsx,mixed_or_unresolved
+USA,H1B,us-wayback.xlsx,mixed_or_unresolved
+USA,H1B1,us-wayback.xlsx,mixed_or_unresolved
+USA,H1C,us-wayback.xlsx,mixed_or_unresolved
+USA,H2A,us-wayback.xlsx,mixed_or_unresolved
+USA,H2B,us-wayback.xlsx,mixed_or_unresolved
+USA,H3,us-wayback.xlsx,mixed_or_unresolved
+USA,H4,us-wayback.xlsx,mixed_or_unresolved
+USA,I,us-wayback.xlsx,mixed_or_unresolved
+USA,J-1,us-wayback.xlsx,mixed_or_unresolved
+USA,J-2,us-wayback.xlsx,mixed_or_unresolved
+USA,J1,us-wayback.xlsx,mixed_or_unresolved
+USA,J2,us-wayback.xlsx,mixed_or_unresolved
+USA,K-1,us-wayback.xlsx,mixed_or_unresolved
+USA,K-2,us-wayback.xlsx,mixed_or_unresolved
+USA,K-3,us-wayback.xlsx,mixed_or_unresolved
+USA,K-4,us-wayback.xlsx,mixed_or_unresolved
+USA,K1,us-wayback.xlsx,mixed_or_unresolved
+USA,K2,us-wayback.xlsx,mixed_or_unresolved
+USA,K3,us-wayback.xlsx,mixed_or_unresolved
+USA,K4,us-wayback.xlsx,mixed_or_unresolved
+USA,L-1,us-wayback.xlsx,mixed_or_unresolved
+USA,L-2,us-wayback.xlsx,mixed_or_unresolved
+USA,L1,us-wayback.xlsx,mixed_or_unresolved
+USA,L2,us-wayback.xlsx,mixed_or_unresolved
+USA,M-1,us-wayback.xlsx,student
+USA,M-2,us-wayback.xlsx,student_dependant
+USA,M-3,us-wayback.xlsx,student_dependant
+USA,M1,us-wayback.xlsx,student
+USA,M2,us-wayback.xlsx,student_dependant
+USA,N-8,us-wayback.xlsx,mixed_or_unresolved
+USA,N-9,us-wayback.xlsx,mixed_or_unresolved
+USA,N8,us-wayback.xlsx,mixed_or_unresolved
+USA,N9,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO-1,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO-2,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO-3,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO-4,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO-5,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO-6,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO-7,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO1,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO2,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO3,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO4,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO5,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO6,us-wayback.xlsx,mixed_or_unresolved
+USA,NATO7,us-wayback.xlsx,mixed_or_unresolved
+USA,O-1,us-wayback.xlsx,mixed_or_unresolved
+USA,O-2,us-wayback.xlsx,mixed_or_unresolved
+USA,O-3,us-wayback.xlsx,mixed_or_unresolved
+USA,O1,us-wayback.xlsx,mixed_or_unresolved
+USA,O2,us-wayback.xlsx,mixed_or_unresolved
+USA,O3,us-wayback.xlsx,mixed_or_unresolved
+USA,P-1,us-wayback.xlsx,mixed_or_unresolved
+USA,P-2,us-wayback.xlsx,mixed_or_unresolved
+USA,P-3,us-wayback.xlsx,mixed_or_unresolved
+USA,P-4,us-wayback.xlsx,mixed_or_unresolved
+USA,P1,us-wayback.xlsx,mixed_or_unresolved
+USA,P2,us-wayback.xlsx,mixed_or_unresolved
+USA,P3,us-wayback.xlsx,mixed_or_unresolved
+USA,P4,us-wayback.xlsx,mixed_or_unresolved
+USA,Q-1,us-wayback.xlsx,mixed_or_unresolved
+USA,Q-2,us-wayback.xlsx,mixed_or_unresolved
+USA,Q-3,us-wayback.xlsx,mixed_or_unresolved
+USA,Q1,us-wayback.xlsx,mixed_or_unresolved
+USA,R-1,us-wayback.xlsx,mixed_or_unresolved
+USA,R-2,us-wayback.xlsx,mixed_or_unresolved
+USA,R1,us-wayback.xlsx,mixed_or_unresolved
+USA,R2,us-wayback.xlsx,mixed_or_unresolved
+USA,S-5,us-wayback.xlsx,mixed_or_unresolved
+USA,S-6,us-wayback.xlsx,mixed_or_unresolved
+USA,S-7,us-wayback.xlsx,mixed_or_unresolved
+USA,T-1,us-wayback.xlsx,mixed_or_unresolved
+USA,T-2,us-wayback.xlsx,mixed_or_unresolved
+USA,T-3,us-wayback.xlsx,mixed_or_unresolved
+USA,T-4,us-wayback.xlsx,mixed_or_unresolved
+USA,T-5,us-wayback.xlsx,mixed_or_unresolved
+USA,T-6,us-wayback.xlsx,mixed_or_unresolved
+USA,T2,us-wayback.xlsx,mixed_or_unresolved
+USA,T3,us-wayback.xlsx,mixed_or_unresolved
+USA,T4,us-wayback.xlsx,mixed_or_unresolved
+USA,T5,us-wayback.xlsx,mixed_or_unresolved
+USA,T6,us-wayback.xlsx,mixed_or_unresolved
+USA,TD,us-wayback.xlsx,mixed_or_unresolved
+USA,TN,us-wayback.xlsx,mixed_or_unresolved
+USA,U-1,us-wayback.xlsx,mixed_or_unresolved
+USA,U-2,us-wayback.xlsx,mixed_or_unresolved
+USA,U-3,us-wayback.xlsx,mixed_or_unresolved
+USA,U-4,us-wayback.xlsx,mixed_or_unresolved
+USA,U-5,us-wayback.xlsx,mixed_or_unresolved
+USA,U1,us-wayback.xlsx,mixed_or_unresolved
+USA,U2,us-wayback.xlsx,mixed_or_unresolved
+USA,U3,us-wayback.xlsx,mixed_or_unresolved
+USA,U4,us-wayback.xlsx,mixed_or_unresolved
+USA,U5,us-wayback.xlsx,mixed_or_unresolved
+USA,V-1,us-wayback.xlsx,mixed_or_unresolved
+USA,V-2,us-wayback.xlsx,mixed_or_unresolved
+USA,V-3,us-wayback.xlsx,mixed_or_unresolved
+USA,all_nonimmigrant,us_workload2024,mixed_or_unresolved
+USA,all_nonimmigrant,usr6_gao_figure3_applications,mixed_or_unresolved
+USA,all_nonimmigrant,usr6_gao_figure4_adjudications,mixed_or_unresolved

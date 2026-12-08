@@ -1,0 +1,3 @@
+﻿payer,receiver,year,scope,category,fee_type,event,currency,amount,method,source,locator,formula,precision
+CHN,SGP,2025,ordinary_passport_eligible_short_visit,qualifying_short_visit,core_visa_fee,eligible_visa_free_entry,SGD,0.0,statutory_zero,sg_waiver,"ICA §1, ordinary PRC passport, stay ≤30 days",qualifying visa-free entry × 0; other purposes excluded,exact statutory zero
+CHN,THA,2025,ordinary_passport_eligible_short_visit,qualifying_short_visit,core_visa_fee,eligible_visa_free_entry,THB,0.0,statutory_zero,th_waiver_mutual,"foreign ministry announcement L58, ≤30 days per stay, ≤90/180",qualifying visa-free entry × 0; other purposes excluded,exact statutory zero

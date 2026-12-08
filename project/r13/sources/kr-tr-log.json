@@ -1,0 +1,16 @@
+[
+  {
+    "file": "kr-nabo-2026.pdf",
+    "url": "https://www.nabo.go.kr/board/file/bulkDown.do?bid=19&idx=9183",
+    "sha256": "cdabbfa9f148efd438ef3b059aa9b6241f96ffe1450e14c07cc7424ebb285994",
+    "accessed": "2026-12-09",
+    "kind": "official_original"
+  },
+  {
+    "file": "tr-gib-2025.pdf",
+    "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_MADDE%2FUNIVERSAL%2F2025%2Fharclar_06092025.pdf",
+    "sha256": "dc1251d003420c2d559f1b4bc6631209427029db3efcfce3aa088a1e9b4acd60",
+    "accessed": "2026-12-09",
+    "kind": "official_original"
+  }
+]

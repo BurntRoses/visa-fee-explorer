@@ -1,0 +1,42 @@
+[
+  {
+    "file": "visa-temporary-work-skilled.json",
+    "url": "https://data.gov.au/data/api/3/action/package_show?id=visa-temporary-work-skilled",
+    "sha256": "ceda524ccfaa22800023a675ce727d5a78b46948c1e059c2bf353e0258fbc892"
+  },
+  {
+    "file": "permanent-migration-program-skilled-family.json",
+    "url": "https://data.gov.au/data/api/3/action/package_show?id=permanent-migration-program-skilled-family",
+    "sha256": "54d409fa342266ba7f318ba055641a9c98e4b99f30216bc9cf86f96b6c253aa3"
+  },
+  {
+    "file": "permanent-migration-program-skilled-family0.xlsx",
+    "url": "https://data.gov.au/data/dataset/096fd157-807c-4ba0-8c63-0754cae4ba35/resource/832fe752-f672-4ce7-a5bc-bada2270496c/download/bp0068-migration-and-child-outcome-since-2017-18-to-2026-06-30-masked-v100.xlsx",
+    "sha256": "6bae3639b0b61d659eefca3a7b4edbfa38a0922a410294322477a8c4db96ee5f"
+  },
+  {
+    "file": "permanent-migration-program-skilled-family1.xlsx",
+    "url": "https://data.gov.au/data/dataset/096fd157-807c-4ba0-8c63-0754cae4ba35/resource/4e9559a4-a37f-414b-a716-24abff9d8e9a/download/bp0068l-migration-and-child-outcome-since-2014-15-to-2024-06-30-masked-v100.xlsx",
+    "sha256": "a1d658a9833f216507156947e45c7aae51498488000f5fd2a543af677dc19583"
+  },
+  {
+    "file": "permanent-migration-program-skilled-family2.xlsx",
+    "url": "https://data.gov.au/data/dataset/096fd157-807c-4ba0-8c63-0754cae4ba35/resource/f0d43822-512e-4687-8bc3-fa59926306a7/download/bp0068-migration-and-child-outcome-since-2013-14-to-2023-06-30-masked-v100.xlsx",
+    "sha256": "ad0960c16b70f9481945af1161acc9581754db50b5bd5dafa922e63b53904460"
+  },
+  {
+    "file": "permanent-migration-program-skilled-family3.xlsx",
+    "url": "https://data.gov.au/data/dataset/096fd157-807c-4ba0-8c63-0754cae4ba35/resource/6799abc0-db57-4e47-ad28-083262f31943/download/bp0068l-permanent-migration-program-skilled-family-outcomes-snapshot-annual-statistics-2012-13-.xlsx",
+    "sha256": "a6818381e459195151ca616bf907eb50c25ba7e8944226e33109179f47c21995"
+  },
+  {
+    "file": "permanent-migration-program-skilled-family4.xlsx",
+    "url": "https://data.gov.au/data/dataset/096fd157-807c-4ba0-8c63-0754cae4ba35/resource/c69d7522-d613-43ff-98e7-00a7a936f0d8/download/bp0068l-permanent-migration-program-skilled-family-outcomes-snapshot-annual-statistics-2011-12-.xlsx",
+    "sha256": "42b45dc4f3d60ed503a3a13fafc4d972fde95493206d83e0d629b8f92bf100d1"
+  },
+  {
+    "file": "au-migration-2025.pdf",
+    "url": "https://www.homeaffairs.gov.au/research-and-stats/files/report-migration-program-2024-25.pdf",
+    "sha256": "dee9a3ae823feac464afff623e91d03299bdb18eec65f52d53f42b47580f4b51"
+  }
+]

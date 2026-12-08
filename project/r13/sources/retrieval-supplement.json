@@ -1,0 +1,22 @@
+[
+  {
+    "file": "au-student-lodged.xlsx",
+    "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/ef31b2b4-a894-484b-99bc-e35d62ace777/download/bp0015l-student-visas-lodged-report-locked-at-2026-10-31-v100.xlsx",
+    "sha256": "bc16c430a39e656c1395834ecb1860a9502d87db6445aefe3cd684b8b6a3c39e"
+  },
+  {
+    "file": "zenodo-index.json",
+    "url": "https://zenodo.org/api/records/21446641",
+    "sha256": "ec5c9ff4552e1ab272faaa19ff8bea1d746069d1a82c574106e51dd36a34934c"
+  },
+  {
+    "file": "us-wayback.xlsx",
+    "url": "https://web.archive.org/web/20260430115104id_/https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FYs97-24_NIVDetailTable.xlsx",
+    "sha256": "5b6a09e579090613476af4ebc5bfa115d67f452e40ed119f260a98129033f752"
+  },
+  {
+    "file": "au-skills-catalog.json",
+    "url": "https://data.gov.au/data/api/3/action/package_search?q=visa%20lodged&rows=80",
+    "sha256": "1803e73f0b7c0c38aa470d87701973629cea11d1fb2af258e5ed767df18e4e89"
+  }
+]

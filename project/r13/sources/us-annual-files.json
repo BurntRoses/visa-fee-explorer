@@ -1,0 +1,86 @@
+[
+  {
+    "year": 2011,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY11NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2012,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY12NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2013,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY13NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2014,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY14NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2015,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY15NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2016,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY16NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2017,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY17NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2018,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY18NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2019,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY19NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2020,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY20NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2021,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY21NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2022,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY22NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2023,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY23NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  },
+  {
+    "year": 2024,
+    "url": "https://travel.state.gov/content/dam/visas/Statistics/Non-Immigrant-Statistics/NIVDetailTables/FY24NIVDetailTable.pdf",
+    "status": "download_failed",
+    "last_status": "403"
+  }
+]

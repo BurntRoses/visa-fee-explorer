@@ -1,0 +1,31 @@
+{
+  "normalized_payer_codes": 188,
+  "rebuilt_rows": 80456,
+  "matched_ids": 80456,
+  "compared_fields": [
+    "payer",
+    "receiver",
+    "year",
+    "currency",
+    "amount",
+    "lower",
+    "upper",
+    "amount_cny",
+    "lower_cny",
+    "upper_cny",
+    "method_id",
+    "origin_basis",
+    "visa_type"
+  ],
+  "fx_metrics": [
+    "amount",
+    "lower",
+    "upper"
+  ],
+  "differences": 0,
+  "qualifications": [
+    "菲律宾混合费用与业务背景转录表由冻结记录还原，非独立复算。",
+    "澳洲旧版分配来自 R9 历史 Git 数据块。",
+    "旧白皮书快照未随仓库或发布分卷提供，独立的旧白皮书清点未运行。"
+  ]
+}

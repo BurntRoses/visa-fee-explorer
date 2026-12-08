@@ -1,0 +1,301 @@
+﻿name,observed,expected,passed
+Australia VAC note vs income statement,"[4659562, 4154314]","[4659562, 4154314]",1
+Australia permanent 2024-25 vs programme report p8,185001,185001,1
+Australia student lodgements two publications 2023-24,580193,580193,1
+Australia student lodgements two publications 2024-25,427131,427131,1
+Canada PDF vs HTML 2023/0 open_work,46249409,46249409,1
+Canada PDF vs HTML 2023/0 study,148590695,148590695,1
+Canada PDF vs HTML 2023/0 trv_family,4111830,4111830,1
+Canada PDF vs HTML 2023/0 trv_multiple,208937650,208937650,1
+Canada PDF vs HTML 2023/0 work,119059067,119059067,1
+Canada PDF vs HTML 2023/0 work_artists,9840,9840,1
+Canada PDF vs HTML 2023/1 open_work,23886580,23886580,1
+Canada PDF vs HTML 2023/1 study,109086477,109086477,1
+Canada PDF vs HTML 2023/1 trv_family,969170,969170,1
+Canada PDF vs HTML 2023/1 trv_multiple,76954928,76954928,1
+Canada PDF vs HTML 2023/1 work,70535479,70535479,1
+Canada PDF vs HTML 2023/1 work_artists,23240,23240,1
+Canada PDF vs HTML 2024/0 open_work,56730023,56730023,1
+Canada PDF vs HTML 2024/0 study,161081947,161081947,1
+Canada PDF vs HTML 2024/0 trv_family,10695000,10695000,1
+Canada PDF vs HTML 2024/0 trv_multiple,351568875,351568875,1
+Canada PDF vs HTML 2024/0 work,139242706,139242706,1
+Canada PDF vs HTML 2024/0 work_artists,15095,15095,1
+Canada PDF vs HTML 2024/1 open_work,46249409,46249409,1
+Canada PDF vs HTML 2024/1 study,148590695,148590695,1
+Canada PDF vs HTML 2024/1 trv_family,4111830,4111830,1
+Canada PDF vs HTML 2024/1 trv_multiple,208937650,208937650,1
+Canada PDF vs HTML 2024/1 work,119059067,119059067,1
+Canada PDF vs HTML 2024/1 work_artists,9840,9840,1
+Canada revised world months processed,45,45,1
+Canada revised world months received,45,45,1
+Colombia all monthly controls,True,True,1
+Colombia independent national control,539157,539157,1
+Colombia year and nationality controls,True,True,1
+France fiscal years,"[2019, 2020, 2021, 2024]","[2019, 2020, 2021, 2024]",1
+India fiscal rows,5,5,1
+Irish subsequent report 2019,9847,9847,1
+Irish subsequent report 2020,3082,3082,1
+Irish subsequent report 2021,3019,3019,1
+Irish subsequent report 2022,7913,7913,1
+Japan 2011 two marginal totals,1356246,1356246,1
+Japan 2011 公館別,1356246,1356246,1
+Japan 2011 国籍別,1356246,1356246,1
+Japan 2012 two marginal totals,1986539,1986539,1
+Japan 2012 公館別,1986539,1986539,1
+Japan 2012 国籍別,1986539,1986539,1
+Japan 2013 two marginal totals,1864425,1864425,1
+Japan 2013 公館別,1864425,1864425,1
+Japan 2013 国籍別,1864425,1864425,1
+Japan 2014 two marginal totals,2871639,2871639,1
+Japan 2014 公館別,2871639,2871639,1
+Japan 2014 国籍別,2871639,2871639,1
+Japan 2015 two marginal totals,4768286,4768286,1
+Japan 2015 公館別,4768286,4768286,1
+Japan 2015 国籍別,4768286,4768286,1
+Japan 2016 two marginal totals,5381433,5381433,1
+Japan 2016 公館別,5381433,5381433,1
+Japan 2016 国籍別,5381433,5381433,1
+Japan 2017 two marginal totals,5869012,5869012,1
+Japan 2017 公館別（平） ,5869012,5869012,1
+Japan 2017 国籍別（平）,5869012,5869012,1
+Japan 2018 two marginal totals,6952804,6952804,1
+Japan 2018 公館別（平） ,6952804,6952804,1
+Japan 2018 国籍別（平）,6952804,6952804,1
+Japan 2019 two marginal totals,8277340,8277340,1
+Japan 2019 公館別（平） ,8277340,8277340,1
+Japan 2019 国籍別（平）,8277340,8277340,1
+Japan 2020 two marginal totals,1118025,1118025,1
+Japan 2020 公館別（平）,1118025,1118025,1
+Japan 2020 国籍別（平）,1118025,1118025,1
+Japan 2021 two marginal totals,90306,90306,1
+Japan 2021 公館別,90306,90306,1
+Japan 2021 国籍別,90306,90306,1
+Japan 2022 two marginal totals,1294148,1294148,1
+Japan 2022 公館別,1294148,1294148,1
+Japan 2022 国籍別,1294148,1294148,1
+Japan 2023 two marginal totals,4165752,4165752,1
+Japan 2023 公館別,4165752,4165752,1
+Japan 2023 国籍別,4165752,4165752,1
+Japan 2024 margins,7196373,7196373,1
+Japan 2024 公館別,7196373,7196373,1
+Japan 2024 国籍別,7196373,7196373,1
+Japan 2025 margins,7862060,7862060,1
+Japan 2025 公館別,7862060,7862060,1
+Japan 2025 国籍別,7862060,7862060,1
+Korea certificate totals 2024,192752,192752,1
+Korea certificate totals 2025,200437,200437,1
+Korea overseas posts 2025 narrative vs table,True,True,1
+Nepal FY2025 visually read originals,682d6e6d81ec7f2658266796256218b7782f112854ad881db85d8de437bc2ec7,682d6e6d81ec7f2658266796256218b7782f112854ad881db85d8de437bc2ec7,1
+R12 2011 annual cents,True,True,1
+R12 2011 published routes,True,True,1
+R12 2011 route cents,True,True,1
+R12 2012 annual cents,True,True,1
+R12 2012 published routes,True,True,1
+R12 2012 route cents,True,True,1
+R12 2013 annual cents,True,True,1
+R12 2013 published routes,True,True,1
+R12 2013 route cents,True,True,1
+R12 2014 annual cents,True,True,1
+R12 2014 published routes,True,True,1
+R12 2014 route cents,True,True,1
+R12 2015 annual cents,True,True,1
+R12 2015 published routes,True,True,1
+R12 2015 route cents,True,True,1
+R12 2016 annual cents,True,True,1
+R12 2016 published routes,True,True,1
+R12 2016 route cents,True,True,1
+R12 2017 annual cents,True,True,1
+R12 2017 published routes,True,True,1
+R12 2017 route cents,True,True,1
+R12 2018 annual cents,True,True,1
+R12 2018 published routes,True,True,1
+R12 2018 route cents,True,True,1
+R12 2019 annual cents,True,True,1
+R12 2019 published routes,True,True,1
+R12 2019 route cents,True,True,1
+R12 2020 annual cents,True,True,1
+R12 2020 published routes,True,True,1
+R12 2020 route cents,True,True,1
+R12 2021 annual cents,True,True,1
+R12 2021 published routes,True,True,1
+R12 2021 route cents,True,True,1
+R12 2022 annual cents,True,True,1
+R12 2022 published routes,True,True,1
+R12 2022 route cents,True,True,1
+R12 2023 annual cents,True,True,1
+R12 2023 published routes,True,True,1
+R12 2023 route cents,True,True,1
+R12 2024 annual cents,True,True,1
+R12 2024 published routes,True,True,1
+R12 2024 route cents,True,True,1
+R12 2025 annual cents,True,True,1
+R12 2025 published routes,True,True,1
+R12 2025 route cents,True,True,1
+R12 frozen package,2e2ff0237d98c05881e174249f611bbe390ba94f252991b660f338a82d04d6a9,2e2ff0237d98c05881e174249f611bbe390ba94f252991b660f338a82d04d6a9,1
+Schengen printed total 2014,16725908.0,16725908,1
+Schengen printed total 2015,15446676.0,15446676,1
+Schengen printed total 2016,15192502,15192502,1
+Schengen printed total 2017,16155613,16155613,1
+Schengen printed total 2018,16016599,16016599,1
+Schengen printed total 2019,16955541,16955541,1
+Schengen printed total 2020,2924365,2924365,1
+Schengen printed total 2021,2926104,2926104,1
+Schengen printed total 2022,7572755,7572755,1
+Schengen printed total 2023,10327572,10327572,1
+Schengen printed total 2024,11716723,11716723,1
+Schengen printed total 2025,12201026,12201026,1
+Sri Lanka fiscal years,7,7,1
+Türkiye entry and transit schedule rows,4,4,1
+UK short visit 9 Apr 2025,127.0,127,1
+US 1997 class totals,True,True,1
+US 1997 grand total,5942061,5942061,1
+US 1998 class totals,True,True,1
+US 1998 grand total,5814153,5814153,1
+US 1999 class totals,True,True,1
+US 1999 grand total,6192478,6192478,1
+US 2000 class totals,True,True,1
+US 2000 grand total,7141636,7141636,1
+US 2001 class totals,True,True,1
+US 2001 grand total,7588778,7588778,1
+US 2002 class totals,True,True,1
+US 2002 grand total,5769437,5769437,1
+US 2003 class totals,True,True,1
+US 2003 grand total,4881634,4881634,1
+US 2004 class totals,True,True,1
+US 2004 grand total,5049099,5049099,1
+US 2005 class totals,True,True,1
+US 2005 grand total,5388951,5388951,1
+US 2006 class totals,True,True,1
+US 2006 grand total,5836730,5836730,1
+US 2007 class totals,True,True,1
+US 2007 grand total,6444285,6444285,1
+US 2008 class totals,True,True,1
+US 2008 grand total,6603076,6603076,1
+US 2009 class totals,True,True,1
+US 2009 grand total,5804182,5804182,1
+US 2010 class totals,True,True,1
+US 2010 grand total,6422751,6422751,1
+US 2011 class totals,True,True,1
+US 2011 grand total,7507939,7507939,1
+US 2012 class totals,True,True,1
+US 2012 grand total,8927090,8927090,1
+US 2013 class totals,True,True,1
+US 2013 grand total,9164349,9164349,1
+US 2014 class totals,True,True,1
+US 2014 grand total,9932480,9932480,1
+US 2015 class totals,True,True,1
+US 2015 grand total,10891745.24,10891745.24,1
+US 2016 class totals,True,True,1
+US 2016 grand total,10381491,10381491,1
+US 2017 class totals,True,True,1
+US 2017 grand total,9681913,9681913,1
+US 2018 class totals,True,True,1
+US 2018 grand total,9028026,9028026,1
+US 2019 class totals,True,True,1
+US 2019 grand total,8742068,8742068,1
+US 2020 class totals,True,True,1
+US 2020 grand total,4013210,4013210,1
+US 2021 class totals,True,True,1
+US 2021 grand total,2792083,2792083,1
+US 2022 class totals,True,True,1
+US 2022 grand total,6815120,6815120,1
+US 2023 class totals,True,True,1
+US 2023 grand total,10438327,10438327,1
+US 2024 class totals,True,True,1
+US 2024 grand total,10969936,10969936,1
+US 2024 independent workload issued,10969936,10969936,1
+US 2024 year-end workload,14245969,14245969,1
+US FY2024 actual revenue column,1,1,1
+US FY2025 actual revenue column,1,1,1
+US GAO FY repeated chart 2013,1704,1704,1
+US GAO FY repeated chart 2014,1967,1967,1
+US GAO FY repeated chart 2015,2173,2173,1
+US GAO FY repeated chart 2016,2157,2157,1
+US GAO FY repeated chart 2017,2025,2025,1
+US GAO FY repeated chart 2018,1957,1957,1
+US GAO FY repeated chart 2019,1910,1910,1
+archive au-2025.pdf,c1d493b09c4c5972d60f1a9ac6407c4741b45308fc0945b6d9406d8128afb6e5,c1d493b09c4c5972d60f1a9ac6407c4741b45308fc0945b6d9406d8128afb6e5,1
+archive au-migration-2025.pdf,dee9a3ae823feac464afff623e91d03299bdb18eec65f52d53f42b47580f4b51,dee9a3ae823feac464afff623e91d03299bdb18eec65f52d53f42b47580f4b51,1
+archive au-migration.html,2b35b47a03faa4e900deda47b242b89c806bab99c08bd52b64239c20b7e622cb,2b35b47a03faa4e900deda47b242b89c806bab99c08bd52b64239c20b7e622cb,1
+archive au-skilled-index.html,80f6b3b6e5f914df1d2a0972ff38d2cd83a735465665c4fd8e2c20a3df7b42ed,80f6b3b6e5f914df1d2a0972ff38d2cd83a735465665c4fd8e2c20a3df7b42ed,1
+archive au-skills-catalog.json,1803e73f0b7c0c38aa470d87701973629cea11d1fb2af258e5ed767df18e4e89,1803e73f0b7c0c38aa470d87701973629cea11d1fb2af258e5ed767df18e4e89,1
+archive au-student-lodged.xlsx,bc16c430a39e656c1395834ecb1860a9502d87db6445aefe3cd684b8b6a3c39e,bc16c430a39e656c1395834ecb1860a9502d87db6445aefe3cd684b8b6a3c39e,1
+archive au-study-index.json,b1ce87c3b8fa34da689cfa07fbef8066a0d23acfdbae1101489136156d3a7193,b1ce87c3b8fa34da689cfa07fbef8066a0d23acfdbae1101489136156d3a7193,1
+archive au-study-program.html,9ae09a2295d5b9abb2d3d9dbede41f4894528d13f7d0cacb9da71c8f9c06f4f1,9ae09a2295d5b9abb2d3d9dbede41f4894528d13f7d0cacb9da71c8f9c06f4f1,1
+archive au-temp-graduate.xlsx,1d352be35f5aece4ea36eb535c7ae40af33056fbb8807dc4e39622259d9c1b4c,1d352be35f5aece4ea36eb535c7ae40af33056fbb8807dc4e39622259d9c1b4c,1
+archive gb-vis-sep2026.xlsx,e43c612005bca999558b8f0b9eca069e7f9c316c77b50816b79171a81bd28004,e43c612005bca999558b8f0b9eca069e7f9c316c77b50816b79171a81bd28004,1
+archive kr-nabo-2026.pdf,cdabbfa9f148efd438ef3b059aa9b6241f96ffe1450e14c07cc7424ebb285994,cdabbfa9f148efd438ef3b059aa9b6241f96ffe1450e14c07cc7424ebb285994,1
+archive permanent-migration-program-skilled-family.json,54d409fa342266ba7f318ba055641a9c98e4b99f30216bc9cf86f96b6c253aa3,54d409fa342266ba7f318ba055641a9c98e4b99f30216bc9cf86f96b6c253aa3,1
+archive permanent-migration-program-skilled-family0.xlsx,6bae3639b0b61d659eefca3a7b4edbfa38a0922a410294322477a8c4db96ee5f,6bae3639b0b61d659eefca3a7b4edbfa38a0922a410294322477a8c4db96ee5f,1
+archive permanent-migration-program-skilled-family1.xlsx,a1d658a9833f216507156947e45c7aae51498488000f5fd2a543af677dc19583,a1d658a9833f216507156947e45c7aae51498488000f5fd2a543af677dc19583,1
+archive permanent-migration-program-skilled-family2.xlsx,ad0960c16b70f9481945af1161acc9581754db50b5bd5dafa922e63b53904460,ad0960c16b70f9481945af1161acc9581754db50b5bd5dafa922e63b53904460,1
+archive permanent-migration-program-skilled-family3.xlsx,a6818381e459195151ca616bf907eb50c25ba7e8944226e33109179f47c21995,a6818381e459195151ca616bf907eb50c25ba7e8944226e33109179f47c21995,1
+archive permanent-migration-program-skilled-family4.xlsx,42b45dc4f3d60ed503a3a13fafc4d972fde95493206d83e0d629b8f92bf100d1,42b45dc4f3d60ed503a3a13fafc4d972fde95493206d83e0d629b8f92bf100d1,1
+archive th-mutual.html,5f8c855fd9cba91d4f00dcebe1db418b74fe149d04824fe3dc3dfb20d7de8754,5f8c855fd9cba91d4f00dcebe1db418b74fe149d04824fe3dc3dfb20d7de8754,1
+archive tr-gib-2025.pdf,dc1251d003420c2d559f1b4bc6631209427029db3efcfce3aa088a1e9b4acd60,dc1251d003420c2d559f1b4bc6631209427029db3efcfce3aa088a1e9b4acd60,1
+archive us-tariff2012.pdf,49f3fa1ff00c8197a67dda5e4740d7db5b7b474c9030a6b8bc2bce7d48eefeaf,49f3fa1ff00c8197a67dda5e4740d7db5b7b474c9030a6b8bc2bce7d48eefeaf,1
+archive us-wayback.xlsx,5b6a09e579090613476af4ebc5bfa115d67f452e40ed119f260a98129033f752,5b6a09e579090613476af4ebc5bfa115d67f452e40ed119f260a98129033f752,1
+archive visa-temporary-work-skilled.json,ceda524ccfaa22800023a675ce727d5a78b46948c1e059c2bf353e0258fbc892,ceda524ccfaa22800023a675ce727d5a78b46948c1e059c2bf353e0258fbc892,1
+archive zenodo-index.json,ec5c9ff4552e1ab272faaa19ff8bea1d746069d1a82c574106e51dd36a34934c,ec5c9ff4552e1ab272faaa19ff8bea1d746069d1a82c574106e51dd36a34934c,1
+au-student-lodged.xlsx printed FY totals,"{'2005-06': 211382, '2006-07': 253848, '2007-08': 301614, '2008-09': 361846, '2009-10': 292444, '2010-11': 278901, '2011-12': 280818, '2012-13': 291797, '2013-14': 318244, '2014-15': 332827, '2015-16': 360705, '2016-17': 374666, '2017-18': 413333, '2018-19': 473415, '2019-20': 395146, '2020-21': 262633, '2021-22': 365004, '2022-23': 590304, '2023-24': 580193, '2024-25': 427131, '2025-26': 408385, '2026-27 to 31 October 2026': 103066}","{'2005-06': 211382, '2006-07': 253848, '2007-08': 301614, '2008-09': 361846, '2009-10': 292444, '2010-11': 278901, '2011-12': 280818, '2012-13': 291797, '2013-14': 318244, '2014-15': 332827, '2015-16': 360705, '2016-17': 374666, '2017-18': 413333, '2018-19': 473415, '2019-20': 395146, '2020-21': 262633, '2021-22': 365004, '2022-23': 590304, '2023-24': 580193, '2024-25': 427131, '2025-26': 408385, '2026-27 to 31 October 2026': 103066}",1
+au-temp-graduate.xlsx printed FY totals,"{'2007-08': 14583, '2008-09': 29086, '2009-10': 38521, '2010-11': 39563, '2011-12': 34330, '2012-13': 24905, '2013-14': 18630, '2014-15': 24331, '2015-16': 34575, '2016-17': 43437, '2017-18': 54849, '2018-19': 68917, '2019-20': 77174, '2020-21': 87163, '2021-22': 100275, '2022-23': 105146, '2023-24': 145032, '2024-25': 100634, '2025-26': 147333, '2026-27 to 31 October 2026': 56263}","{'2007-08': 14583, '2008-09': 29086, '2009-10': 38521, '2010-11': 39563, '2011-12': 34330, '2012-13': 24905, '2013-14': 18630, '2014-15': 24331, '2015-16': 34575, '2016-17': 43437, '2017-18': 54849, '2018-19': 68917, '2019-20': 77174, '2020-21': 87163, '2021-22': 100275, '2022-23': 105146, '2023-24': 145032, '2024-25': 100634, '2025-26': 147333, '2026-27 to 31 October 2026': 56263}",1
+coverage all jurisdictions,250,250,1
+coverage unique dimensions,22500,22500,1
+database foreign keys,0,0,1
+gb-vis-sep2026.xlsxData_Vis_D01 2005–2025 quarters,84,84,1
+gb-vis-sep2026.xlsxData_Vis_D02 2005–2025 quarters,84,84,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2016-17,183608,183608,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2017-18,162417,162417,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2018-19,160323,160323,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2019-20,140366,140366,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2020-21,160052,160052,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2021-22,143556,143556,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2022-23,195004,195004,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2023-24,190000,190000,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2024-25,185001,185001,1
+permanent-migration-program-skilled-family0.xlsx printed FY 2025-26,185001,185001,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2014-15,189097,189097,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2015-16,189770,189770,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2016-17,183608,183608,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2017-18,162417,162417,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2018-19,160323,160323,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2019-20,140366,140366,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2020-21,160052,160052,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2021-22,143556,143556,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2022-23,195004,195004,1
+permanent-migration-program-skilled-family1.xlsx printed FY 2023-24,190000,190000,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2013-14,191165,191165,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2014-15,189097,189097,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2015-16,189770,189770,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2016-17,183608,183608,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2017-18,162417,162417,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2018-19,160323,160323,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2019-20,140366,140366,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2020-21,160052,160052,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2021-22,143556,143556,1
+permanent-migration-program-skilled-family2.xlsx printed FY 2022-23,195004,195004,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2012-13,194000,194000,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2013-14,191165,191165,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2014-15,189097,189097,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2015-16,189770,189770,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2016-17,183608,183608,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2017-18,162417,162417,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2018-19,160323,160323,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2019-20,140366,140366,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2020-21,160052,160052,1
+permanent-migration-program-skilled-family3.xlsx printed FY 2021-22,143556,143556,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2011-12,184998,184998,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2012-13,194000,194000,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2013-14,191165,191165,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2014-15,189097,189097,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2015-16,189770,189770,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2016-17,183608,183608,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2017-18,162417,162417,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2018-19,160323,160323,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2019-20,140366,140366,1
+permanent-migration-program-skilled-family4.xlsx printed FY 2020-21,160052,160052,1
+uk_entry_clearance_jun2026Data_Vis_D01 2005–2025 quarters,84,84,1
+uk_entry_clearance_jun2026Data_Vis_D02 2005–2025 quarters,84,84,1
+usr6_gao_figure3_applications original graphic,914c4a1c3034fbe9dd5c51d65cce5419111e0da5de6cd28799d31d6ceefea77a,914c4a1c3034fbe9dd5c51d65cce5419111e0da5de6cd28799d31d6ceefea77a,1
+usr6_gao_figure4_adjudications original graphic,2b9c76428d1853ae80ac6b4072c0cec51c21f0f3f87d7d72c42429c4bae76e16,2b9c76428d1853ae80ac6b4072c0cec51c21f0f3f87d7d72c42429c4bae76e16,1

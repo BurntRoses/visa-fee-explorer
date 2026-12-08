@@ -1,0 +1,5 @@
+﻿receiver,start,end,geo_basis,category,event,unit,relation,reference_value,source,locator
+USA,2023-10-01,2024-09-30,nationality_as_published,B,adjusted_refusal_rate,basis_points,rounded_published,2537,us_refusal2024,"L44@P1 CHINA, percent × 100"
+USA,2024-10-01,2025-09-30,nationality_as_published,B,adjusted_refusal_rate,basis_points,rounded_published,2021,us_refusal2025,"L44@P1 CHINA, percent × 100"
+VNM,2024-01-01,2024-06-30,world_total,electronic_visa,issued,visas,approx_nearly,1500000,spx_vn_2024h1_issued,"VNA report, issuing nearly 1.5 million e-visas"
+VNM,2025-01-01,2025-12-31,world_total,electronic_visa,issued,visas,strict_lower,4000000,spx_vn_2025_issued,"VNA report, issued more than four million e-visas"

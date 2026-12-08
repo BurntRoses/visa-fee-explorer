@@ -1,0 +1,953 @@
+﻿geography,period,event,old_value,revised_value,old_status,revised_status,old_source,old_cell,revision_source,revision_cell
+India,2023-01,processed,157265,157260,as_published_rounded,revised_rounded,ca_tr-processed,Page!B90,r12_ircc_processed_sep2026,Page!B90
+Iran,2023-01,processed,12650,12645,as_published_rounded,revised_rounded,ca_tr-processed,Page!B91,r12_ircc_processed_sep2026,Page!B91
+Total,2023-01,processed,424545,424540,as_published_rounded,revised_rounded,ca_tr-processed,Page!B7,r12_ircc_processed_sep2026,Page!B7
+India,2023-03,processed,156020,156015,as_published_rounded,revised_rounded,ca_tr-processed,Page!D90,r12_ircc_processed_sep2026,Page!D90
+Total,2023-03,processed,507235,507230,as_published_rounded,revised_rounded,ca_tr-processed,Page!D7,r12_ircc_processed_sep2026,Page!D7
+India,2023-03,received,155720,155715,as_published_rounded,revised_rounded,ca_tr-intake,Page!D90,r12_ircc_received_sep2026,Page!D90
+Poland,2023-03,received,210,205,as_published_rounded,revised_rounded,ca_tr-intake,Page!D152,r12_ircc_received_sep2026,Page!D152
+Iran,2023-04,processed,7295,7290,as_published_rounded,revised_rounded,ca_tr-processed,Page!E91,r12_ircc_processed_sep2026,Page!E91
+Kenya,2023-04,processed,5315,5310,as_published_rounded,revised_rounded,ca_tr-processed,Page!E99,r12_ircc_processed_sep2026,Page!E99
+Total,2023-04,processed,432490,432485,as_published_rounded,revised_rounded,ca_tr-processed,Page!E7,r12_ircc_processed_sep2026,Page!E7
+Total,2023-05,processed,601245,601240,as_published_rounded,revised_rounded,ca_tr-processed,Page!F7,r12_ircc_processed_sep2026,Page!F7
+Total,2023-06,processed,585415,585410,as_published_rounded,revised_rounded,ca_tr-processed,Page!G7,r12_ircc_processed_sep2026,Page!G7
+India,2023-06,received,159625,159620,as_published_rounded,revised_rounded,ca_tr-intake,Page!G90,r12_ircc_received_sep2026,Page!G90
+Total,2023-06,received,574385,574380,as_published_rounded,revised_rounded,ca_tr-intake,Page!G7,r12_ircc_received_sep2026,Page!G7
+India,2023-07,processed,158730,158725,as_published_rounded,revised_rounded,ca_tr-processed,Page!H90,r12_ircc_processed_sep2026,Page!H90
+Total,2023-07,processed,557155,557150,as_published_rounded,revised_rounded,ca_tr-processed,Page!H7,r12_ircc_processed_sep2026,Page!H7
+India,2023-08,processed,151735,151730,as_published_rounded,revised_rounded,ca_tr-processed,Page!I90,r12_ircc_processed_sep2026,Page!I90
+People's Republic of China,2023-08,processed,44170,44165,as_published_rounded,revised_rounded,ca_tr-processed,Page!I148,r12_ircc_processed_sep2026,Page!I148
+Total,2023-08,processed,637865,637855,as_published_rounded,revised_rounded,ca_tr-processed,Page!I7,r12_ircc_processed_sep2026,Page!I7
+Algeria,2023-09,processed,13945,13940,as_published_rounded,revised_rounded,ca_tr-processed,Page!J10,r12_ircc_processed_sep2026,Page!J10
+India,2023-09,processed,144055,144050,as_published_rounded,revised_rounded,ca_tr-processed,Page!J90,r12_ircc_processed_sep2026,Page!J90
+Total,2023-09,processed,526125,526120,as_published_rounded,revised_rounded,ca_tr-processed,Page!J7,r12_ircc_processed_sep2026,Page!J7
+Armenia,2023-10,processed,355,350,as_published_rounded,revised_rounded,ca_tr-processed,Page!K15,r12_ircc_processed_sep2026,Page!K15
+India,2023-10,processed,147705,147700,as_published_rounded,revised_rounded,ca_tr-processed,Page!K90,r12_ircc_processed_sep2026,Page!K90
+Total,2023-10,processed,520535,520530,as_published_rounded,revised_rounded,ca_tr-processed,Page!K7,r12_ircc_processed_sep2026,Page!K7
+India,2023-11,processed,143200,143195,as_published_rounded,revised_rounded,ca_tr-processed,Page!L90,r12_ircc_processed_sep2026,Page!L90
+Total,2023-11,processed,571660,571655,as_published_rounded,revised_rounded,ca_tr-processed,Page!L7,r12_ircc_processed_sep2026,Page!L7
+Turkey,2023-11,processed,14840,14835,as_published_rounded,revised_rounded,ca_tr-processed,Page!L204,r12_ircc_processed_sep2026,Page!L204
+India,2023-12,processed,107260,107255,as_published_rounded,revised_rounded,ca_tr-processed,Page!M90,r12_ircc_processed_sep2026,Page!M90
+Total,2023-12,processed,425975,425970,as_published_rounded,revised_rounded,ca_tr-processed,Page!M7,r12_ircc_processed_sep2026,Page!M7
+Ghana,2024-01,processed,19925,19920,as_published_rounded,revised_rounded,ca_tr-processed,Page!O76,r12_ircc_processed_sep2026,Page!O76
+India,2024-01,processed,164255,164250,as_published_rounded,revised_rounded,ca_tr-processed,Page!O90,r12_ircc_processed_sep2026,Page!O90
+Total,2024-01,processed,560490,560485,as_published_rounded,revised_rounded,ca_tr-processed,Page!O7,r12_ircc_processed_sep2026,Page!O7
+Algeria,2024-02,processed,18255,18250,as_published_rounded,revised_rounded,ca_tr-processed,Page!P10,r12_ircc_processed_sep2026,Page!P10
+Ghana,2024-02,processed,18370,18365,as_published_rounded,revised_rounded,ca_tr-processed,Page!P76,r12_ircc_processed_sep2026,Page!P76
+India,2024-02,processed,165460,165455,as_published_rounded,revised_rounded,ca_tr-processed,Page!P90,r12_ircc_processed_sep2026,Page!P90
+Total,2024-02,processed,559475,559460,as_published_rounded,revised_rounded,ca_tr-processed,Page!P7,r12_ircc_processed_sep2026,Page!P7
+Total,2024-03,processed,523725,523720,as_published_rounded,revised_rounded,ca_tr-processed,Page!Q7,r12_ircc_processed_sep2026,Page!Q7
+Total,2024-03,received,590275,590280,as_published_rounded,revised_rounded,ca_tr-intake,Page!Q7,r12_ircc_received_sep2026,Page!Q7
+India,2024-04,processed,141970,141965,as_published_rounded,revised_rounded,ca_tr-processed,Page!R90,r12_ircc_processed_sep2026,Page!R90
+Total,2024-04,processed,527650,527640,as_published_rounded,revised_rounded,ca_tr-processed,Page!R7,r12_ircc_processed_sep2026,Page!R7
+Ghana,2024-05,processed,12345,12340,as_published_rounded,revised_rounded,ca_tr-processed,Page!S76,r12_ircc_processed_sep2026,Page!S76
+India,2024-05,processed,166300,166295,as_published_rounded,revised_rounded,ca_tr-processed,Page!S90,r12_ircc_processed_sep2026,Page!S90
+Iran,2024-05,processed,15025,15020,as_published_rounded,revised_rounded,ca_tr-processed,Page!S91,r12_ircc_processed_sep2026,Page!S91
+Total,2024-05,processed,572600,572590,as_published_rounded,revised_rounded,ca_tr-processed,Page!S7,r12_ircc_processed_sep2026,Page!S7
+Total,2024-05,received,651695,651690,as_published_rounded,revised_rounded,ca_tr-intake,Page!S7,r12_ircc_received_sep2026,Page!S7
+India,2024-06,processed,139605,139600,as_published_rounded,revised_rounded,ca_tr-processed,Page!T90,r12_ircc_processed_sep2026,Page!T90
+Total,2024-06,processed,471990,471985,as_published_rounded,revised_rounded,ca_tr-processed,Page!T7,r12_ircc_processed_sep2026,Page!T7
+India,2024-07,processed,127085,127080,as_published_rounded,revised_rounded,ca_tr-processed,Page!U90,r12_ircc_processed_sep2026,Page!U90
+Total,2024-07,processed,505535,505525,as_published_rounded,revised_rounded,ca_tr-processed,Page!U7,r12_ircc_processed_sep2026,Page!U7
+Iran,2024-07,received,17110,17105,as_published_rounded,revised_rounded,ca_tr-intake,Page!U91,r12_ircc_received_sep2026,Page!U91
+India,2024-08,processed,98865,98855,as_published_rounded,revised_rounded,ca_tr-processed,Page!V90,r12_ircc_processed_sep2026,Page!V90
+Total,2024-08,processed,442040,442025,as_published_rounded,revised_rounded,ca_tr-processed,Page!V7,r12_ircc_processed_sep2026,Page!V7
+Total,2024-08,received,464475,464470,as_published_rounded,revised_rounded,ca_tr-intake,Page!V7,r12_ircc_received_sep2026,Page!V7
+India,2024-09,processed,106655,106640,as_published_rounded,revised_rounded,ca_tr-processed,Page!W90,r12_ircc_processed_sep2026,Page!W90
+Total,2024-09,processed,425665,425640,as_published_rounded,revised_rounded,ca_tr-processed,Page!W7,r12_ircc_processed_sep2026,Page!W7
+"Congo, Democratic Republic of the",2024-09,received,4270,4265,as_published_rounded,revised_rounded,ca_tr-intake,Page!W46,r12_ircc_received_sep2026,Page!W46
+Bangladesh,2024-10,processed,13695,13680,as_published_rounded,revised_rounded,ca_tr-processed,Page!X22,r12_ircc_processed_sep2026,Page!X22
+India,2024-10,processed,171235,171195,as_published_rounded,revised_rounded,ca_tr-processed,Page!X90,r12_ircc_processed_sep2026,Page!X90
+Senegal,2024-10,processed,8245,8235,as_published_rounded,revised_rounded,ca_tr-processed,Page!X172,r12_ircc_processed_sep2026,Page!X172
+Total,2024-10,processed,504670,504600,as_published_rounded,revised_rounded,ca_tr-processed,Page!X7,r12_ircc_processed_sep2026,Page!X7
+India,2024-11,processed,173085,173050,as_published_rounded,revised_rounded,ca_tr-processed,Page!Y90,r12_ircc_processed_sep2026,Page!Y90
+Iran,2024-11,processed,14250,14245,as_published_rounded,revised_rounded,ca_tr-processed,Page!Y91,r12_ircc_processed_sep2026,Page!Y91
+Nepal,2024-11,processed,6700,6695,as_published_rounded,revised_rounded,ca_tr-processed,Page!Y136,r12_ircc_processed_sep2026,Page!Y136
+Total,2024-11,processed,492945,492900,as_published_rounded,revised_rounded,ca_tr-processed,Page!Y7,r12_ircc_processed_sep2026,Page!Y7
+Algeria,2024-12,processed,8985,8980,as_published_rounded,revised_rounded,ca_tr-processed,Page!Z10,r12_ircc_processed_sep2026,Page!Z10
+Bangladesh,2024-12,processed,9975,9970,as_published_rounded,revised_rounded,ca_tr-processed,Page!Z22,r12_ircc_processed_sep2026,Page!Z22
+India,2024-12,processed,172040,172015,as_published_rounded,revised_rounded,ca_tr-processed,Page!Z90,r12_ircc_processed_sep2026,Page!Z90
+Total,2024-12,processed,475215,475180,as_published_rounded,revised_rounded,ca_tr-processed,Page!Z7,r12_ircc_processed_sep2026,Page!Z7
+Bangladesh,2025-01,processed,10670,10660,as_published_rounded,revised_rounded,ca_tr-processed,Page!AB22,r12_ircc_processed_sep2026,Page!AB22
+India,2025-01,processed,147845,147830,as_published_rounded,revised_rounded,ca_tr-processed,Page!AB90,r12_ircc_processed_sep2026,Page!AB90
+Total,2025-01,processed,483840,483805,as_published_rounded,revised_rounded,ca_tr-processed,Page!AB7,r12_ircc_processed_sep2026,Page!AB7
+Tunisia,2025-01,processed,3365,3360,as_published_rounded,revised_rounded,ca_tr-processed,Page!AB203,r12_ircc_processed_sep2026,Page!AB203
+Total,2025-01,received,427615,427610,as_published_rounded,revised_rounded,ca_tr-intake,Page!AB7,r12_ircc_received_sep2026,Page!AB7
+Bangladesh,2025-02,processed,8405,8400,as_published_rounded,revised_rounded,ca_tr-processed,Page!AC22,r12_ircc_processed_sep2026,Page!AC22
+India,2025-02,processed,125230,125210,as_published_rounded,revised_rounded,ca_tr-processed,Page!AC90,r12_ircc_processed_sep2026,Page!AC90
+Iran,2025-02,processed,14675,14670,as_published_rounded,revised_rounded,ca_tr-processed,Page!AC91,r12_ircc_processed_sep2026,Page!AC91
+Jamaica,2025-02,processed,11340,11335,as_published_rounded,revised_rounded,ca_tr-processed,Page!AC95,r12_ircc_processed_sep2026,Page!AC95
+People's Republic of China,2025-02,processed,29405,29400,as_published_rounded,revised_rounded,ca_tr-processed,Page!AC148,r12_ircc_processed_sep2026,Page!AC148
+Russia,2025-02,processed,1350,1345,as_published_rounded,revised_rounded,ca_tr-processed,Page!AC165,r12_ircc_processed_sep2026,Page!AC165
+Total,2025-02,processed,434710,434665,as_published_rounded,revised_rounded,ca_tr-processed,Page!AC7,r12_ircc_processed_sep2026,Page!AC7
+India,2025-03,processed,104130,104110,as_published_rounded,revised_rounded,ca_tr-processed,Page!AD90,r12_ircc_processed_sep2026,Page!AD90
+Jamaica,2025-03,processed,5760,5755,as_published_rounded,revised_rounded,ca_tr-processed,Page!AD95,r12_ircc_processed_sep2026,Page!AD95
+Madagascar,2025-03,processed,1270,1265,as_published_rounded,revised_rounded,ca_tr-processed,Page!AD117,r12_ircc_processed_sep2026,Page!AD117
+Philippines,2025-03,processed,15680,15675,as_published_rounded,revised_rounded,ca_tr-processed,Page!AD151,r12_ircc_processed_sep2026,Page!AD151
+Russia,2025-03,processed,1495,1490,as_published_rounded,revised_rounded,ca_tr-processed,Page!AD165,r12_ircc_processed_sep2026,Page!AD165
+Socialist Republic of Vietnam,2025-03,processed,7625,7620,as_published_rounded,revised_rounded,ca_tr-processed,Page!AD180,r12_ircc_processed_sep2026,Page!AD180
+Total,2025-03,processed,435595,435550,as_published_rounded,revised_rounded,ca_tr-processed,Page!AD7,r12_ircc_processed_sep2026,Page!AD7
+India,2025-04,processed,96780,96770,as_published_rounded,revised_rounded,ca_tr-processed,Page!AE90,r12_ircc_processed_sep2026,Page!AE90
+Total,2025-04,processed,362135,362110,as_published_rounded,revised_rounded,ca_tr-processed,Page!AE7,r12_ircc_processed_sep2026,Page!AE7
+Haiti,2025-05,processed,9615,9610,as_published_rounded,revised_rounded,ca_tr-processed,Page!AF84,r12_ircc_processed_sep2026,Page!AF84
+India,2025-05,processed,96600,96590,as_published_rounded,revised_rounded,ca_tr-processed,Page!AF90,r12_ircc_processed_sep2026,Page!AF90
+People's Republic of China,2025-05,processed,42690,42685,as_published_rounded,revised_rounded,ca_tr-processed,Page!AF148,r12_ircc_processed_sep2026,Page!AF148
+Socialist Republic of Vietnam,2025-05,processed,5510,5505,as_published_rounded,revised_rounded,ca_tr-processed,Page!AF180,r12_ircc_processed_sep2026,Page!AF180
+Total,2025-05,processed,389810,389780,as_published_rounded,revised_rounded,ca_tr-processed,Page!AF7,r12_ircc_processed_sep2026,Page!AF7
+Ukraine,2025-05,processed,8420,8415,as_published_rounded,revised_rounded,ca_tr-processed,Page!AF209,r12_ircc_processed_sep2026,Page!AF209
+Other*,2025-05,received,415,410,as_published_rounded,revised_rounded,ca_tr-intake,Page!AF222,r12_ircc_received_sep2026,Page!AF222
+Ghana,2025-06,processed,4210,4205,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG76,r12_ircc_processed_sep2026,Page!AG76
+India,2025-06,processed,87510,87500,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG90,r12_ircc_processed_sep2026,Page!AG90
+Malawi,2025-06,processed,95,90,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG118,r12_ircc_processed_sep2026,Page!AG118
+Mexico,2025-06,processed,11515,11510,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG126,r12_ircc_processed_sep2026,Page!AG126
+People's Republic of China,2025-06,processed,31795,31790,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG148,r12_ircc_processed_sep2026,Page!AG148
+Republic of South Africa,2025-06,processed,3475,3465,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG160,r12_ircc_processed_sep2026,Page!AG160
+Russia,2025-06,processed,1325,1320,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG165,r12_ircc_processed_sep2026,Page!AG165
+Total,2025-06,processed,331405,331365,as_published_rounded,revised_rounded,ca_tr-processed,Page!AG7,r12_ircc_processed_sep2026,Page!AG7
+India,2025-06,received,108560,108555,as_published_rounded,revised_rounded,ca_tr-intake,Page!AG90,r12_ircc_received_sep2026,Page!AG90
+Nigeria,2025-06,received,20560,20555,as_published_rounded,revised_rounded,ca_tr-intake,Page!AG140,r12_ircc_received_sep2026,Page!AG140
+Other*,2025-06,received,470,465,as_published_rounded,revised_rounded,ca_tr-intake,Page!AG222,r12_ircc_received_sep2026,Page!AG222
+People's Republic of China,2025-06,received,40700,40705,as_published_rounded,revised_rounded,ca_tr-intake,Page!AG148,r12_ircc_received_sep2026,Page!AG148
+Total,2025-06,received,380645,380640,as_published_rounded,revised_rounded,ca_tr-intake,Page!AG7,r12_ircc_received_sep2026,Page!AG7
+Tunisia,2025-06,received,2380,2375,as_published_rounded,revised_rounded,ca_tr-intake,Page!AG203,r12_ircc_received_sep2026,Page!AG203
+Ghana,2025-07,processed,5115,5110,as_published_rounded,revised_rounded,ca_tr-processed,Page!AH76,r12_ircc_processed_sep2026,Page!AH76
+India,2025-07,processed,82895,82880,as_published_rounded,revised_rounded,ca_tr-processed,Page!AH90,r12_ircc_processed_sep2026,Page!AH90
+Iran,2025-07,processed,8250,8245,as_published_rounded,revised_rounded,ca_tr-processed,Page!AH91,r12_ircc_processed_sep2026,Page!AH91
+Mauritius,2025-07,processed,1235,1225,as_published_rounded,revised_rounded,ca_tr-processed,Page!AH125,r12_ircc_processed_sep2026,Page!AH125
+Pakistan,2025-07,processed,11640,11635,as_published_rounded,revised_rounded,ca_tr-processed,Page!AH143,r12_ircc_processed_sep2026,Page!AH143
+Republic of South Africa,2025-07,processed,965,960,as_published_rounded,revised_rounded,ca_tr-processed,Page!AH160,r12_ircc_processed_sep2026,Page!AH160
+Total,2025-07,processed,475945,475900,as_published_rounded,revised_rounded,ca_tr-processed,Page!AH7,r12_ircc_processed_sep2026,Page!AH7
+Haiti,2025-07,received,7250,7245,as_published_rounded,revised_rounded,ca_tr-intake,Page!AH84,r12_ircc_received_sep2026,Page!AH84
+Hong Kong,2025-07,received,1385,1380,as_published_rounded,revised_rounded,ca_tr-intake,Page!AH87,r12_ircc_received_sep2026,Page!AH87
+India,2025-07,received,105830,105835,as_published_rounded,revised_rounded,ca_tr-intake,Page!AH90,r12_ircc_received_sep2026,Page!AH90
+Nigeria,2025-07,received,21450,21445,as_published_rounded,revised_rounded,ca_tr-intake,Page!AH140,r12_ircc_received_sep2026,Page!AH140
+Other*,2025-07,received,1050,1045,as_published_rounded,revised_rounded,ca_tr-intake,Page!AH222,r12_ircc_received_sep2026,Page!AH222
+People's Republic of China,2025-07,received,36365,36370,as_published_rounded,revised_rounded,ca_tr-intake,Page!AH148,r12_ircc_received_sep2026,Page!AH148
+Total,2025-07,received,381750,381745,as_published_rounded,revised_rounded,ca_tr-intake,Page!AH7,r12_ircc_received_sep2026,Page!AH7
+"Guinea, Republic of",2025-08,processed,2365,2360,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI82,r12_ircc_processed_sep2026,Page!AI82
+India,2025-08,processed,85585,85555,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI90,r12_ircc_processed_sep2026,Page!AI90
+Iran,2025-08,processed,9860,9855,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI91,r12_ircc_processed_sep2026,Page!AI91
+Jamaica,2025-08,processed,5280,5270,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI95,r12_ircc_processed_sep2026,Page!AI95
+Madagascar,2025-08,processed,725,720,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI117,r12_ircc_processed_sep2026,Page!AI117
+Mauritius,2025-08,processed,585,575,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI125,r12_ircc_processed_sep2026,Page!AI125
+Nigeria,2025-08,processed,18355,18350,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI140,r12_ircc_processed_sep2026,Page!AI140
+Pakistan,2025-08,processed,12145,12135,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI143,r12_ircc_processed_sep2026,Page!AI143
+People's Republic of China,2025-08,processed,35140,35135,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI148,r12_ircc_processed_sep2026,Page!AI148
+Republic of South Africa,2025-08,processed,1410,1395,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI160,r12_ircc_processed_sep2026,Page!AI160
+Total,2025-08,processed,393775,393655,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI7,r12_ircc_processed_sep2026,Page!AI7
+Zambia,2025-08,processed,430,420,as_published_rounded,revised_rounded,ca_tr-processed,Page!AI220,r12_ircc_processed_sep2026,Page!AI220
+Total,2025-08,received,329280,329275,as_published_rounded,revised_rounded,ca_tr-intake,Page!AI7,r12_ircc_received_sep2026,Page!AI7
+Angola,2025-09,processed,160,155,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ12,r12_ircc_processed_sep2026,Page!AJ12
+"Congo, Democratic Republic of the",2025-09,processed,6265,6260,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ46,r12_ircc_processed_sep2026,Page!AJ46
+France,2025-09,processed,3180,3175,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ71,r12_ircc_processed_sep2026,Page!AJ71
+India,2025-09,processed,87505,87480,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ90,r12_ircc_processed_sep2026,Page!AJ90
+Jamaica,2025-09,processed,3920,3915,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ95,r12_ircc_processed_sep2026,Page!AJ95
+Mauritius,2025-09,processed,500,495,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ125,r12_ircc_processed_sep2026,Page!AJ125
+Nigeria,2025-09,processed,23360,23355,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ140,r12_ircc_processed_sep2026,Page!AJ140
+People's Republic of China,2025-09,processed,32360,32355,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ148,r12_ircc_processed_sep2026,Page!AJ148
+Philippines,2025-09,processed,14675,14670,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ151,r12_ircc_processed_sep2026,Page!AJ151
+Republic of South Africa,2025-09,processed,945,935,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ160,r12_ircc_processed_sep2026,Page!AJ160
+Total,2025-09,processed,352060,351980,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ7,r12_ircc_processed_sep2026,Page!AJ7
+Turkey,2025-09,processed,2840,2835,as_published_rounded,revised_rounded,ca_tr-processed,Page!AJ204,r12_ircc_processed_sep2026,Page!AJ204
+Haiti,2025-09,received,5325,5320,as_published_rounded,revised_rounded,ca_tr-intake,Page!AJ84,r12_ircc_received_sep2026,Page!AJ84
+People's Republic of China,2025-09,received,32605,32610,as_published_rounded,revised_rounded,ca_tr-intake,Page!AJ148,r12_ircc_received_sep2026,Page!AJ148
+Senegal,2025-09,received,2370,2365,as_published_rounded,revised_rounded,ca_tr-intake,Page!AJ172,r12_ircc_received_sep2026,Page!AJ172
+Afghanistan,2025-10,processed,695,690,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK8,r12_ircc_processed_sep2026,Page!AK8
+Azerbaijan,2025-10,processed,575,570,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK19,r12_ircc_processed_sep2026,Page!AK19
+Bangladesh,2025-10,processed,7170,7165,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK22,r12_ircc_processed_sep2026,Page!AK22
+Burkina-Faso,2025-10,processed,1015,1010,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK35,r12_ircc_processed_sep2026,Page!AK35
+Colombia,2025-10,processed,7490,7485,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK43,r12_ircc_processed_sep2026,Page!AK43
+"Congo, Democratic Republic of the",2025-10,processed,8685,8680,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK46,r12_ircc_processed_sep2026,Page!AK46
+Haiti,2025-10,processed,4520,4515,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK84,r12_ircc_processed_sep2026,Page!AK84
+Hong Kong,2025-10,processed,1485,1480,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK87,r12_ircc_processed_sep2026,Page!AK87
+India,2025-10,processed,99890,99870,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK90,r12_ircc_processed_sep2026,Page!AK90
+Jamaica,2025-10,processed,4085,4080,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK95,r12_ircc_processed_sep2026,Page!AK95
+Mexico,2025-10,processed,10970,10965,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK126,r12_ircc_processed_sep2026,Page!AK126
+People's Republic of China,2025-10,processed,29095,29090,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK148,r12_ircc_processed_sep2026,Page!AK148
+Peru,2025-10,processed,2220,2215,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK150,r12_ircc_processed_sep2026,Page!AK150
+Philippines,2025-10,processed,13985,13975,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK151,r12_ircc_processed_sep2026,Page!AK151
+Republic of South Africa,2025-10,processed,945,935,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK160,r12_ircc_processed_sep2026,Page!AK160
+Total,2025-10,processed,358865,358765,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK7,r12_ircc_processed_sep2026,Page!AK7
+Tunisia,2025-10,processed,2155,2150,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK203,r12_ircc_processed_sep2026,Page!AK203
+Ukraine,2025-10,processed,10855,10850,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK209,r12_ircc_processed_sep2026,Page!AK209
+Zambia,2025-10,processed,110,105,as_published_rounded,revised_rounded,ca_tr-processed,Page!AK220,r12_ircc_processed_sep2026,Page!AK220
+Afghanistan,2025-10,received,520,525,as_published_rounded,revised_rounded,ca_tr-intake,Page!AK8,r12_ircc_received_sep2026,Page!AK8
+Bolivia,2025-10,received,185,180,as_published_rounded,revised_rounded,ca_tr-intake,Page!AK29,r12_ircc_received_sep2026,Page!AK29
+Other*,2025-10,received,515,510,as_published_rounded,revised_rounded,ca_tr-intake,Page!AK222,r12_ircc_received_sep2026,Page!AK222
+People's Republic of China,2025-10,received,28340,28345,as_published_rounded,revised_rounded,ca_tr-intake,Page!AK148,r12_ircc_received_sep2026,Page!AK148
+St. Kitts-Nevis,2025-10,received,40,35,as_published_rounded,revised_rounded,ca_tr-intake,Page!AK186,r12_ircc_received_sep2026,Page!AK186
+Total,2025-10,received,322340,322335,as_published_rounded,revised_rounded,ca_tr-intake,Page!AK7,r12_ircc_received_sep2026,Page!AK7
+Algeria,2025-11,processed,7935,7930,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL10,r12_ircc_processed_sep2026,Page!AL10
+Federal Republic of Cameroon,2025-11,processed,5345,5340,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL66,r12_ircc_processed_sep2026,Page!AL66
+Haiti,2025-11,processed,7820,7815,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL84,r12_ircc_processed_sep2026,Page!AL84
+India,2025-11,processed,101620,101580,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL90,r12_ircc_processed_sep2026,Page!AL90
+Jamaica,2025-11,processed,3950,3940,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL95,r12_ircc_processed_sep2026,Page!AL95
+Kenya,2025-11,processed,2335,2330,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL99,r12_ircc_processed_sep2026,Page!AL99
+Mexico,2025-11,processed,14600,14595,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL126,r12_ircc_processed_sep2026,Page!AL126
+Mozambique,2025-11,processed,65,60,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL132,r12_ircc_processed_sep2026,Page!AL132
+People's Republic of China,2025-11,processed,34560,34555,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL148,r12_ircc_processed_sep2026,Page!AL148
+Philippines,2025-11,processed,14790,14785,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL151,r12_ircc_processed_sep2026,Page!AL151
+Republic of South Africa,2025-11,processed,1000,990,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL160,r12_ircc_processed_sep2026,Page!AL160
+Total,2025-11,processed,369365,369250,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL7,r12_ircc_processed_sep2026,Page!AL7
+Turkey,2025-11,processed,2730,2725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL204,r12_ircc_processed_sep2026,Page!AL204
+Zimbabwe,2025-11,processed,840,835,as_published_rounded,revised_rounded,ca_tr-processed,Page!AL221,r12_ircc_processed_sep2026,Page!AL221
+India,2025-11,received,82570,82575,as_published_rounded,revised_rounded,ca_tr-intake,Page!AL90,r12_ircc_received_sep2026,Page!AL90
+Mexico,2025-11,received,14735,14740,as_published_rounded,revised_rounded,ca_tr-intake,Page!AL126,r12_ircc_received_sep2026,Page!AL126
+Nigeria,2025-11,received,19830,19825,as_published_rounded,revised_rounded,ca_tr-intake,Page!AL140,r12_ircc_received_sep2026,Page!AL140
+Other*,2025-11,received,340,330,as_published_rounded,revised_rounded,ca_tr-intake,Page!AL222,r12_ircc_received_sep2026,Page!AL222
+People's Republic of China,2025-11,received,29815,29820,as_published_rounded,revised_rounded,ca_tr-intake,Page!AL148,r12_ircc_received_sep2026,Page!AL148
+Philippines,2025-11,received,11070,11065,as_published_rounded,revised_rounded,ca_tr-intake,Page!AL151,r12_ircc_received_sep2026,Page!AL151
+Total,2025-11,received,313720,313710,as_published_rounded,revised_rounded,ca_tr-intake,Page!AL7,r12_ircc_received_sep2026,Page!AL7
+Azerbaijan,2025-12,processed,385,380,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM19,r12_ircc_processed_sep2026,Page!AM19
+Bangladesh,2025-12,processed,6910,6905,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM22,r12_ircc_processed_sep2026,Page!AM22
+Brazil,2025-12,processed,4330,4320,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM32,r12_ircc_processed_sep2026,Page!AM32
+Colombia,2025-12,processed,8520,8510,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM43,r12_ircc_processed_sep2026,Page!AM43
+"Congo, People's Republic of the",2025-12,processed,445,440,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM47,r12_ircc_processed_sep2026,Page!AM47
+Ghana,2025-12,processed,4590,4585,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM76,r12_ircc_processed_sep2026,Page!AM76
+India,2025-12,processed,94520,94475,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM90,r12_ircc_processed_sep2026,Page!AM90
+Iran,2025-12,processed,7410,7395,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM91,r12_ircc_processed_sep2026,Page!AM91
+Kenya,2025-12,processed,2315,2310,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM99,r12_ircc_processed_sep2026,Page!AM99
+Mexico,2025-12,processed,15805,15800,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM126,r12_ircc_processed_sep2026,Page!AM126
+Nepal,2025-12,processed,3880,3875,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM136,r12_ircc_processed_sep2026,Page!AM136
+Nigeria,2025-12,processed,17755,17745,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM140,r12_ircc_processed_sep2026,Page!AM140
+Pakistan,2025-12,processed,12740,12735,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM143,r12_ircc_processed_sep2026,Page!AM143
+People's Republic of China,2025-12,processed,28740,28735,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM148,r12_ircc_processed_sep2026,Page!AM148
+Philippines,2025-12,processed,12460,12450,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM151,r12_ircc_processed_sep2026,Page!AM151
+Republic of Indonesia,2025-12,processed,1225,1220,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM156,r12_ircc_processed_sep2026,Page!AM156
+Republic of South Africa,2025-12,processed,530,525,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM160,r12_ircc_processed_sep2026,Page!AM160
+Saudi Arabia,2025-12,processed,495,490,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM171,r12_ircc_processed_sep2026,Page!AM171
+Socialist Republic of Vietnam,2025-12,processed,5225,5220,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM180,r12_ircc_processed_sep2026,Page!AM180
+The Netherlands,2025-12,processed,105,100,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM198,r12_ircc_processed_sep2026,Page!AM198
+Total,2025-12,processed,332940,332770,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM7,r12_ircc_processed_sep2026,Page!AM7
+Ukraine,2025-12,processed,9575,9570,as_published_rounded,revised_rounded,ca_tr-processed,Page!AM209,r12_ircc_processed_sep2026,Page!AM209
+Belgium,2025-12,received,130,125,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM25,r12_ircc_received_sep2026,Page!AM25
+Haiti,2025-12,received,5115,5110,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM84,r12_ircc_received_sep2026,Page!AM84
+India,2025-12,received,87455,87440,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM90,r12_ircc_received_sep2026,Page!AM90
+Iran,2025-12,received,8055,8060,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM91,r12_ircc_received_sep2026,Page!AM91
+Kenya,2025-12,received,1985,1980,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM99,r12_ircc_received_sep2026,Page!AM99
+Philippines,2025-12,received,10720,10710,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM151,r12_ircc_received_sep2026,Page!AM151
+Socialist Republic of Vietnam,2025-12,received,4990,4985,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM180,r12_ircc_received_sep2026,Page!AM180
+Total,2025-12,received,307580,307540,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM7,r12_ircc_received_sep2026,Page!AM7
+United States of America,2025-12,received,1445,1440,as_published_rounded,revised_rounded,ca_tr-intake,Page!AM213,r12_ircc_received_sep2026,Page!AM213
+Algeria,2026-01,processed,7035,7030,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO10,r12_ircc_processed_sep2026,Page!AO10
+Bangladesh,2026-01,processed,6445,6440,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO22,r12_ircc_processed_sep2026,Page!AO22
+Colombia,2026-01,processed,9545,9540,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO43,r12_ircc_processed_sep2026,Page!AO43
+Dominica,2026-01,processed,120,115,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO56,r12_ircc_processed_sep2026,Page!AO56
+Eritrea,2026-01,processed,220,215,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO63,r12_ircc_processed_sep2026,Page!AO63
+Federal Republic of Cameroon,2026-01,processed,3475,3470,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO66,r12_ircc_processed_sep2026,Page!AO66
+Hong Kong,2026-01,processed,1425,1420,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO87,r12_ircc_processed_sep2026,Page!AO87
+India,2026-01,processed,133275,133200,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO90,r12_ircc_processed_sep2026,Page!AO90
+Iran,2026-01,processed,6965,6945,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO91,r12_ircc_processed_sep2026,Page!AO91
+Jamaica,2026-01,processed,3795,3790,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO95,r12_ircc_processed_sep2026,Page!AO95
+"Korea, Republic of",2026-01,processed,1575,1570,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO102,r12_ircc_processed_sep2026,Page!AO102
+"Mali, Republic of",2026-01,processed,415,410,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO121,r12_ircc_processed_sep2026,Page!AO121
+Mauritius,2026-01,processed,550,545,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO125,r12_ircc_processed_sep2026,Page!AO125
+Mexico,2026-01,processed,17945,17935,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO126,r12_ircc_processed_sep2026,Page!AO126
+Morocco,2026-01,processed,3135,3130,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO131,r12_ircc_processed_sep2026,Page!AO131
+Nigeria,2026-01,processed,16890,16885,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO140,r12_ircc_processed_sep2026,Page!AO140
+People's Republic of China,2026-01,processed,31625,31605,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO148,r12_ircc_processed_sep2026,Page!AO148
+Philippines,2026-01,processed,12370,12365,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO151,r12_ircc_processed_sep2026,Page!AO151
+Republic of Ivory Coast,2026-01,processed,1405,1400,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO158,r12_ircc_processed_sep2026,Page!AO158
+Socialist Republic of Vietnam,2026-01,processed,4890,4885,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO180,r12_ircc_processed_sep2026,Page!AO180
+Sri Lanka,2026-01,processed,2955,2950,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO185,r12_ircc_processed_sep2026,Page!AO185
+Total,2026-01,processed,378325,378110,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO7,r12_ircc_processed_sep2026,Page!AO7
+Tunisia,2026-01,processed,2415,2410,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO203,r12_ircc_processed_sep2026,Page!AO203
+Turkey,2026-01,processed,2595,2590,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO204,r12_ircc_processed_sep2026,Page!AO204
+Ukraine,2026-01,processed,11190,11185,as_published_rounded,revised_rounded,ca_tr-processed,Page!AO209,r12_ircc_processed_sep2026,Page!AO209
+Afghanistan,2026-01,received,520,515,as_published_rounded,revised_rounded,ca_tr-intake,Page!AO8,r12_ircc_received_sep2026,Page!AO8
+Colombia,2026-01,received,8610,8605,as_published_rounded,revised_rounded,ca_tr-intake,Page!AO43,r12_ircc_received_sep2026,Page!AO43
+India,2026-01,received,93200,93185,as_published_rounded,revised_rounded,ca_tr-intake,Page!AO90,r12_ircc_received_sep2026,Page!AO90
+Other*,2026-01,received,330,325,as_published_rounded,revised_rounded,ca_tr-intake,Page!AO222,r12_ircc_received_sep2026,Page!AO222
+Philippines,2026-01,received,13320,13315,as_published_rounded,revised_rounded,ca_tr-intake,Page!AO151,r12_ircc_received_sep2026,Page!AO151
+Thailand,2026-01,received,1275,1270,as_published_rounded,revised_rounded,ca_tr-intake,Page!AO197,r12_ircc_received_sep2026,Page!AO197
+Total,2026-01,received,341645,341615,as_published_rounded,revised_rounded,ca_tr-intake,Page!AO7,r12_ircc_received_sep2026,Page!AO7
+Algeria,2026-02,processed,7105,7095,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP10,r12_ircc_processed_sep2026,Page!AP10
+Australia,2026-02,processed,895,890,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP17,r12_ircc_processed_sep2026,Page!AP17
+Bangladesh,2026-02,processed,7425,7420,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP22,r12_ircc_processed_sep2026,Page!AP22
+Belgium,2026-02,processed,310,305,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP25,r12_ircc_processed_sep2026,Page!AP25
+Brazil,2026-02,processed,4075,4065,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP32,r12_ircc_processed_sep2026,Page!AP32
+Colombia,2026-02,processed,9995,9985,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP43,r12_ircc_processed_sep2026,Page!AP43
+"Congo, Democratic Republic of the",2026-02,processed,3600,3595,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP46,r12_ircc_processed_sep2026,Page!AP46
+El Salvador,2026-02,processed,810,805,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP61,r12_ircc_processed_sep2026,Page!AP61
+Federal Republic of Cameroon,2026-02,processed,3475,3470,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP66,r12_ircc_processed_sep2026,Page!AP66
+France,2026-02,processed,5270,5260,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP71,r12_ircc_processed_sep2026,Page!AP71
+Gambia,2026-02,processed,300,295,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP74,r12_ircc_processed_sep2026,Page!AP74
+"Guinea, Republic of",2026-02,processed,2715,2710,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP82,r12_ircc_processed_sep2026,Page!AP82
+Haiti,2026-02,processed,8345,8340,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP84,r12_ircc_processed_sep2026,Page!AP84
+Hong Kong,2026-02,processed,980,975,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP87,r12_ircc_processed_sep2026,Page!AP87
+India,2026-02,processed,133315,133200,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP90,r12_ircc_processed_sep2026,Page!AP90
+Iran,2026-02,processed,7010,6990,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP91,r12_ircc_processed_sep2026,Page!AP91
+Jamaica,2026-02,processed,5445,5435,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP95,r12_ircc_processed_sep2026,Page!AP95
+Kenya,2026-02,processed,3020,3015,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP99,r12_ircc_processed_sep2026,Page!AP99
+"Korea, Republic of",2026-02,processed,2460,2455,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP102,r12_ircc_processed_sep2026,Page!AP102
+Mexico,2026-02,processed,19770,19760,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP126,r12_ircc_processed_sep2026,Page!AP126
+Morocco,2026-02,processed,3585,3580,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP131,r12_ircc_processed_sep2026,Page!AP131
+Nigeria,2026-02,processed,23615,23600,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP140,r12_ircc_processed_sep2026,Page!AP140
+Pakistan,2026-02,processed,9740,9725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP143,r12_ircc_processed_sep2026,Page!AP143
+People's Republic of China,2026-02,processed,27825,27810,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP148,r12_ircc_processed_sep2026,Page!AP148
+Philippines,2026-02,processed,13300,13295,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP151,r12_ircc_processed_sep2026,Page!AP151
+Republic of Ireland,2026-02,processed,525,520,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP157,r12_ircc_processed_sep2026,Page!AP157
+Republic of Ivory Coast,2026-02,processed,2605,2600,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP158,r12_ircc_processed_sep2026,Page!AP158
+Republic of South Africa,2026-02,processed,950,930,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP160,r12_ircc_processed_sep2026,Page!AP160
+Romania,2026-02,processed,165,160,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP164,r12_ircc_processed_sep2026,Page!AP164
+Rwanda,2026-02,processed,1445,1440,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP166,r12_ircc_processed_sep2026,Page!AP166
+Saudi Arabia,2026-02,processed,675,670,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP171,r12_ircc_processed_sep2026,Page!AP171
+Senegal,2026-02,processed,3105,3100,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP172,r12_ircc_processed_sep2026,Page!AP172
+Socialist Republic of Vietnam,2026-02,processed,4900,4895,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP180,r12_ircc_processed_sep2026,Page!AP180
+"Togo, Republic of",2026-02,processed,940,935,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP200,r12_ircc_processed_sep2026,Page!AP200
+Total,2026-02,processed,420360,420000,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP7,r12_ircc_processed_sep2026,Page!AP7
+Tunisia,2026-02,processed,2750,2745,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP203,r12_ircc_processed_sep2026,Page!AP203
+Uganda,2026-02,processed,1560,1555,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP208,r12_ircc_processed_sep2026,Page!AP208
+Ukraine,2026-02,processed,16870,16860,as_published_rounded,revised_rounded,ca_tr-processed,Page!AP209,r12_ircc_processed_sep2026,Page!AP209
+"Bahama Islands, The",2026-02,received,145,140,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP20,r12_ircc_received_sep2026,Page!AP20
+Bangladesh,2026-02,received,6275,6280,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP22,r12_ircc_received_sep2026,Page!AP22
+Hong Kong,2026-02,received,1140,1135,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP87,r12_ircc_received_sep2026,Page!AP87
+India,2026-02,received,92220,92215,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP90,r12_ircc_received_sep2026,Page!AP90
+Iran,2026-02,received,16660,16665,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP91,r12_ircc_received_sep2026,Page!AP91
+Japan,2026-02,received,760,755,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP96,r12_ircc_received_sep2026,Page!AP96
+"Kosovo, Republic of",2026-02,received,165,160,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP103,r12_ircc_received_sep2026,Page!AP103
+Nepal,2026-02,received,3290,3295,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP136,r12_ircc_received_sep2026,Page!AP136
+Other*,2026-02,received,270,265,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP222,r12_ircc_received_sep2026,Page!AP222
+Philippines,2026-02,received,12005,12000,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP151,r12_ircc_received_sep2026,Page!AP151
+Total,2026-02,received,367510,367485,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP7,r12_ircc_received_sep2026,Page!AP7
+Tunisia,2026-02,received,2675,2670,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP203,r12_ircc_received_sep2026,Page!AP203
+Uganda,2026-02,received,1290,1285,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP208,r12_ircc_received_sep2026,Page!AP208
+Ukraine,2026-02,received,16520,16525,as_published_rounded,revised_rounded,ca_tr-intake,Page!AP209,r12_ircc_received_sep2026,Page!AP209
+Algeria,2026-03,processed,7375,7365,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ10,r12_ircc_processed_sep2026,Page!AQ10
+Angola,2026-03,processed,235,230,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ12,r12_ircc_processed_sep2026,Page!AQ12
+Bangladesh,2026-03,processed,7490,7485,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ22,r12_ircc_processed_sep2026,Page!AQ22
+Brazil,2026-03,processed,5250,5245,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ32,r12_ircc_processed_sep2026,Page!AQ32
+Chile,2026-03,processed,1140,1135,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ42,r12_ircc_processed_sep2026,Page!AQ42
+Colombia,2026-03,processed,11615,11610,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ43,r12_ircc_processed_sep2026,Page!AQ43
+"Congo, Democratic Republic of the",2026-03,processed,3455,3450,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ46,r12_ircc_processed_sep2026,Page!AQ46
+Egypt,2026-03,processed,2785,2780,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ60,r12_ircc_processed_sep2026,Page!AQ60
+France,2026-03,processed,6070,6065,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ71,r12_ircc_processed_sep2026,Page!AQ71
+Ghana,2026-03,processed,7720,7715,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ76,r12_ircc_processed_sep2026,Page!AQ76
+"Guinea, Republic of",2026-03,processed,2220,2215,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ82,r12_ircc_processed_sep2026,Page!AQ82
+Haiti,2026-03,processed,6500,6495,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ84,r12_ircc_processed_sep2026,Page!AQ84
+Hong Kong,2026-03,processed,1850,1845,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ87,r12_ircc_processed_sep2026,Page!AQ87
+India,2026-03,processed,111610,111500,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ90,r12_ircc_processed_sep2026,Page!AQ90
+Iran,2026-03,processed,5110,5100,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ91,r12_ircc_processed_sep2026,Page!AQ91
+Israel,2026-03,processed,645,640,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ93,r12_ircc_processed_sep2026,Page!AQ93
+Jamaica,2026-03,processed,5515,5510,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ95,r12_ircc_processed_sep2026,Page!AQ95
+Madagascar,2026-03,processed,455,450,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ117,r12_ircc_processed_sep2026,Page!AQ117
+Mauritius,2026-03,processed,590,585,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ125,r12_ircc_processed_sep2026,Page!AQ125
+Mexico,2026-03,processed,22030,22025,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ126,r12_ircc_processed_sep2026,Page!AQ126
+Morocco,2026-03,processed,3350,3345,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ131,r12_ircc_processed_sep2026,Page!AQ131
+Nigeria,2026-03,processed,20140,20120,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ140,r12_ircc_processed_sep2026,Page!AQ140
+Pakistan,2026-03,processed,9625,9600,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ143,r12_ircc_processed_sep2026,Page!AQ143
+People's Republic of China,2026-03,processed,34345,34330,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ148,r12_ircc_processed_sep2026,Page!AQ148
+Peoples Republic of Benin,2026-03,processed,475,470,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ149,r12_ircc_processed_sep2026,Page!AQ149
+Philippines,2026-03,processed,15255,15245,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ151,r12_ircc_processed_sep2026,Page!AQ151
+Republic of Ivory Coast,2026-03,processed,1855,1850,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ158,r12_ircc_processed_sep2026,Page!AQ158
+Republic of South Africa,2026-03,processed,1035,1015,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ160,r12_ircc_processed_sep2026,Page!AQ160
+Senegal,2026-03,processed,3720,3710,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ172,r12_ircc_processed_sep2026,Page!AQ172
+Socialist Republic of Vietnam,2026-03,processed,4900,4895,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ180,r12_ircc_processed_sep2026,Page!AQ180
+Sri Lanka,2026-03,processed,3695,3690,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ185,r12_ircc_processed_sep2026,Page!AQ185
+"Togo, Republic of",2026-03,processed,440,435,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ200,r12_ircc_processed_sep2026,Page!AQ200
+Total,2026-03,processed,422650,422265,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ7,r12_ircc_processed_sep2026,Page!AQ7
+Tunisia,2026-03,processed,3060,3055,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ203,r12_ircc_processed_sep2026,Page!AQ203
+Ukraine,2026-03,processed,28720,28695,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ209,r12_ircc_processed_sep2026,Page!AQ209
+United Kingdom and Overseas Territories,2026-03,processed,3520,3515,as_published_rounded,revised_rounded,ca_tr-processed,Page!AQ211,r12_ircc_processed_sep2026,Page!AQ211
+Algeria,2026-03,received,7920,7915,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ10,r12_ircc_received_sep2026,Page!AQ10
+Belgium,2026-03,received,285,280,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ25,r12_ircc_received_sep2026,Page!AQ25
+Bhutan,2026-03,received,180,185,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ28,r12_ircc_received_sep2026,Page!AQ28
+Egypt,2026-03,received,2410,2415,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ60,r12_ircc_received_sep2026,Page!AQ60
+Federal Republic of Cameroon,2026-03,received,4560,4555,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ66,r12_ircc_received_sep2026,Page!AQ66
+France,2026-03,received,4030,4025,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ71,r12_ircc_received_sep2026,Page!AQ71
+India,2026-03,received,105595,105590,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ90,r12_ircc_received_sep2026,Page!AQ90
+Israel,2026-03,received,445,450,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ93,r12_ircc_received_sep2026,Page!AQ93
+Jamaica,2026-03,received,6835,6840,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ95,r12_ircc_received_sep2026,Page!AQ95
+Japan,2026-03,received,4650,4645,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ96,r12_ircc_received_sep2026,Page!AQ96
+Mexico,2026-03,received,19375,19370,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ126,r12_ircc_received_sep2026,Page!AQ126
+Other*,2026-03,received,270,265,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ222,r12_ircc_received_sep2026,Page!AQ222
+Pakistan,2026-03,received,10220,10225,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ143,r12_ircc_received_sep2026,Page!AQ143
+People's Republic of China,2026-03,received,42285,42280,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ148,r12_ircc_received_sep2026,Page!AQ148
+Philippines,2026-03,received,14360,14350,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ151,r12_ircc_received_sep2026,Page!AQ151
+Republic of Ivory Coast,2026-03,received,2220,2215,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ158,r12_ircc_received_sep2026,Page!AQ158
+Russia,2026-03,received,3310,3305,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ165,r12_ircc_received_sep2026,Page!AQ165
+Socialist Republic of Vietnam,2026-03,received,5705,5700,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ180,r12_ircc_received_sep2026,Page!AQ180
+The Netherlands,2026-03,received,180,175,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ198,r12_ircc_received_sep2026,Page!AQ198
+Total,2026-03,received,473200,473125,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ7,r12_ircc_received_sep2026,Page!AQ7
+Tunisia,2026-03,received,3115,3120,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ203,r12_ircc_received_sep2026,Page!AQ203
+Turkey,2026-03,received,3805,3800,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ204,r12_ircc_received_sep2026,Page!AQ204
+United Kingdom and Overseas Territories,2026-03,received,2420,2415,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ211,r12_ircc_received_sep2026,Page!AQ211
+United States of America,2026-03,received,2060,2055,as_published_rounded,revised_rounded,ca_tr-intake,Page!AQ213,r12_ircc_received_sep2026,Page!AQ213
+Algeria,2026-04,processed,8305,8290,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR10,r12_ircc_processed_sep2026,Page!AR10
+Argentina,2026-04,processed,680,675,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR14,r12_ircc_processed_sep2026,Page!AR14
+"Bahama Islands, The",2026-04,processed,165,160,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR20,r12_ircc_processed_sep2026,Page!AR20
+Bangladesh,2026-04,processed,6610,6605,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR22,r12_ircc_processed_sep2026,Page!AR22
+Belarus,2026-04,processed,130,125,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR24,r12_ircc_processed_sep2026,Page!AR24
+Brazil,2026-04,processed,5410,5400,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR32,r12_ircc_processed_sep2026,Page!AR32
+Colombia,2026-04,processed,10360,10350,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR43,r12_ircc_processed_sep2026,Page!AR43
+"Congo, Democratic Republic of the",2026-04,processed,3385,3375,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR46,r12_ircc_processed_sep2026,Page!AR46
+Cuba,2026-04,processed,725,720,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR50,r12_ircc_processed_sep2026,Page!AR50
+Ecuador,2026-04,processed,1935,1930,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR59,r12_ircc_processed_sep2026,Page!AR59
+Federal Republic of Cameroon,2026-04,processed,4145,4140,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR66,r12_ircc_processed_sep2026,Page!AR66
+France,2026-04,processed,5570,5550,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR71,r12_ircc_processed_sep2026,Page!AR71
+Gabon Republic,2026-04,processed,100,95,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR73,r12_ircc_processed_sep2026,Page!AR73
+Ghana,2026-04,processed,6730,6725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR76,r12_ircc_processed_sep2026,Page!AR76
+"Guinea, Republic of",2026-04,processed,1850,1845,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR82,r12_ircc_processed_sep2026,Page!AR82
+Haiti,2026-04,processed,4650,4645,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR84,r12_ircc_processed_sep2026,Page!AR84
+Hong Kong,2026-04,processed,1785,1780,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR87,r12_ircc_processed_sep2026,Page!AR87
+India,2026-04,processed,116800,116630,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR90,r12_ircc_processed_sep2026,Page!AR90
+Iran,2026-04,processed,3610,3585,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR91,r12_ircc_processed_sep2026,Page!AR91
+Jamaica,2026-04,processed,6230,6225,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR95,r12_ircc_processed_sep2026,Page!AR95
+"Korea, Republic of",2026-04,processed,3385,3380,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR102,r12_ircc_processed_sep2026,Page!AR102
+Libya,2026-04,processed,205,200,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR111,r12_ircc_processed_sep2026,Page!AR111
+Mauritius,2026-04,processed,700,695,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR125,r12_ircc_processed_sep2026,Page!AR125
+Mexico,2026-04,processed,16860,16845,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR126,r12_ircc_processed_sep2026,Page!AR126
+"Mongolia, People's Republic of",2026-04,processed,395,390,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR129,r12_ircc_processed_sep2026,Page!AR129
+Morocco,2026-04,processed,4175,4165,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR131,r12_ircc_processed_sep2026,Page!AR131
+Nigeria,2026-04,processed,21605,21570,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR140,r12_ircc_processed_sep2026,Page!AR140
+Pakistan,2026-04,processed,11585,11570,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR143,r12_ircc_processed_sep2026,Page!AR143
+People's Republic of China,2026-04,processed,40490,40460,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR148,r12_ircc_processed_sep2026,Page!AR148
+Philippines,2026-04,processed,14335,14305,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR151,r12_ircc_processed_sep2026,Page!AR151
+Republic of Ivory Coast,2026-04,processed,2020,2015,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR158,r12_ircc_processed_sep2026,Page!AR158
+Republic of South Africa,2026-04,processed,1275,1250,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR160,r12_ircc_processed_sep2026,Page!AR160
+Rwanda,2026-04,processed,965,960,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR166,r12_ircc_processed_sep2026,Page!AR166
+Socialist Republic of Vietnam,2026-04,processed,6140,6135,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR180,r12_ircc_processed_sep2026,Page!AR180
+Sri Lanka,2026-04,processed,3120,3115,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR185,r12_ircc_processed_sep2026,Page!AR185
+Taiwan,2026-04,processed,990,985,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR195,r12_ircc_processed_sep2026,Page!AR195
+Total,2026-04,processed,432090,431505,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR7,r12_ircc_processed_sep2026,Page!AR7
+Tunisia,2026-04,processed,3190,3175,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR203,r12_ircc_processed_sep2026,Page!AR203
+Ukraine,2026-04,processed,35070,35040,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR209,r12_ircc_processed_sep2026,Page!AR209
+Venezuela,2026-04,processed,940,935,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR217,r12_ircc_processed_sep2026,Page!AR217
+Zimbabwe,2026-04,processed,625,620,as_published_rounded,revised_rounded,ca_tr-processed,Page!AR221,r12_ircc_processed_sep2026,Page!AR221
+Albania,2026-04,received,530,535,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR9,r12_ircc_received_sep2026,Page!AR9
+Algeria,2026-04,received,8185,8200,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR10,r12_ircc_received_sep2026,Page!AR10
+Bangladesh,2026-04,received,8295,8305,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR22,r12_ircc_received_sep2026,Page!AR22
+Brazil,2026-04,received,4770,4785,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR32,r12_ircc_received_sep2026,Page!AR32
+Chile,2026-04,received,870,875,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR42,r12_ircc_received_sep2026,Page!AR42
+Colombia,2026-04,received,11020,11030,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR43,r12_ircc_received_sep2026,Page!AR43
+"Congo, Democratic Republic of the",2026-04,received,4815,4830,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR46,r12_ircc_received_sep2026,Page!AR46
+Cuba,2026-04,received,855,860,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR50,r12_ircc_received_sep2026,Page!AR50
+Ecuador,2026-04,received,2170,2175,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR59,r12_ircc_received_sep2026,Page!AR59
+Egypt,2026-04,received,2645,2650,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR60,r12_ircc_received_sep2026,Page!AR60
+El Salvador,2026-04,received,760,755,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR61,r12_ircc_received_sep2026,Page!AR61
+Ethiopia,2026-04,received,1635,1640,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR65,r12_ircc_received_sep2026,Page!AR65
+Federal Republic of Cameroon,2026-04,received,4340,4350,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR66,r12_ircc_received_sep2026,Page!AR66
+France,2026-04,received,3565,3575,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR71,r12_ircc_received_sep2026,Page!AR71
+"Guinea, Republic of",2026-04,received,2000,2005,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR82,r12_ircc_received_sep2026,Page!AR82
+Guyana,2026-04,received,835,840,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR83,r12_ircc_received_sep2026,Page!AR83
+Haiti,2026-04,received,5235,5240,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR84,r12_ircc_received_sep2026,Page!AR84
+Honduras,2026-04,received,695,700,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR86,r12_ircc_received_sep2026,Page!AR86
+Hong Kong,2026-04,received,1280,1275,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR87,r12_ircc_received_sep2026,Page!AR87
+Hungary,2026-04,received,80,85,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR88,r12_ircc_received_sep2026,Page!AR88
+India,2026-04,received,105045,105185,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR90,r12_ircc_received_sep2026,Page!AR90
+Jamaica,2026-04,received,6620,6640,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR95,r12_ircc_received_sep2026,Page!AR95
+Japan,2026-04,received,3295,3300,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR96,r12_ircc_received_sep2026,Page!AR96
+Jordan,2026-04,received,1605,1610,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR97,r12_ircc_received_sep2026,Page!AR97
+"Korea, Republic of",2026-04,received,3075,3080,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR102,r12_ircc_received_sep2026,Page!AR102
+"Kosovo, Republic of",2026-04,received,140,145,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR103,r12_ircc_received_sep2026,Page!AR103
+Lebanon,2026-04,received,1745,1750,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR108,r12_ircc_received_sep2026,Page!AR108
+Malaysia,2026-04,received,990,995,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR119,r12_ircc_received_sep2026,Page!AR119
+"Mali, Republic of",2026-04,received,665,670,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR121,r12_ircc_received_sep2026,Page!AR121
+Mexico,2026-04,received,16315,16335,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR126,r12_ircc_received_sep2026,Page!AR126
+Morocco,2026-04,received,3900,3910,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR131,r12_ircc_received_sep2026,Page!AR131
+Nepal,2026-04,received,3560,3565,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR136,r12_ircc_received_sep2026,Page!AR136
+Nigeria,2026-04,received,20795,20870,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR140,r12_ircc_received_sep2026,Page!AR140
+Other*,2026-04,received,300,290,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR222,r12_ircc_received_sep2026,Page!AR222
+Pakistan,2026-04,received,12355,12365,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR143,r12_ircc_received_sep2026,Page!AR143
+People's Republic of China,2026-04,received,42790,42825,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR148,r12_ircc_received_sep2026,Page!AR148
+Peru,2026-04,received,3020,3025,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR150,r12_ircc_received_sep2026,Page!AR150
+Philippines,2026-04,received,12635,12670,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR151,r12_ircc_received_sep2026,Page!AR151
+Republic of Ivory Coast,2026-04,received,2035,2040,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR158,r12_ircc_received_sep2026,Page!AR158
+Romania,2026-04,received,115,120,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR164,r12_ircc_received_sep2026,Page!AR164
+Rwanda,2026-04,received,1040,1035,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR166,r12_ircc_received_sep2026,Page!AR166
+Senegal,2026-04,received,3365,3375,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR172,r12_ircc_received_sep2026,Page!AR172
+Socialist Republic of Vietnam,2026-04,received,5985,6005,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR180,r12_ircc_received_sep2026,Page!AR180
+"Somalia, Democratic Republic of",2026-04,received,100,105,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR182,r12_ircc_received_sep2026,Page!AR182
+Sri Lanka,2026-04,received,3465,3470,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR185,r12_ircc_received_sep2026,Page!AR185
+Sweden,2026-04,received,100,105,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR192,r12_ircc_received_sep2026,Page!AR192
+Switzerland,2026-04,received,200,205,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR193,r12_ircc_received_sep2026,Page!AR193
+Total,2026-04,received,396395,396980,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR7,r12_ircc_received_sep2026,Page!AR7
+Ukraine,2026-04,received,5645,5650,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR209,r12_ircc_received_sep2026,Page!AR209
+United Kingdom and Overseas Territories,2026-04,received,2610,2615,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR211,r12_ircc_received_sep2026,Page!AR211
+United States of America,2026-04,received,2115,2125,as_published_rounded,revised_rounded,ca_tr-intake,Page!AR213,r12_ircc_received_sep2026,Page!AR213
+Algeria,2026-05,processed,9750,9730,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS10,r12_ircc_processed_sep2026,Page!AS10
+Bangladesh,2026-05,processed,8505,8495,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS22,r12_ircc_processed_sep2026,Page!AS22
+Brazil,2026-05,processed,5530,5515,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS32,r12_ircc_processed_sep2026,Page!AS32
+Burundi,2026-05,processed,505,500,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS36,r12_ircc_processed_sep2026,Page!AS36
+Colombia,2026-05,processed,11780,11765,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS43,r12_ircc_processed_sep2026,Page!AS43
+"Congo, Democratic Republic of the",2026-05,processed,3725,3715,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS46,r12_ircc_processed_sep2026,Page!AS46
+Cuba,2026-05,processed,605,600,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS50,r12_ircc_processed_sep2026,Page!AS50
+Ethiopia,2026-05,processed,1700,1695,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS65,r12_ircc_processed_sep2026,Page!AS65
+Federal Republic of Cameroon,2026-05,processed,3965,3955,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS66,r12_ircc_processed_sep2026,Page!AS66
+France,2026-05,processed,4200,4195,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS71,r12_ircc_processed_sep2026,Page!AS71
+Ghana,2026-05,processed,8245,8235,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS76,r12_ircc_processed_sep2026,Page!AS76
+"Guinea, Republic of",2026-05,processed,1515,1510,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS82,r12_ircc_processed_sep2026,Page!AS82
+Haiti,2026-05,processed,4610,4605,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS84,r12_ircc_processed_sep2026,Page!AS84
+Hong Kong,2026-05,processed,1875,1865,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS87,r12_ircc_processed_sep2026,Page!AS87
+India,2026-05,processed,126800,126560,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS90,r12_ircc_processed_sep2026,Page!AS90
+Iran,2026-05,processed,4245,4240,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS91,r12_ircc_processed_sep2026,Page!AS91
+Jamaica,2026-05,processed,5725,5715,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS95,r12_ircc_processed_sep2026,Page!AS95
+Libya,2026-05,processed,215,210,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS111,r12_ircc_processed_sep2026,Page!AS111
+Madagascar,2026-05,processed,460,455,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS117,r12_ircc_processed_sep2026,Page!AS117
+Mauritius,2026-05,processed,430,425,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS125,r12_ircc_processed_sep2026,Page!AS125
+Mexico,2026-05,processed,15215,15205,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS126,r12_ircc_processed_sep2026,Page!AS126
+Morocco,2026-05,processed,3230,3215,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS131,r12_ircc_processed_sep2026,Page!AS131
+Myanmar (Burma),2026-05,processed,395,390,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS133,r12_ircc_processed_sep2026,Page!AS133
+Nepal,2026-05,processed,5045,5040,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS136,r12_ircc_processed_sep2026,Page!AS136
+Nigeria,2026-05,processed,20065,20035,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS140,r12_ircc_processed_sep2026,Page!AS140
+Pakistan,2026-05,processed,13660,13625,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS143,r12_ircc_processed_sep2026,Page!AS143
+People's Republic of China,2026-05,processed,40885,40855,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS148,r12_ircc_processed_sep2026,Page!AS148
+Philippines,2026-05,processed,13855,13835,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS151,r12_ircc_processed_sep2026,Page!AS151
+Republic of Ivory Coast,2026-05,processed,1880,1870,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS158,r12_ircc_processed_sep2026,Page!AS158
+Republic of South Africa,2026-05,processed,1290,1270,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS160,r12_ircc_processed_sep2026,Page!AS160
+Rwanda,2026-05,processed,1025,1015,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS166,r12_ircc_processed_sep2026,Page!AS166
+Senegal,2026-05,processed,4025,4015,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS172,r12_ircc_processed_sep2026,Page!AS172
+Socialist Republic of Vietnam,2026-05,processed,6225,6215,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS180,r12_ircc_processed_sep2026,Page!AS180
+Spain,2026-05,processed,690,685,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS184,r12_ircc_processed_sep2026,Page!AS184
+Sri Lanka,2026-05,processed,3530,3520,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS185,r12_ircc_processed_sep2026,Page!AS185
+Syria,2026-05,processed,615,610,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS194,r12_ircc_processed_sep2026,Page!AS194
+"Togo, Republic of",2026-05,processed,755,750,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS200,r12_ircc_processed_sep2026,Page!AS200
+Total,2026-05,processed,421965,421250,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS7,r12_ircc_processed_sep2026,Page!AS7
+Tunisia,2026-05,processed,3265,3260,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS203,r12_ircc_processed_sep2026,Page!AS203
+Turkey,2026-05,processed,3105,3100,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS204,r12_ircc_processed_sep2026,Page!AS204
+Ukraine,2026-05,processed,9890,9865,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS209,r12_ircc_processed_sep2026,Page!AS209
+United States of America,2026-05,processed,1800,1795,as_published_rounded,revised_rounded,ca_tr-processed,Page!AS213,r12_ircc_processed_sep2026,Page!AS213
+Algeria,2026-05,received,9060,9080,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS10,r12_ircc_received_sep2026,Page!AS10
+Angola,2026-05,received,190,195,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS12,r12_ircc_received_sep2026,Page!AS12
+"Bahama Islands, The",2026-05,received,205,210,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS20,r12_ircc_received_sep2026,Page!AS20
+Bangladesh,2026-05,received,10700,10720,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS22,r12_ircc_received_sep2026,Page!AS22
+Belarus,2026-05,received,115,120,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS24,r12_ircc_received_sep2026,Page!AS24
+Belgium,2026-05,received,280,285,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS25,r12_ircc_received_sep2026,Page!AS25
+Bosnia-Hercegovina,2026-05,received,175,180,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS30,r12_ircc_received_sep2026,Page!AS30
+Brazil,2026-05,received,5185,5205,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS32,r12_ircc_received_sep2026,Page!AS32
+Colombia,2026-05,received,11335,11345,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS43,r12_ircc_received_sep2026,Page!AS43
+"Congo, Democratic Republic of the",2026-05,received,4955,4970,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS46,r12_ircc_received_sep2026,Page!AS46
+"Congo, People's Republic of the",2026-05,received,415,420,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS47,r12_ircc_received_sep2026,Page!AS47
+Cuba,2026-05,received,900,905,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS50,r12_ircc_received_sep2026,Page!AS50
+Ecuador,2026-05,received,2250,2260,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS59,r12_ircc_received_sep2026,Page!AS59
+Egypt,2026-05,received,2865,2875,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS60,r12_ircc_received_sep2026,Page!AS60
+Ethiopia,2026-05,received,1725,1730,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS65,r12_ircc_received_sep2026,Page!AS65
+Federal Republic of Cameroon,2026-05,received,4560,4580,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS66,r12_ircc_received_sep2026,Page!AS66
+France,2026-05,received,4185,4195,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS71,r12_ircc_received_sep2026,Page!AS71
+Greece,2026-05,received,100,105,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS77,r12_ircc_received_sep2026,Page!AS77
+"Guinea, Republic of",2026-05,received,1975,1980,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS82,r12_ircc_received_sep2026,Page!AS82
+Haiti,2026-05,received,5250,5260,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS84,r12_ircc_received_sep2026,Page!AS84
+India,2026-05,received,122685,123010,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS90,r12_ircc_received_sep2026,Page!AS90
+Iran,2026-05,received,5735,5760,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS91,r12_ircc_received_sep2026,Page!AS91
+Jamaica,2026-05,received,6450,6465,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS95,r12_ircc_received_sep2026,Page!AS95
+Japan,2026-05,received,1375,1380,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS96,r12_ircc_received_sep2026,Page!AS96
+Jordan,2026-05,received,1530,1535,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS97,r12_ircc_received_sep2026,Page!AS97
+Kazakhstan,2026-05,received,560,565,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS98,r12_ircc_received_sep2026,Page!AS98
+"Korea, Republic of",2026-05,received,2900,2905,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS102,r12_ircc_received_sep2026,Page!AS102
+Mexico,2026-05,received,14555,14565,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS126,r12_ircc_received_sep2026,Page!AS126
+Morocco,2026-05,received,3780,3795,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS131,r12_ircc_received_sep2026,Page!AS131
+Myanmar (Burma),2026-05,received,470,475,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS133,r12_ircc_received_sep2026,Page!AS133
+Nepal,2026-05,received,4640,4660,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS136,r12_ircc_received_sep2026,Page!AS136
+Nigeria,2026-05,received,22785,22920,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS140,r12_ircc_received_sep2026,Page!AS140
+Other*,2026-05,received,455,450,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS222,r12_ircc_received_sep2026,Page!AS222
+Pakistan,2026-05,received,13305,13320,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS143,r12_ircc_received_sep2026,Page!AS143
+"Panama, Republic of",2026-05,received,230,235,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS145,r12_ircc_received_sep2026,Page!AS145
+People's Republic of China,2026-05,received,43515,43575,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS148,r12_ircc_received_sep2026,Page!AS148
+Peoples Republic of Benin,2026-05,received,585,590,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS149,r12_ircc_received_sep2026,Page!AS149
+Peru,2026-05,received,3030,3040,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS150,r12_ircc_received_sep2026,Page!AS150
+Philippines,2026-05,received,14760,14780,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS151,r12_ircc_received_sep2026,Page!AS151
+Republic of Ireland,2026-05,received,535,530,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS157,r12_ircc_received_sep2026,Page!AS157
+Republic of Ivory Coast,2026-05,received,2185,2200,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS158,r12_ircc_received_sep2026,Page!AS158
+Romania,2026-05,received,140,145,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS164,r12_ircc_received_sep2026,Page!AS164
+Russia,2026-05,received,1295,1300,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS165,r12_ircc_received_sep2026,Page!AS165
+Saudi Arabia,2026-05,received,1120,1125,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS171,r12_ircc_received_sep2026,Page!AS171
+Senegal,2026-05,received,3405,3415,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS172,r12_ircc_received_sep2026,Page!AS172
+Socialist Republic of Vietnam,2026-05,received,6295,6325,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS180,r12_ircc_received_sep2026,Page!AS180
+"Somalia, Democratic Republic of",2026-05,received,125,130,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS182,r12_ircc_received_sep2026,Page!AS182
+Spain,2026-05,received,720,725,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS184,r12_ircc_received_sep2026,Page!AS184
+Sri Lanka,2026-05,received,3870,3900,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS185,r12_ircc_received_sep2026,Page!AS185
+Syria,2026-05,received,695,700,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS194,r12_ircc_received_sep2026,Page!AS194
+"Togo, Republic of",2026-05,received,580,585,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS200,r12_ircc_received_sep2026,Page!AS200
+Total,2026-05,received,426265,427290,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS7,r12_ircc_received_sep2026,Page!AS7
+"Trinidad and Tobago, Republic of",2026-05,received,820,825,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS202,r12_ircc_received_sep2026,Page!AS202
+Tunisia,2026-05,received,3165,3180,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS203,r12_ircc_received_sep2026,Page!AS203
+Ukraine,2026-05,received,5375,5380,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS209,r12_ircc_received_sep2026,Page!AS209
+United States of America,2026-05,received,2610,2615,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS213,r12_ircc_received_sep2026,Page!AS213
+Venezuela,2026-05,received,1275,1280,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS217,r12_ircc_received_sep2026,Page!AS217
+Zambia,2026-05,received,200,205,as_published_rounded,revised_rounded,ca_tr-intake,Page!AS220,r12_ircc_received_sep2026,Page!AS220
+Algeria,2026-06,processed,8625,8600,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT10,r12_ircc_processed_sep2026,Page!AT10
+Argentina,2026-06,processed,565,560,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT14,r12_ircc_processed_sep2026,Page!AT14
+Australia,2026-06,processed,1490,1485,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT17,r12_ircc_processed_sep2026,Page!AT17
+Bangladesh,2026-06,processed,9560,9545,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT22,r12_ircc_processed_sep2026,Page!AT22
+Belgium,2026-06,processed,330,325,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT25,r12_ircc_processed_sep2026,Page!AT25
+Brazil,2026-06,processed,5080,5075,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT32,r12_ircc_processed_sep2026,Page!AT32
+Colombia,2026-06,processed,10680,10670,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT43,r12_ircc_processed_sep2026,Page!AT43
+"Congo, Democratic Republic of the",2026-06,processed,1180,1170,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT46,r12_ircc_processed_sep2026,Page!AT46
+Egypt,2026-06,processed,2480,2470,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT60,r12_ircc_processed_sep2026,Page!AT60
+Federal Republic of Cameroon,2026-06,processed,4735,4725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT66,r12_ircc_processed_sep2026,Page!AT66
+Federal Republic of Germany,2026-06,processed,1250,1245,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT67,r12_ircc_processed_sep2026,Page!AT67
+France,2026-06,processed,5420,5405,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT71,r12_ircc_processed_sep2026,Page!AT71
+Ghana,2026-06,processed,9575,9565,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT76,r12_ircc_processed_sep2026,Page!AT76
+Guatemala,2026-06,processed,3045,3040,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT80,r12_ircc_processed_sep2026,Page!AT80
+"Guinea, Republic of",2026-06,processed,2625,2620,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT82,r12_ircc_processed_sep2026,Page!AT82
+Guyana,2026-06,processed,1170,1165,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT83,r12_ircc_processed_sep2026,Page!AT83
+Haiti,2026-06,processed,4940,4935,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT84,r12_ircc_processed_sep2026,Page!AT84
+Honduras,2026-06,processed,740,735,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT86,r12_ircc_processed_sep2026,Page!AT86
+Hong Kong,2026-06,processed,1775,1770,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT87,r12_ircc_processed_sep2026,Page!AT87
+India,2026-06,processed,125920,125660,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT90,r12_ircc_processed_sep2026,Page!AT90
+Iran,2026-06,processed,4820,4790,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT91,r12_ircc_processed_sep2026,Page!AT91
+Iraq,2026-06,processed,790,785,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT92,r12_ircc_processed_sep2026,Page!AT92
+Israel,2026-06,processed,365,360,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT93,r12_ircc_processed_sep2026,Page!AT93
+Jamaica,2026-06,processed,7375,7365,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT95,r12_ircc_processed_sep2026,Page!AT95
+Jordan,2026-06,processed,1180,1175,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT97,r12_ircc_processed_sep2026,Page!AT97
+Kenya,2026-06,processed,2580,2575,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT99,r12_ircc_processed_sep2026,Page!AT99
+"Korea, Republic of",2026-06,processed,3335,3330,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT102,r12_ircc_processed_sep2026,Page!AT102
+Libya,2026-06,processed,280,275,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT111,r12_ircc_processed_sep2026,Page!AT111
+Madagascar,2026-06,processed,685,680,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT117,r12_ircc_processed_sep2026,Page!AT117
+Mauritius,2026-06,processed,860,850,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT125,r12_ircc_processed_sep2026,Page!AT125
+Mexico,2026-06,processed,13695,13675,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT126,r12_ircc_processed_sep2026,Page!AT126
+Morocco,2026-06,processed,4430,4415,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT131,r12_ircc_processed_sep2026,Page!AT131
+Nepal,2026-06,processed,4710,4705,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT136,r12_ircc_processed_sep2026,Page!AT136
+Nigeria,2026-06,processed,20315,20275,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT140,r12_ircc_processed_sep2026,Page!AT140
+Pakistan,2026-06,processed,11930,11885,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT143,r12_ircc_processed_sep2026,Page!AT143
+Palestinian Authority (Gaza/West Bank),2026-06,processed,620,615,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT144,r12_ircc_processed_sep2026,Page!AT144
+People's Republic of China,2026-06,processed,44195,44110,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT148,r12_ircc_processed_sep2026,Page!AT148
+Philippines,2026-06,processed,14695,14660,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT151,r12_ircc_processed_sep2026,Page!AT151
+Republic of Ivory Coast,2026-06,processed,2255,2250,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT158,r12_ircc_processed_sep2026,Page!AT158
+Republic of South Africa,2026-06,processed,1375,1345,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT160,r12_ircc_processed_sep2026,Page!AT160
+Romania,2026-06,processed,160,155,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT164,r12_ircc_processed_sep2026,Page!AT164
+Russia,2026-06,processed,2120,2105,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT165,r12_ircc_processed_sep2026,Page!AT165
+Rwanda,2026-06,processed,1160,1150,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT166,r12_ircc_processed_sep2026,Page!AT166
+Senegal,2026-06,processed,3410,3405,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT172,r12_ircc_processed_sep2026,Page!AT172
+"Serbia, Republic of",2026-06,processed,465,460,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT173,r12_ircc_processed_sep2026,Page!AT173
+Sint-Maarten,2026-06,processed,,0,suppressed_1_to_4,revised_rounded,ca_tr-processed,Page!AT177,r12_ircc_processed_sep2026,Page!AT177
+Socialist Republic of Vietnam,2026-06,processed,6415,6405,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT180,r12_ircc_processed_sep2026,Page!AT180
+"Somalia, Democratic Republic of",2026-06,processed,135,130,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT182,r12_ircc_processed_sep2026,Page!AT182
+Sri Lanka,2026-06,processed,3890,3880,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT185,r12_ircc_processed_sep2026,Page!AT185
+Thailand,2026-06,processed,1440,1435,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT197,r12_ircc_processed_sep2026,Page!AT197
+Total,2026-06,processed,434515,433570,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT7,r12_ircc_processed_sep2026,Page!AT7
+Tunisia,2026-06,processed,3030,3025,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT203,r12_ircc_processed_sep2026,Page!AT203
+Ukraine,2026-06,processed,15375,15340,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT209,r12_ircc_processed_sep2026,Page!AT209
+United Kingdom and Overseas Territories,2026-06,processed,2530,2525,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT211,r12_ircc_processed_sep2026,Page!AT211
+United States of America,2026-06,processed,3275,3265,as_published_rounded,revised_rounded,ca_tr-processed,Page!AT213,r12_ircc_processed_sep2026,Page!AT213
+Algeria,2026-06,received,8345,8340,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT10,r12_ircc_received_sep2026,Page!AT10
+Argentina,2026-06,received,560,565,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT14,r12_ircc_received_sep2026,Page!AT14
+Australia,2026-06,received,1290,1295,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT17,r12_ircc_received_sep2026,Page!AT17
+"Bahama Islands, The",2026-06,received,170,175,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT20,r12_ircc_received_sep2026,Page!AT20
+Bangladesh,2026-06,received,9120,9125,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT22,r12_ircc_received_sep2026,Page!AT22
+Barbados,2026-06,received,145,150,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT23,r12_ircc_received_sep2026,Page!AT23
+Central African Republic,2026-06,received,40,45,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT40,r12_ircc_received_sep2026,Page!AT40
+"Congo, Democratic Republic of the",2026-06,received,2385,2390,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT46,r12_ircc_received_sep2026,Page!AT46
+Eritrea,2026-06,received,235,240,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT63,r12_ircc_received_sep2026,Page!AT63
+Federal Republic of Cameroon,2026-06,received,4635,4640,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT66,r12_ircc_received_sep2026,Page!AT66
+France,2026-06,received,5810,5815,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT71,r12_ircc_received_sep2026,Page!AT71
+Ghana,2026-06,received,8770,8775,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT76,r12_ircc_received_sep2026,Page!AT76
+Haiti,2026-06,received,4875,4890,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT84,r12_ircc_received_sep2026,Page!AT84
+Hong Kong,2026-06,received,1310,1300,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT87,r12_ircc_received_sep2026,Page!AT87
+India,2026-06,received,109960,109895,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT90,r12_ircc_received_sep2026,Page!AT90
+Iran,2026-06,received,6270,6295,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT91,r12_ircc_received_sep2026,Page!AT91
+Jamaica,2026-06,received,5630,5625,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT95,r12_ircc_received_sep2026,Page!AT95
+Japan,2026-06,received,1095,1090,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT96,r12_ircc_received_sep2026,Page!AT96
+Kenya,2026-06,received,2745,2750,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT99,r12_ircc_received_sep2026,Page!AT99
+"Kosovo, Republic of",2026-06,received,95,100,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT103,r12_ircc_received_sep2026,Page!AT103
+Mauritius,2026-06,received,595,600,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT125,r12_ircc_received_sep2026,Page!AT125
+Nigeria,2026-06,received,21510,21520,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT140,r12_ircc_received_sep2026,Page!AT140
+Other*,2026-06,received,795,770,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT222,r12_ircc_received_sep2026,Page!AT222
+Pakistan,2026-06,received,14260,14265,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT143,r12_ircc_received_sep2026,Page!AT143
+People's Republic of China,2026-06,received,42995,43020,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT148,r12_ircc_received_sep2026,Page!AT148
+Philippines,2026-06,received,12795,12765,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT151,r12_ircc_received_sep2026,Page!AT151
+Rwanda,2026-06,received,1080,1075,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT166,r12_ircc_received_sep2026,Page!AT166
+Senegal,2026-06,received,4015,4020,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT172,r12_ircc_received_sep2026,Page!AT172
+Socialist Republic of Vietnam,2026-06,received,6065,6055,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT180,r12_ircc_received_sep2026,Page!AT180
+"Somalia, Democratic Republic of",2026-06,received,105,110,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT182,r12_ircc_received_sep2026,Page!AT182
+Sri Lanka,2026-06,received,3675,3680,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT185,r12_ircc_received_sep2026,Page!AT185
+"Togo, Republic of",2026-06,received,655,660,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT200,r12_ircc_received_sep2026,Page!AT200
+Total,2026-06,received,398540,398510,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT7,r12_ircc_received_sep2026,Page!AT7
+"Trinidad and Tobago, Republic of",2026-06,received,730,725,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT202,r12_ircc_received_sep2026,Page!AT202
+Tunisia,2026-06,received,2880,2885,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT203,r12_ircc_received_sep2026,Page!AT203
+Ukraine,2026-06,received,5695,5705,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT209,r12_ircc_received_sep2026,Page!AT209
+United Kingdom and Overseas Territories,2026-06,received,1895,1890,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT211,r12_ircc_received_sep2026,Page!AT211
+United States of America,2026-06,received,2655,2645,as_published_rounded,revised_rounded,ca_tr-intake,Page!AT213,r12_ircc_received_sep2026,Page!AT213
+Afghanistan,2026-07,processed,545,540,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU8,r12_ircc_processed_sep2026,Page!AU8
+Albania,2026-07,processed,465,460,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU9,r12_ircc_processed_sep2026,Page!AU9
+Algeria,2026-07,processed,7885,7850,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU10,r12_ircc_processed_sep2026,Page!AU10
+Azerbaijan,2026-07,processed,345,340,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU19,r12_ircc_processed_sep2026,Page!AU19
+Bangladesh,2026-07,processed,10710,10680,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU22,r12_ircc_processed_sep2026,Page!AU22
+Bosnia-Hercegovina,2026-07,processed,95,90,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU30,r12_ircc_processed_sep2026,Page!AU30
+Brazil,2026-07,processed,5305,5260,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU32,r12_ircc_processed_sep2026,Page!AU32
+Cambodia,2026-07,processed,345,335,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU37,r12_ircc_processed_sep2026,Page!AU37
+Colombia,2026-07,processed,10900,10840,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU43,r12_ircc_processed_sep2026,Page!AU43
+"Congo, Democratic Republic of the",2026-07,processed,1425,1420,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU46,r12_ircc_processed_sep2026,Page!AU46
+Costa Rica,2026-07,processed,485,475,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU48,r12_ircc_processed_sep2026,Page!AU48
+Cuba,2026-07,processed,765,760,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU50,r12_ircc_processed_sep2026,Page!AU50
+Dominican Republic,2026-07,processed,1875,1870,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU57,r12_ircc_processed_sep2026,Page!AU57
+Ecuador,2026-07,processed,2345,2330,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU59,r12_ircc_processed_sep2026,Page!AU59
+Egypt,2026-07,processed,2635,2620,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU60,r12_ircc_processed_sep2026,Page!AU60
+El Salvador,2026-07,processed,640,630,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU61,r12_ircc_processed_sep2026,Page!AU61
+Ethiopia,2026-07,processed,1745,1735,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU65,r12_ircc_processed_sep2026,Page!AU65
+Federal Republic of Cameroon,2026-07,processed,5075,5060,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU66,r12_ircc_processed_sep2026,Page!AU66
+Federal Republic of Germany,2026-07,processed,935,930,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU67,r12_ircc_processed_sep2026,Page!AU67
+Fiji,2026-07,processed,180,175,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU69,r12_ircc_processed_sep2026,Page!AU69
+France,2026-07,processed,5640,5630,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU71,r12_ircc_processed_sep2026,Page!AU71
+Gabon Republic,2026-07,processed,145,140,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU73,r12_ircc_processed_sep2026,Page!AU73
+Ghana,2026-07,processed,7530,7510,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU76,r12_ircc_processed_sep2026,Page!AU76
+Guatemala,2026-07,processed,2605,2600,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU80,r12_ircc_processed_sep2026,Page!AU80
+Haiti,2026-07,processed,5905,5895,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU84,r12_ircc_processed_sep2026,Page!AU84
+Honduras,2026-07,processed,730,725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU86,r12_ircc_processed_sep2026,Page!AU86
+Hong Kong,2026-07,processed,1555,1550,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU87,r12_ircc_processed_sep2026,Page!AU87
+India,2026-07,processed,104985,104745,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU90,r12_ircc_processed_sep2026,Page!AU90
+Iran,2026-07,processed,5380,5365,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU91,r12_ircc_processed_sep2026,Page!AU91
+Italy,2026-07,processed,605,600,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU94,r12_ircc_processed_sep2026,Page!AU94
+Jamaica,2026-07,processed,5475,5465,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU95,r12_ircc_processed_sep2026,Page!AU95
+Japan,2026-07,processed,1150,1145,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU96,r12_ircc_processed_sep2026,Page!AU96
+Jordan,2026-07,processed,1460,1455,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU97,r12_ircc_processed_sep2026,Page!AU97
+Kazakhstan,2026-07,processed,630,620,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU98,r12_ircc_processed_sep2026,Page!AU98
+Kenya,2026-07,processed,3010,3005,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU99,r12_ircc_processed_sep2026,Page!AU99
+Lebanon,2026-07,processed,1750,1745,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU108,r12_ircc_processed_sep2026,Page!AU108
+Malaysia,2026-07,processed,835,830,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU119,r12_ircc_processed_sep2026,Page!AU119
+Mauritania,2026-07,processed,165,160,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU124,r12_ircc_processed_sep2026,Page!AU124
+Mauritius,2026-07,processed,830,825,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU125,r12_ircc_processed_sep2026,Page!AU125
+Mexico,2026-07,processed,15090,15000,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU126,r12_ircc_processed_sep2026,Page!AU126
+Morocco,2026-07,processed,3940,3925,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU131,r12_ircc_processed_sep2026,Page!AU131
+Nepal,2026-07,processed,3540,3530,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU136,r12_ircc_processed_sep2026,Page!AU136
+Nigeria,2026-07,processed,19090,19020,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU140,r12_ircc_processed_sep2026,Page!AU140
+Pakistan,2026-07,processed,14815,14750,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU143,r12_ircc_processed_sep2026,Page!AU143
+People's Republic of China,2026-07,processed,42710,42505,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU148,r12_ircc_processed_sep2026,Page!AU148
+Peru,2026-07,processed,3710,3705,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU150,r12_ircc_processed_sep2026,Page!AU150
+Philippines,2026-07,processed,12860,12820,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU151,r12_ircc_processed_sep2026,Page!AU151
+Republic of Indonesia,2026-07,processed,1720,1710,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU156,r12_ircc_processed_sep2026,Page!AU156
+Republic of Ivory Coast,2026-07,processed,2595,2590,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU158,r12_ircc_processed_sep2026,Page!AU158
+Republic of South Africa,2026-07,processed,1565,1545,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU160,r12_ircc_processed_sep2026,Page!AU160
+Russia,2026-07,processed,2210,2165,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU165,r12_ircc_processed_sep2026,Page!AU165
+Saudi Arabia,2026-07,processed,1070,1060,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU171,r12_ircc_processed_sep2026,Page!AU171
+Senegal,2026-07,processed,3905,3890,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU172,r12_ircc_processed_sep2026,Page!AU172
+Socialist Republic of Vietnam,2026-07,processed,6195,6175,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU180,r12_ircc_processed_sep2026,Page!AU180
+Sri Lanka,2026-07,processed,4325,4320,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU185,r12_ircc_processed_sep2026,Page!AU185
+Syria,2026-07,processed,855,850,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU194,r12_ircc_processed_sep2026,Page!AU194
+Thailand,2026-07,processed,1025,1020,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU197,r12_ircc_processed_sep2026,Page!AU197
+"Togo, Republic of",2026-07,processed,435,430,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU200,r12_ircc_processed_sep2026,Page!AU200
+Total,2026-07,processed,408170,406710,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU7,r12_ircc_processed_sep2026,Page!AU7
+Tunisia,2026-07,processed,3115,3105,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU203,r12_ircc_processed_sep2026,Page!AU203
+Turkey,2026-07,processed,4060,4055,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU204,r12_ircc_processed_sep2026,Page!AU204
+Ukraine,2026-07,processed,16350,16290,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU209,r12_ircc_processed_sep2026,Page!AU209
+United Kingdom and Overseas Territories,2026-07,processed,1910,1905,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU211,r12_ircc_processed_sep2026,Page!AU211
+United Republic of Tanzania,2026-07,processed,670,665,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU212,r12_ircc_processed_sep2026,Page!AU212
+United States of America,2026-07,processed,2225,2215,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU213,r12_ircc_processed_sep2026,Page!AU213
+Venezuela,2026-07,processed,1170,1160,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU217,r12_ircc_processed_sep2026,Page!AU217
+Zimbabwe,2026-07,processed,990,985,as_published_rounded,revised_rounded,ca_tr-processed,Page!AU221,r12_ircc_processed_sep2026,Page!AU221
+Albania,2026-07,received,450,455,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU9,r12_ircc_received_sep2026,Page!AU9
+Algeria,2026-07,received,8170,8175,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU10,r12_ircc_received_sep2026,Page!AU10
+Austria,2026-07,received,55,60,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU18,r12_ircc_received_sep2026,Page!AU18
+Azerbaijan,2026-07,received,295,300,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU19,r12_ircc_received_sep2026,Page!AU19
+Bangladesh,2026-07,received,8625,8635,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU22,r12_ircc_received_sep2026,Page!AU22
+"Botswana, Republic of",2026-07,received,55,50,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU31,r12_ircc_received_sep2026,Page!AU31
+Brazil,2026-07,received,5365,5355,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU32,r12_ircc_received_sep2026,Page!AU32
+Burkina-Faso,2026-07,received,930,935,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU35,r12_ircc_received_sep2026,Page!AU35
+Burundi,2026-07,received,480,485,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU36,r12_ircc_received_sep2026,Page!AU36
+Chile,2026-07,received,720,725,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU42,r12_ircc_received_sep2026,Page!AU42
+Colombia,2026-07,received,9760,9755,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU43,r12_ircc_received_sep2026,Page!AU43
+"Congo, Democratic Republic of the",2026-07,received,2320,2335,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU46,r12_ircc_received_sep2026,Page!AU46
+Costa Rica,2026-07,received,485,480,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU48,r12_ircc_received_sep2026,Page!AU48
+Czech Republic,2026-07,received,125,130,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU53,r12_ircc_received_sep2026,Page!AU53
+Ethiopia,2026-07,received,1740,1745,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU65,r12_ircc_received_sep2026,Page!AU65
+Federal Republic of Cameroon,2026-07,received,4300,4310,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU66,r12_ircc_received_sep2026,Page!AU66
+France,2026-07,received,4825,4830,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU71,r12_ircc_received_sep2026,Page!AU71
+Georgia,2026-07,received,300,305,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU75,r12_ircc_received_sep2026,Page!AU75
+Ghana,2026-07,received,6320,6325,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU76,r12_ircc_received_sep2026,Page!AU76
+Greece,2026-07,received,130,125,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU77,r12_ircc_received_sep2026,Page!AU77
+"Guinea, Republic of",2026-07,received,2370,2375,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU82,r12_ircc_received_sep2026,Page!AU82
+Haiti,2026-07,received,4820,4855,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU84,r12_ircc_received_sep2026,Page!AU84
+Hungary,2026-07,received,80,85,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU88,r12_ircc_received_sep2026,Page!AU88
+Iceland,2026-07,received,25,20,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU89,r12_ircc_received_sep2026,Page!AU89
+India,2026-07,received,107135,107060,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU90,r12_ircc_received_sep2026,Page!AU90
+Iran,2026-07,received,6765,6780,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU91,r12_ircc_received_sep2026,Page!AU91
+Iraq,2026-07,received,555,560,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU92,r12_ircc_received_sep2026,Page!AU92
+Italy,2026-07,received,630,625,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU94,r12_ircc_received_sep2026,Page!AU94
+Japan,2026-07,received,805,800,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU96,r12_ircc_received_sep2026,Page!AU96
+Macao,2026-07,received,100,95,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU115,r12_ircc_received_sep2026,Page!AU115
+Malaysia,2026-07,received,580,575,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU119,r12_ircc_received_sep2026,Page!AU119
+"Mali, Republic of",2026-07,received,780,785,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU121,r12_ircc_received_sep2026,Page!AU121
+Mexico,2026-07,received,12145,12165,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU126,r12_ircc_received_sep2026,Page!AU126
+Morocco,2026-07,received,3525,3530,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU131,r12_ircc_received_sep2026,Page!AU131
+Nigeria,2026-07,received,21055,21085,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU140,r12_ircc_received_sep2026,Page!AU140
+Other*,2026-07,received,1110,1075,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU222,r12_ircc_received_sep2026,Page!AU222
+Pakistan,2026-07,received,13860,13855,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU143,r12_ircc_received_sep2026,Page!AU143
+Palestinian Authority (Gaza/West Bank),2026-07,received,565,570,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU144,r12_ircc_received_sep2026,Page!AU144
+People's Republic of China,2026-07,received,39945,40000,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU148,r12_ircc_received_sep2026,Page!AU148
+Philippines,2026-07,received,12560,12535,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU151,r12_ircc_received_sep2026,Page!AU151
+Poland,2026-07,received,145,150,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU152,r12_ircc_received_sep2026,Page!AU152
+Portugal,2026-07,received,230,225,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU153,r12_ircc_received_sep2026,Page!AU153
+Republic of Indonesia,2026-07,received,1260,1255,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU156,r12_ircc_received_sep2026,Page!AU156
+Republic of Ireland,2026-07,received,285,280,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU157,r12_ircc_received_sep2026,Page!AU157
+Republic of Ivory Coast,2026-07,received,2280,2285,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU158,r12_ircc_received_sep2026,Page!AU158
+Republic of Palau,2026-07,received,10,5,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU159,r12_ircc_received_sep2026,Page!AU159
+Republic of the Niger,2026-07,received,240,235,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU162,r12_ircc_received_sep2026,Page!AU162
+Romania,2026-07,received,140,145,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU164,r12_ircc_received_sep2026,Page!AU164
+Senegal,2026-07,received,4140,4150,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU172,r12_ircc_received_sep2026,Page!AU172
+"Serbia, Republic of",2026-07,received,265,260,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU173,r12_ircc_received_sep2026,Page!AU173
+Socialist Republic of Vietnam,2026-07,received,5770,5765,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU180,r12_ircc_received_sep2026,Page!AU180
+Spain,2026-07,received,400,405,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU184,r12_ircc_received_sep2026,Page!AU184
+Sri Lanka,2026-07,received,3685,3690,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU185,r12_ircc_received_sep2026,Page!AU185
+St. Lucia,2026-07,received,150,155,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU187,r12_ircc_received_sep2026,Page!AU187
+St. Vincent and the Grenadines,2026-07,received,125,120,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU188,r12_ircc_received_sep2026,Page!AU188
+Stateless,2026-07,received,175,170,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU189,r12_ircc_received_sep2026,Page!AU189
+Thailand,2026-07,received,1080,1075,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU197,r12_ircc_received_sep2026,Page!AU197
+Total,2026-07,received,379405,379500,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU7,r12_ircc_received_sep2026,Page!AU7
+Tunisia,2026-07,received,2510,2515,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU203,r12_ircc_received_sep2026,Page!AU203
+Turkey,2026-07,received,3135,3150,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU204,r12_ircc_received_sep2026,Page!AU204
+Uganda,2026-07,received,895,900,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU208,r12_ircc_received_sep2026,Page!AU208
+Ukraine,2026-07,received,5565,5585,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU209,r12_ircc_received_sep2026,Page!AU209
+United Republic of Tanzania,2026-07,received,450,455,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU212,r12_ircc_received_sep2026,Page!AU212
+United States of America,2026-07,received,2465,2440,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU213,r12_ircc_received_sep2026,Page!AU213
+"Yemen, Republic of",2026-07,received,320,325,as_published_rounded,revised_rounded,ca_tr-intake,Page!AU219,r12_ircc_received_sep2026,Page!AU219
+Algeria,2026-08,processed,8320,8300,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV10,r12_ircc_processed_sep2026,Page!AV10
+Angola,2026-08,processed,255,250,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV12,r12_ircc_processed_sep2026,Page!AV12
+Argentina,2026-08,processed,490,475,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV14,r12_ircc_processed_sep2026,Page!AV14
+Bangladesh,2026-08,processed,8975,8935,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV22,r12_ircc_processed_sep2026,Page!AV22
+Belgium,2026-08,processed,270,265,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV25,r12_ircc_processed_sep2026,Page!AV25
+Brazil,2026-08,processed,4815,4770,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV32,r12_ircc_processed_sep2026,Page!AV32
+Burundi,2026-08,processed,465,460,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV36,r12_ircc_processed_sep2026,Page!AV36
+Chile,2026-08,processed,1120,1115,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV42,r12_ircc_processed_sep2026,Page!AV42
+Colombia,2026-08,processed,10195,10120,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV43,r12_ircc_processed_sep2026,Page!AV43
+"Congo, Democratic Republic of the",2026-08,processed,1685,1675,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV46,r12_ircc_processed_sep2026,Page!AV46
+"Congo, People's Republic of the",2026-08,processed,400,395,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV47,r12_ircc_processed_sep2026,Page!AV47
+Cuba,2026-08,processed,845,835,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV50,r12_ircc_processed_sep2026,Page!AV50
+Czech Republic,2026-08,processed,180,175,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV53,r12_ircc_processed_sep2026,Page!AV53
+Dominican Republic,2026-08,processed,2050,2040,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV57,r12_ircc_processed_sep2026,Page!AV57
+Ecuador,2026-08,processed,1815,1805,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV59,r12_ircc_processed_sep2026,Page!AV59
+Egypt,2026-08,processed,1980,1970,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV60,r12_ircc_processed_sep2026,Page!AV60
+El Salvador,2026-08,processed,590,585,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV61,r12_ircc_processed_sep2026,Page!AV61
+Federal Republic of Cameroon,2026-08,processed,4295,4270,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV66,r12_ircc_processed_sep2026,Page!AV66
+Federal Republic of Germany,2026-08,processed,1010,1005,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV67,r12_ircc_processed_sep2026,Page!AV67
+France,2026-08,processed,4385,4340,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV71,r12_ircc_processed_sep2026,Page!AV71
+Georgia,2026-08,processed,295,290,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV75,r12_ircc_processed_sep2026,Page!AV75
+Ghana,2026-08,processed,7160,7130,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV76,r12_ircc_processed_sep2026,Page!AV76
+Guatemala,2026-08,processed,2355,2345,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV80,r12_ircc_processed_sep2026,Page!AV80
+"Guinea, Republic of",2026-08,processed,1690,1685,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV82,r12_ircc_processed_sep2026,Page!AV82
+Haiti,2026-08,processed,5520,5505,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV84,r12_ircc_processed_sep2026,Page!AV84
+Honduras,2026-08,processed,570,565,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV86,r12_ircc_processed_sep2026,Page!AV86
+Hong Kong,2026-08,processed,1630,1620,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV87,r12_ircc_processed_sep2026,Page!AV87
+India,2026-08,processed,108535,107895,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV90,r12_ircc_processed_sep2026,Page!AV90
+Iran,2026-08,processed,4900,4880,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV91,r12_ircc_processed_sep2026,Page!AV91
+Israel,2026-08,processed,315,310,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV93,r12_ircc_processed_sep2026,Page!AV93
+Italy,2026-08,processed,715,710,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV94,r12_ircc_processed_sep2026,Page!AV94
+Jamaica,2026-08,processed,5475,5455,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV95,r12_ircc_processed_sep2026,Page!AV95
+Japan,2026-08,processed,885,875,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV96,r12_ircc_processed_sep2026,Page!AV96
+Jordan,2026-08,processed,1425,1420,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV97,r12_ircc_processed_sep2026,Page!AV97
+Kazakhstan,2026-08,processed,470,460,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV98,r12_ircc_processed_sep2026,Page!AV98
+Kenya,2026-08,processed,2590,2580,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV99,r12_ircc_processed_sep2026,Page!AV99
+"Korea, Republic of",2026-08,processed,2735,2715,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV102,r12_ircc_processed_sep2026,Page!AV102
+"Kosovo, Republic of",2026-08,processed,95,90,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV103,r12_ircc_processed_sep2026,Page!AV103
+Lebanon,2026-08,processed,1670,1660,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV108,r12_ircc_processed_sep2026,Page!AV108
+Libya,2026-08,processed,295,290,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV111,r12_ircc_processed_sep2026,Page!AV111
+Macao,2026-08,processed,90,85,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV115,r12_ircc_processed_sep2026,Page!AV115
+Madagascar,2026-08,processed,615,610,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV117,r12_ircc_processed_sep2026,Page!AV117
+Malaysia,2026-08,processed,585,575,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV119,r12_ircc_processed_sep2026,Page!AV119
+"Mali, Republic of",2026-08,processed,955,950,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV121,r12_ircc_processed_sep2026,Page!AV121
+Mauritania,2026-08,processed,150,145,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV124,r12_ircc_processed_sep2026,Page!AV124
+Mauritius,2026-08,processed,645,640,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV125,r12_ircc_processed_sep2026,Page!AV125
+Mexico,2026-08,processed,14180,14060,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV126,r12_ircc_processed_sep2026,Page!AV126
+Morocco,2026-08,processed,3495,3475,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV131,r12_ircc_processed_sep2026,Page!AV131
+Nepal,2026-08,processed,3745,3725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV136,r12_ircc_processed_sep2026,Page!AV136
+New Zealand,2026-08,processed,400,395,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV138,r12_ircc_processed_sep2026,Page!AV138
+Nigeria,2026-08,processed,19050,18960,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV140,r12_ircc_processed_sep2026,Page!AV140
+Other*,2026-08,processed,735,730,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV222,r12_ircc_processed_sep2026,Page!AV222
+Pakistan,2026-08,processed,13095,13030,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV143,r12_ircc_processed_sep2026,Page!AV143
+People's Republic of China,2026-08,processed,38435,38210,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV148,r12_ircc_processed_sep2026,Page!AV148
+Peru,2026-08,processed,2805,2780,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV150,r12_ircc_processed_sep2026,Page!AV150
+Philippines,2026-08,processed,13960,13870,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV151,r12_ircc_processed_sep2026,Page!AV151
+Poland,2026-08,processed,195,190,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV152,r12_ircc_processed_sep2026,Page!AV152
+Republic of Indonesia,2026-08,processed,1070,1055,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV156,r12_ircc_processed_sep2026,Page!AV156
+Republic of Ivory Coast,2026-08,processed,2365,2350,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV158,r12_ircc_processed_sep2026,Page!AV158
+Republic of Palau,2026-08,processed,5,,as_published_rounded,suppressed_1_to_4,ca_tr-processed,Page!AV159,r12_ircc_processed_sep2026,Page!AV159
+Republic of South Africa,2026-08,processed,1405,1390,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV160,r12_ircc_processed_sep2026,Page!AV160
+Russia,2026-08,processed,1335,1325,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV165,r12_ircc_processed_sep2026,Page!AV165
+Rwanda,2026-08,processed,985,980,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV166,r12_ircc_processed_sep2026,Page!AV166
+Saudi Arabia,2026-08,processed,1060,1055,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV171,r12_ircc_processed_sep2026,Page!AV171
+Senegal,2026-08,processed,3735,3725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV172,r12_ircc_processed_sep2026,Page!AV172
+Socialist Republic of Vietnam,2026-08,processed,5450,5415,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV180,r12_ircc_processed_sep2026,Page!AV180
+Spain,2026-08,processed,455,445,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV184,r12_ircc_processed_sep2026,Page!AV184
+Sri Lanka,2026-08,processed,3900,3890,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV185,r12_ircc_processed_sep2026,Page!AV185
+Stateless,2026-08,processed,235,230,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV189,r12_ircc_processed_sep2026,Page!AV189
+Surinam,2026-08,processed,25,20,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV190,r12_ircc_processed_sep2026,Page!AV190
+Sweden,2026-08,processed,125,120,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV192,r12_ircc_processed_sep2026,Page!AV192
+Taiwan,2026-08,processed,720,705,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV195,r12_ircc_processed_sep2026,Page!AV195
+"Togo, Republic of",2026-08,processed,935,930,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV200,r12_ircc_processed_sep2026,Page!AV200
+Total,2026-08,processed,380505,378285,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV7,r12_ircc_processed_sep2026,Page!AV7
+"Trinidad and Tobago, Republic of",2026-08,processed,560,555,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV202,r12_ircc_processed_sep2026,Page!AV202
+Tunisia,2026-08,processed,2765,2725,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV203,r12_ircc_processed_sep2026,Page!AV203
+Turkey,2026-08,processed,3265,3260,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV204,r12_ircc_processed_sep2026,Page!AV204
+Uganda,2026-08,processed,700,695,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV208,r12_ircc_processed_sep2026,Page!AV208
+Ukraine,2026-08,processed,5555,5510,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV209,r12_ircc_processed_sep2026,Page!AV209
+United Kingdom and Overseas Territories,2026-08,processed,1835,1825,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV211,r12_ircc_processed_sep2026,Page!AV211
+United States of America,2026-08,processed,2270,2255,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV213,r12_ircc_processed_sep2026,Page!AV213
+Venezuela,2026-08,processed,1135,1105,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV217,r12_ircc_processed_sep2026,Page!AV217
+"Yemen, Republic of",2026-08,processed,315,310,as_published_rounded,revised_rounded,ca_tr-processed,Page!AV219,r12_ircc_processed_sep2026,Page!AV219
+Afghanistan,2026-08,received,465,470,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV8,r12_ircc_received_sep2026,Page!AV8
+Algeria,2026-08,received,7445,7455,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV10,r12_ircc_received_sep2026,Page!AV10
+Australia,2026-08,received,480,475,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV17,r12_ircc_received_sep2026,Page!AV17
+Austria,2026-08,received,30,25,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV18,r12_ircc_received_sep2026,Page!AV18
+Azerbaijan,2026-08,received,280,285,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV19,r12_ircc_received_sep2026,Page!AV19
+Bangladesh,2026-08,received,7495,7515,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV22,r12_ircc_received_sep2026,Page!AV22
+Brazil,2026-08,received,3875,3885,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV32,r12_ircc_received_sep2026,Page!AV32
+Burkina-Faso,2026-08,received,785,790,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV35,r12_ircc_received_sep2026,Page!AV35
+Cape Verde Islands,2026-08,received,5,,as_published_rounded,suppressed_1_to_4,ca_tr-intake,Page!AV38,r12_ircc_received_sep2026,Page!AV38
+Central African Republic,2026-08,received,50,45,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV40,r12_ircc_received_sep2026,Page!AV40
+Colombia,2026-08,received,8280,8295,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV43,r12_ircc_received_sep2026,Page!AV43
+"Congo, Democratic Republic of the",2026-08,received,2005,2030,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV46,r12_ircc_received_sep2026,Page!AV46
+Costa Rica,2026-08,received,565,560,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV48,r12_ircc_received_sep2026,Page!AV48
+Democratic Republic of Sudan,2026-08,received,400,405,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV54,r12_ircc_received_sep2026,Page!AV54
+Egypt,2026-08,received,2095,2100,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV60,r12_ircc_received_sep2026,Page!AV60
+Ethiopia,2026-08,received,1460,1465,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV65,r12_ircc_received_sep2026,Page!AV65
+Federal Republic of Cameroon,2026-08,received,3715,3725,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV66,r12_ircc_received_sep2026,Page!AV66
+Federal Republic of Germany,2026-08,received,590,595,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV67,r12_ircc_received_sep2026,Page!AV67
+France,2026-08,received,3270,3285,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV71,r12_ircc_received_sep2026,Page!AV71
+Georgia,2026-08,received,310,315,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV75,r12_ircc_received_sep2026,Page!AV75
+Ghana,2026-08,received,5100,5115,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV76,r12_ircc_received_sep2026,Page!AV76
+Grenada,2026-08,received,115,110,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV78,r12_ircc_received_sep2026,Page!AV78
+Guatemala,2026-08,received,2365,2375,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV80,r12_ircc_received_sep2026,Page!AV80
+"Guinea, Republic of",2026-08,received,2035,2045,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV82,r12_ircc_received_sep2026,Page!AV82
+Haiti,2026-08,received,4600,4630,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV84,r12_ircc_received_sep2026,Page!AV84
+Hong Kong,2026-08,received,855,860,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV87,r12_ircc_received_sep2026,Page!AV87
+Hungary,2026-08,received,75,70,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV88,r12_ircc_received_sep2026,Page!AV88
+Iceland,2026-08,received,15,10,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV89,r12_ircc_received_sep2026,Page!AV89
+India,2026-08,received,91095,91455,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV90,r12_ircc_received_sep2026,Page!AV90
+Iran,2026-08,received,7085,7115,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV91,r12_ircc_received_sep2026,Page!AV91
+Iraq,2026-08,received,555,560,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV92,r12_ircc_received_sep2026,Page!AV92
+Jamaica,2026-08,received,4155,4165,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV95,r12_ircc_received_sep2026,Page!AV95
+Kenya,2026-08,received,2315,2320,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV99,r12_ircc_received_sep2026,Page!AV99
+"Korea, Republic of",2026-08,received,1875,1885,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV102,r12_ircc_received_sep2026,Page!AV102
+"Kosovo, Republic of",2026-08,received,105,110,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV103,r12_ircc_received_sep2026,Page!AV103
+Lebanon,2026-08,received,1310,1315,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV108,r12_ircc_received_sep2026,Page!AV108
+Liberia,2026-08,received,185,190,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV110,r12_ircc_received_sep2026,Page!AV110
+Lithuania,2026-08,received,45,50,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV113,r12_ircc_received_sep2026,Page!AV113
+Macao,2026-08,received,80,75,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV115,r12_ircc_received_sep2026,Page!AV115
+Madagascar,2026-08,received,480,490,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV117,r12_ircc_received_sep2026,Page!AV117
+"Mali, Republic of",2026-08,received,645,650,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV121,r12_ircc_received_sep2026,Page!AV121
+Mexico,2026-08,received,10235,10265,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV126,r12_ircc_received_sep2026,Page!AV126
+Moldova,2026-08,received,70,65,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV127,r12_ircc_received_sep2026,Page!AV127
+Morocco,2026-08,received,3040,3045,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV131,r12_ircc_received_sep2026,Page!AV131
+Nepal,2026-08,received,3105,3115,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV136,r12_ircc_received_sep2026,Page!AV136
+New Zealand,2026-08,received,250,245,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV138,r12_ircc_received_sep2026,Page!AV138
+Nigeria,2026-08,received,16745,16795,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV140,r12_ircc_received_sep2026,Page!AV140
+Other*,2026-08,received,870,790,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV222,r12_ircc_received_sep2026,Page!AV222
+Pakistan,2026-08,received,12345,12355,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV143,r12_ircc_received_sep2026,Page!AV143
+Palestinian Authority (Gaza/West Bank),2026-08,received,455,450,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV144,r12_ircc_received_sep2026,Page!AV144
+People's Republic of China,2026-08,received,31495,31530,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV148,r12_ircc_received_sep2026,Page!AV148
+Peoples Republic of Benin,2026-08,received,490,495,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV149,r12_ircc_received_sep2026,Page!AV149
+Peru,2026-08,received,2555,2560,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV150,r12_ircc_received_sep2026,Page!AV150
+Philippines,2026-08,received,11520,11560,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV151,r12_ircc_received_sep2026,Page!AV151
+Poland,2026-08,received,140,135,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV152,r12_ircc_received_sep2026,Page!AV152
+Portugal,2026-08,received,180,185,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV153,r12_ircc_received_sep2026,Page!AV153
+Republic of Indonesia,2026-08,received,985,980,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV156,r12_ircc_received_sep2026,Page!AV156
+Republic of Ivory Coast,2026-08,received,1875,1895,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV158,r12_ircc_received_sep2026,Page!AV158
+Republic of the Niger,2026-08,received,195,200,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV162,r12_ircc_received_sep2026,Page!AV162
+Romania,2026-08,received,155,160,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV164,r12_ircc_received_sep2026,Page!AV164
+Russia,2026-08,received,1205,1215,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV165,r12_ircc_received_sep2026,Page!AV165
+Rwanda,2026-08,received,820,825,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV166,r12_ircc_received_sep2026,Page!AV166
+Saudi Arabia,2026-08,received,765,770,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV171,r12_ircc_received_sep2026,Page!AV171
+Senegal,2026-08,received,3420,3435,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV172,r12_ircc_received_sep2026,Page!AV172
+Socialist Republic of Vietnam,2026-08,received,4770,4765,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV180,r12_ircc_received_sep2026,Page!AV180
+"Somalia, Democratic Republic of",2026-08,received,80,85,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV182,r12_ircc_received_sep2026,Page!AV182
+Spain,2026-08,received,320,315,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV184,r12_ircc_received_sep2026,Page!AV184
+Sri Lanka,2026-08,received,3035,3050,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV185,r12_ircc_received_sep2026,Page!AV185
+St. Kitts-Nevis,2026-08,received,55,50,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV186,r12_ircc_received_sep2026,Page!AV186
+Syria,2026-08,received,495,505,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV194,r12_ircc_received_sep2026,Page!AV194
+Taiwan,2026-08,received,495,490,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV195,r12_ircc_received_sep2026,Page!AV195
+Total,2026-08,received,320380,321265,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV7,r12_ircc_received_sep2026,Page!AV7
+Tunisia,2026-08,received,2330,2335,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV203,r12_ircc_received_sep2026,Page!AV203
+Uganda,2026-08,received,825,830,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV208,r12_ircc_received_sep2026,Page!AV208
+Ukraine,2026-08,received,5370,5430,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV209,r12_ircc_received_sep2026,Page!AV209
+United Kingdom and Overseas Territories,2026-08,received,1280,1285,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV211,r12_ircc_received_sep2026,Page!AV211
+United States of America,2026-08,received,1750,1745,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV213,r12_ircc_received_sep2026,Page!AV213
+Venezuela,2026-08,received,1100,1105,as_published_rounded,revised_rounded,ca_tr-intake,Page!AV217,r12_ircc_received_sep2026,Page!AV217
