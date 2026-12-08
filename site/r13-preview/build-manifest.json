@@ -1,0 +1,13 @@
+{
+  "data_version": "2026.11.18-r12",
+  "ui_version": "4.8.0",
+  "offline_entry": "签证这笔钱-离线版.html",
+  "sha256": "da6734132c6e34f41b6d3a6dda1373de023e8943ef87a9f9b88b9e750f15e017",
+  "bytes": 63188501,
+  "index_bytes": 17299666,
+  "network_dependencies": [],
+  "build": "React 19 / D3 7 / Vite 6; bundled JS/CSS, lazy compressed evidence",
+  "research_version": "R13 research preview",
+  "release_status": "research_preview",
+  "historical_data_version": "2026.11.18-r12"
+}
