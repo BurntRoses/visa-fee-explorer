@@ -77,13 +77,14 @@ export function withYearRows(index:WorkbenchIndex,...parts:IndexTuple[][]):Workb
  return next.length?{...index,records:[...index.records,...next.flat()]}:index;
 }
 export function normalizeSelection(countries:string[],mode:WorkbenchState['regionMode'],members:string[]){const set=new Set(countries.filter(c=>!unknown(c)));if(mode==='aggregate'){if([...set].some(c=>members.includes(c))){members.forEach(c=>set.delete(c));set.add('SCH');}}else if(set.has('SCH')){set.delete('SCH');members.forEach(c=>set.add(c));}return [...set];}
-export const globalCountries=(index:WorkbenchIndex)=>normalizeSelection(index.entities.filter(e=>e.kind!=='unallocated').map(e=>e.code),'aggregate',index.schengenMembers);
+export const membersForYear=(index:WorkbenchIndex,year:number)=>index.schengenMembers.filter(code=>year>=2024||!(['BGR','ROU'].includes(code)) ).filter(code=>year>=2023||code!=='HRV');
+export const globalCountries=(index:WorkbenchIndex,year=index.initialYear??2025)=>normalizeSelection(index.entities.filter(e=>e.kind!=='unallocated').map(e=>e.code),'aggregate',membersForYear(index,year));
 export function hydrateState(index:WorkbenchIndex):WorkbenchState{
- const q=new URLSearchParams(location.hash.slice(1)),years=availableYears(index),all=globalCountries(index);
+ const q=new URLSearchParams(location.hash.slice(1)),years=availableYears(index),requested=Number(q.get('year')),year=years.includes(requested)?requested:years.at(-1)||2025,all=globalCountries(index,year);
  const codes=q.get('countries'),valid=new Set(index.entities.map(e=>e.code));
- const countries=codes===null||codes==='all'?all:normalizeSelection(codes.split(',').filter(c=>valid.has(c)),'aggregate',index.schengenMembers);
+ const countries=codes===null||codes==='all'?all:normalizeSelection(codes.split(',').filter(c=>valid.has(c)),'aggregate',membersForYear(index,year));
  const view=q.get('view') as WorkbenchState['view'],singleMode=q.get('singleMode') as WorkbenchState['singleMode'];
- const global=countries.length===all.length,year=Number(q.get('year')),speed=Number(q.get('playbackSpeed'));
+ const global=countries.length===all.length,speed=Number(q.get('playbackSpeed'));
  const focus=q.get('focusCountry'),focusCountry=focus&&countries.includes(focus)?focus:countries[0]||'CHN';
  return {...defaultState,countries,focusCountry,year:years.includes(year)?year:years.at(-1)||2025,
   view:['chord','single','sankey','compare','heatmap'].includes(view)?view:'chord',
@@ -100,13 +101,13 @@ export function stateUrl(s:WorkbenchState,global:boolean){
 }
 export function saveState(s:WorkbenchState,global:boolean){const hash=stateUrl(s,global);if(location.hash!==hash)history.replaceState(null,'',hash);}
 function displayCode(index:WorkbenchIndex,state:WorkbenchState){
- const members=new Set(index.schengenMembers);
+ const members=new Set(membersForYear(index,state.year));
  return (code:string)=>unknown(code)?'UNK':state.regionMode==='aggregate'&&members.has(code)?'SCH':code;
 }
 export function selectionTrend(index:WorkbenchIndex,state:WorkbenchState):YearSummary[]{
- const rename=displayCode(index,state),selected=new Set(normalizeSelection(state.countries,state.regionMode,index.schengenMembers));
  const focus=state.focusCountry||state.countries[0],groups=new Set(state.visaGroups);
  return byYear(index).years.map(year=>{
+  const rename=displayCode(index,{...state,year}),selected=new Set(normalizeSelection(state.countries,state.regionMode,membersForYear(index,year)));
   const receivers=new Set<string>();let total=0;
   for(const [,oi,di,gi,amount] of byYear(index).records.get(year)||[]){
    if(!groups.has(index.groups[gi]))continue;
@@ -122,8 +123,8 @@ export function selectionTrend(index:WorkbenchIndex,state:WorkbenchState):YearSu
   return {year,total,receivers:receivers.size};
  });
 }
-export function analyzeSelection(index:WorkbenchIndex,state:WorkbenchState,includePrevious=true):AnalysisResult{
- const selected=new Set(normalizeSelection(state.countries,state.regionMode,index.schengenMembers));
+export function analyzeSelection(index:WorkbenchIndex,state:WorkbenchState,_includePrevious=true):AnalysisResult{
+ const selected=new Set(normalizeSelection(state.countries,state.regionMode,membersForYear(index,state.year)));
  const rename=displayCode(index,state);
  const names=new Map(index.entities.map(e=>[e.code,e.name]));const edges=new Map<string,AnalysisEdge>();let internal=0,externalIn=0,externalOut=0,unallocated=0,globalTotal=0,rowCount=0;
  const allNodes=new Map<string,AnalysisNode>();const node=(code:string)=>{if(!allNodes.has(code))allNodes.set(code,{code,name:names.get(code)||code,incoming:0,outgoing:0,net:null,incomingKnown:false,outgoingKnown:false,unallocated:0,selected:selected.has(code)});return allNodes.get(code)!;};
@@ -139,11 +140,9 @@ export function analyzeSelection(index:WorkbenchIndex,state:WorkbenchState,inclu
  const rr=[...edges.values()].sort((a,b)=>b.amount-a.amount),displayNodes=new Map<string,AnalysisNode>();
  const dnode=(code:string)=>{if(!displayNodes.has(code))displayNodes.set(code,{...node(code),incoming:0,outgoing:0,net:null,incomingKnown:false,outgoingKnown:false,unallocated:0});return displayNodes.get(code)!;};
  selected.forEach(dnode);for(const e of rr){const a=dnode(e.origin),b=dnode(e.destination);a.outgoing+=e.amount;a.outgoingKnown=true;b.incoming+=e.amount;b.incomingKnown=true;if(e.origin==='UNK')b.unallocated+=e.amount;}
- for(const n of allNodes.values())n.net=n.incomingKnown&&n.outgoingKnown?n.incoming-n.outgoing:null;for(const n of displayNodes.values())n.net=n.incomingKnown&&n.outgoingKnown?n.incoming-n.outgoing:null;
  const categoryTotals=allGroups.map(group=>({group,name:groupNames[group],incoming:rr.filter(e=>e.destination===state.focusCountry).reduce((s,e)=>s+(e.groups[group]||0),0),outgoing:rr.filter(e=>e.origin===state.focusCountry).reduce((s,e)=>s+(e.groups[group]||0),0)}));
- const coverCodes=new Set([...selected].flatMap(c=>c==='SCH'?index.schengenMembers:[c]));
+ const coverCodes=new Set([...selected].flatMap(c=>c==='SCH'?membersForYear(index,state.year):[c]));
  const result:AnalysisResult={edges:rr,nodes:[...displayNodes.values()],entities:index.entities,countryTotals:[...selected].map(node),total:rr.reduce((s,e)=>s+e.amount,0),globalTotal,year:state.year,categoryTotals,coverage:(byYear(index).coverage.get(state.year)||[]).filter(r=>coverCodes.has(r.code)&&state.visaGroups.includes(r.visa_group as VisaGroup)),totals:{internal,externalIn,externalOut,unallocated,amount:rr.reduce((s,e)=>s+e.amount,0),rowCount,edgeCount:rr.length}};
- if(includePrevious){const otherYear=previousYear(index,state.year);if(otherYear!==undefined&&hasYear(index,otherYear)){result.previousNodes=analyzeSelection(index,{...state,year:otherYear},false).nodes;result.comparisonYear=otherYear;}}
  return result;
 }
 const chunkCache=new Map<string,Promise<any[]>>();
@@ -161,7 +160,7 @@ export async function loadCountryContext(index:WorkbenchIndex,code:string,retry=
  return contextCache.get(key)!;
 }
 function rowMatcher(index:WorkbenchIndex,state:WorkbenchState,route?:{origin:string;destination:string}){
- const norm=displayCode(index,state),selected=new Set(normalizeSelection(state.countries,state.regionMode,index.schengenMembers));
+ const norm=displayCode(index,state),selected=new Set(normalizeSelection(state.countries,state.regionMode,membersForYear(index,state.year)));
  return (r:any)=>{
   const a=norm(r.payer||r.origin),b=norm(r.receiver||r.destination);
   if(a===b||Number(r.year)!==state.year||!state.visaGroups.includes(r.display_group||r.visa_group))return false;
@@ -172,7 +171,7 @@ function rowMatcher(index:WorkbenchIndex,state:WorkbenchState,route?:{origin:str
 }
 export function rawMatches(r:any,index:WorkbenchIndex,state:WorkbenchState,route?:{origin:string;destination:string}){return rowMatcher(index,state,route)(r);}
 export async function selectedRows(index:WorkbenchIndex,state:WorkbenchState,route?:{origin:string;destination:string}){
- const members=index.schengenMembers;let codes: string[];
+ const members=membersForYear(index,state.year);let codes: string[];
  if(route)codes=route.destination==='SCH'?members:[route.destination];
  else if(state.flowScope==='internal')codes=state.countries.flatMap(c=>c==='SCH'?members:[c]);else codes=Object.keys(index.chunks).filter(k=>k.endsWith('-'+state.year)).map(k=>k.split('-')[0]);
  const chunks=await Promise.all([...new Set(codes)].map(c=>loadChunk(index,`${c}-${state.year}`)));return chunks.flat().filter(rowMatcher(index,state,route)).sort((a,b)=>b.amount_cny-a.amount_cny);

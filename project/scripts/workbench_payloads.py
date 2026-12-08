@@ -21,16 +21,17 @@ def workbench_payloads(index):
     latest = years[-1]
     codes = [entity['code'] for entity in index['entities']]
     members = set(index['schengenMembers'])
-    def display(i):
+    def display(i,year):
         code = codes[i]
         if code.startswith(('UNK', 'RAW_', 'OTHER', 'WORLD', 'TOTAL', 'UNALLOCATED')):
             return 'UNK'
-        return 'SCH' if code in members else code
+        joined={'HRV':2023,'BGR':2024,'ROU':2024}.get(code,0)
+        return 'SCH' if code in members and year>=joined else code
     trend = []
     for year, rows in sorted(by_year.items()):
         total, receivers = 0, set()
         for _, oi, di, _, amount, *_ in rows:
-            origin, destination = display(oi), display(di)
+            origin, destination = display(oi,year), display(di,year)
             if origin != destination:
                 total += amount
                 receivers.add(destination)

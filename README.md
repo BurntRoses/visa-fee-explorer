@@ -1,5 +1,7 @@
 # 签证费用流向工作台
 
+[R13 数据研究预览与审计报告](project/r13/README.md)提供在线预览及离线工作台。公开正式版本仍为 R12。
+
 **用可追溯的数据了解签证费用在国家和地区之间的流向。**
 
 [使用工作台](https://burntroses.github.io/visa-fee-explorer/) · [下载数据和来源](https://github.com/BurntRoses/visa-fee-explorer/releases/tag/source-archives-2026.11.18-r12) · [查看数据口径](project/docs/研究结论与模型.md)

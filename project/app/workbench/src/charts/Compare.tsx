@@ -13,7 +13,7 @@ export function ComparePlot(p:PlotProps&{order?:CompareOrder}){
  for(const n of data.filter(n=>n.code===OTHER)){const rest=(previous||[]).filter(x=>n.members.includes(x.code));if(rest.length)previousMap.set(OTHER,{...rest[0],code:OTHER,incoming:rest.reduce((s,n)=>s+n.incoming,0),outgoing:rest.reduce((s,n)=>s+n.outgoing,0)});}
  const labelWidth=mobile?81:185,rightWidth=mobile?68:140,plotWidth=w-labelWidth-rightWidth-24,half=plotWidth/2,zero=labelWidth+half,max=Math.max(...data.flatMap(n=>[n.incoming,n.outgoing,previousMap.get(n.code)?.incoming||0,previousMap.get(n.code)?.outgoing||0]),1),scale=half/max,rowH=Math.min(61,(h-95)/data.length),top=60;
  const barChange=(v:number,old:number|undefined)=>old===undefined?'':`，${comparisonYear?`${comparisonYear}年`:'对照年'}${money(old)}，${old>0?`${v>=old?'增长':'减少'}${fmt(Math.abs(v-old)/old*100,1)}%`:'对照值为零'}`;
- return <PlotFrame width={w} height={h} view="compare" title="各国签证费用收到与付出比较" description="绿色向左为政府收到，橙色向右为申请人付出。右侧为收到减付出。细条表示对照年，年份随当前数据提供。">
+ return <PlotFrame width={w} height={h} view="compare" title="各国签证费用收到与付出比较" description="绿色向左为政府收到，橙色向右为申请人付出。右侧为收到减付出。年度间覆盖范围不同。">
   <line x1={zero} x2={zero} y1="35" y2={top+rowH*data.length-12} stroke="#c4d1d6"/>
   <text x={zero-12} y="28" textAnchor="end" className="viz-legend-text" style={{fill:IN}}>政府收到</text><text x={zero+12} y="28" className="viz-legend-text" style={{fill:OUT}}>申请人付出</text><text x={w-8} y="28" textAnchor="end" className="viz-legend-text">收付差额</text>
   {data.map((n,i)=>{const y=top+i*rowH,old=previousMap.get(n.code),inWidth=n.incoming*scale,outWidth=n.outgoing*scale,barHeight=16,dim=!!events.highlight&&events.highlight!==n.code,name=fitLabel(shortName(n.code,n.name),labelWidth-15,14);return <g key={n.code} opacity={dim?.25:1}>

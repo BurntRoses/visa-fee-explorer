@@ -214,7 +214,13 @@ def main():
                     fee_known=False,quantity_known=False,quantity_context_known=False,
                     source_ids=sorted({s for r in rr for s in r['source_ids']}),
                     notes='历史财政收入叶科目自然年桥接；没有同口径付费申请数量或历史国籍分配。不同年度可识别叶科目组成见费用分项。'))
-    existing=json.loads((ROOT/'data/processed/flows.json').read_text())
+    # Check the independently produced upstream models before the final ledger exists.
+    inputs=sorted((ROOT/'data/estimates').glob('*_flows.json'))
+    assert any(p.name=='global_asia_me_europe_flows.json' for p in inputs)
+    existing=[r for p in inputs if p!=EST for r in json.loads(p.read_bytes())['flows']]
+    ledger=ROOT/'data/processed/flows.json'
+    if ledger.exists():
+        existing.extend(json.loads(ledger.read_bytes()))
     checks += [dict(check='no_existing_Canada_year_overlap',passed=not any(r['receiver']=='CAN' and r['year']<2024 and not r['id'].startswith('ca_hist_') for r in existing)),
                dict(check='calendar_scopes_stop_before_existing_2024',passed=all(r['year']<=2023 and r['payer']=='UNK' and r['quantity'] is None for r in flows)),
                dict(check='no_absent_component_backfilled',passed=all((r['year'],r['visa_type']) in lookup and (r['year']+1,r['visa_type']) in lookup for r in flows)),

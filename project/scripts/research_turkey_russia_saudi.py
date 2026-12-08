@@ -250,7 +250,8 @@ def main():
     parser=argparse.ArgumentParser();parser.add_argument('--refresh',action='store_true');parser.add_argument('--extract-pdfs',action='store_true');args=parser.parse_args()
     OUT.mkdir(parents=True,exist_ok=True)
     if args.refresh:refresh()
-    if args.extract_pdfs:extract_pdfs()
+    if args.extract_pdfs or any(not (OUT/name).exists() for name in ['tr_report_2024.txt','tr_report_2025.txt']):
+        extract_pdfs()
     sources=manifest();annual=russia();turkey();fees_policies();saudi();scenarios(annual);gaps()
     write_json('extraction_checks',CHECKS)
     report=dict(built_at=DATE,source_records=len(sources),checks=len(CHECKS),source_discrepancies=[c for c in CHECKS if not c['passed']],outputs=sorted(p.name for p in OUT.glob('*.csv')))

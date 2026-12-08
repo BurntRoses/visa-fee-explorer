@@ -277,10 +277,12 @@ def main():
     check('doi_218_source_country_buckets',len(country_rows)==218 and sorted(r['index'] for r in country_rows)==list(range(1,219)))
     display_path=RAW/'country_display_names_frozen.json'
     if not display_path.exists():
-        entities=json.loads((ROOT/'data/processed/entities.json').read_text())
-        display_path.write_text(json.dumps({x['code']:x['name'] for x in entities},ensure_ascii=False,indent=2)+'\n')
+        from build_dataset import entity, label
+        names={c.alpha_3:label(entity(c.alpha_3)) for c in pycountry.countries}
+        display_path.write_text(json.dumps(names,ensure_ascii=False,indent=2)+'\n')
     entity_names=json.loads(display_path.read_text())
     def country(raw):
+        if raw=='Y emen':return 'YEM'  # PDF text extraction splits the printed country name.
         if raw in ALIASES:return ALIASES[raw]
         try:return pycountry.countries.lookup(raw).alpha_3
         except LookupError:raise ValueError(('unmapped_country',raw))
@@ -406,8 +408,8 @@ def main():
               proxy_timing_multiplier_range=[.85,1.15] if y==2025 else None)))
     baseline_path=OUT/'pre_v7_nepal_baseline.json'
     if not baseline_path.exists():
-        rows=json.loads((ROOT/'data/processed/flows.json').read_text())
-        baseline=[r for r in rows if r.get('receiver')=='NPL']
+        from prior_model_inputs import old_edges
+        baseline=old_edges(ROOT,'NPL')
         check('baseline_old_tourist_model',len(baseline)==30 and all(r['method_id']=='game_npl_tourist_single_entry' for r in baseline))
         baseline_path.write_text(json.dumps(baseline,ensure_ascii=False,indent=2)+'\n')
     baseline=json.loads(baseline_path.read_text())

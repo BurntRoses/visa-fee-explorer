@@ -24,7 +24,7 @@ export function HeatmapPlot({graph,width:w,height:h,events}:PlotProps&{graph:Bil
  if(!sources.length)return <EmptyPlot title="当前范围没有可绘制的双边费用" detail="收付双方均有归属的记录才进入矩阵。"/>;
  const {top,left,side,axis}=heatmapLayout(w,h),cell=side/sources.length,maxAmount=Math.max(...graph.edges.filter(e=>e.origin!==OTHER&&e.destination!==OTHER).map(e=>e.amount),0),max=Math.max(maxAmount,1),font=cell<35?9:11;
  const axisName=(code:string,name:string)=>code===OTHER?'其余':shortName(code,name);
- return <PlotFrame width={w} height={h} view="heatmap" title="签证费用双边矩阵" description={`行是付款国籍，列是收款政府。两轴共用同一份排序，按收到加付出总额排列；对角线两侧为反向往来，各自保留实际金额。国籍未分配另列，灰蓝色为其余地区汇总，这两类不参与绿色色阶。0 表示已知免费，横杠表示金额未识别。共 ${sources.length} 行、${targets.length} 列。`}>
+ return <PlotFrame width={w} height={h} view="heatmap" title="签证费用双边矩阵" description={`行是付款国籍，列是收款政府。两轴共用同一份排序，按收到加付出总额排列；对角线两侧为反向往来，各自保留实际金额。国籍未分配另列，灰蓝色为其余地区汇总，这两类不参与绿色色阶。0 表示分项金额为零，横杠表示金额未识别。共 ${sources.length} 行、${targets.length} 列。`}>
   <defs><linearGradient id={`${gradientId}-scale`}><stop offset="0" stopColor={cellColor(0)}/><stop offset="1" stopColor={cellColor(1)}/></linearGradient></defs>
   <text x={left} y={mobile?22:24} className="viz-chart-title" fontSize={mobile?12:14}>付款国籍 ↓ · 收款政府 →</text>
   {targets.map((n,j)=>{
@@ -46,7 +46,7 @@ export function HeatmapPlot({graph,width:w,height:h,events}:PlotProps&{graph:Bil
      if(!e)return <g key={destination.code} aria-hidden="true" opacity={dim?.35:1}><rect x={x+1} y={y+1} width={cell-2} height={cell-2} rx="2" fill={i===j?'#e6ece9':'#f2f5f3'}/><text x={x+cell/2} y={y+cell/2+4} textAnchor="middle" fill="#718980" fontSize={font}>{i===j?'／':'—'}</text></g>;
      const value=e.amount,aggregated=origin.code===OTHER||destination.code===OTHER,t=intensity(Math.min(value,max),max),free=value===0;
      const text=cellLabel(value,cell,font),color=aggregated?'#d8e5eb':cellColor(t);
-     return <Mark key={destination.code} events={events} origin={origin.code} destination={destination.code} data-origin={origin.code} data-destination={destination.code} data-amount={value} data-free={free?'true':'false'} data-aggregate={aggregated?'true':undefined} members={bilateralMembers(origin,destination)} title={`${origin.name}申请人 → ${destination.name}政府`} amount={value} detail={free?'已知免费路线':aggregated?'汇总金额 · 点击查看成员':'点击查看费用与来源'} color={color} opacity={dim?.19:1}>
+     return <Mark key={destination.code} events={events} origin={origin.code} destination={destination.code} data-origin={origin.code} data-destination={destination.code} data-amount={value} data-zero-component={free?'true':'false'} data-aggregate={aggregated?'true':undefined} members={bilateralMembers(origin,destination)} title={`${origin.name}申请人 → ${destination.name}政府`} amount={value} detail={free?'分项金额为零；豁免条件见来源':aggregated?'汇总金额 · 点击查看成员':'点击查看费用与来源'} color={color} opacity={dim?.19:1}>
       <rect x={x+1} y={y+1} width={cell-2} height={cell-2} rx="2" fill={free?'white':color} stroke={free?'#5f9b83':'none'} strokeWidth={free?1:0} strokeDasharray={free?'3 2':undefined}/>
       <text x={x+cell/2} y={y+cell/2+4} textAnchor="middle" fontSize={font} fontWeight={free?600:500} fill={free?'#28775e':aggregated?'#355463':t>.54?'white':'#163e31'}>{text}</text>
      </Mark>;
@@ -55,7 +55,7 @@ export function HeatmapPlot({graph,width:w,height:h,events}:PlotProps&{graph:Bil
   })}
   <g transform={`translate(${left} ${top+side+17})`} data-scale-max={maxAmount} aria-label={`色阶上限 ${money(maxAmount)}`}>
    {maxAmount>0&&<><rect width={mobile?54:94} height="7" rx="3.5" fill={`url(#${gradientId}-scale)`}/><text x={mobile?61:102} y="7" className="viz-legend-text">{cellValue(maxAmount)}</text></>}
-   <text x={mobile||!maxAmount?0:157} y={mobile&&maxAmount?23:8} className="viz-legend-text" style={{fontSize:mobile?11:12}}>0 免费 · — 未识别{graph.others>0?' · 灰蓝 汇总':''}</text>
+   <text x={mobile||!maxAmount?0:157} y={mobile&&maxAmount?23:8} className="viz-legend-text" style={{fontSize:mobile?11:12}}>0 分项零值 · — 未识别{graph.others>0?' · 灰蓝 汇总':''}</text>
   </g>
  </PlotFrame>;
 }

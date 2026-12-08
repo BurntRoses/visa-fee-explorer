@@ -35,7 +35,20 @@ def stable(prefix, *args):
     return prefix + '_' + hashlib.sha256(json.dumps(args, ensure_ascii=False).encode()).hexdigest()[:16]
 
 def sources():
-    urls = json.loads((OUT / 'download_urls.json').read_text())
+    manifest = OUT / 'download_urls.json'
+    if manifest.exists():
+        urls = json.loads(manifest.read_text())
+    else:
+        registered = json.loads((ROOT / 'data/processed/sources.json').read_text())
+        records = [r for r in registered if r.get('package') == 'uk_canada']
+        if not records:
+            raise ValueError('Missing UK/Canada source register')
+        urls = {}
+        for record in records:
+            path = ROOT / record['local_path']
+            if hashlib.sha256(path.read_bytes()).hexdigest() != record['sha256']:
+                raise ValueError(f'Archived source differs from register: {path}')
+            urls[record['source_id']] = [path.parent.name, record['url']]
     urls.update({'uk_entry_clearance_jun2026':['uk',UK_URL], 'ca_visitor_v1':['canada',V1_URL],
                  'uk_statistics_index':['uk','https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables']})
     special = {'uk_entry_clearance_jun2026':'entry-clearance-jun2026.xlsx','ca_visitor_v1':'ircc-v1.xlsx',

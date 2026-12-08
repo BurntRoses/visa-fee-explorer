@@ -124,7 +124,7 @@ def archive_sources(download=False, extract=False):
         quality = 'official_indexed_excerpt' if excerpt else 'legal_reproduction' if name in ['ug_fees2021.pdf', 'br_fees2025_legal.html'] else 'official_primary'
         r = dict(source_id=sid(name), url=urls[name], final_url=urls[name], local_path=str(p.relative_to(ROOT)), sha256=hashlib.sha256(content).hexdigest(), bytes=len(content), content_type=mimetypes.guess_type(name)[0] or 'application/octet-stream', institution=institution, publisher=institution, title=title, destination=dest, retrieved_at=datetime.fromtimestamp(p.stat().st_mtime, timezone.utc).isoformat(), research_cutoff=CUTOFF, source_quality=quality, capture_method='search_service_indexed_excerpt' if excerpt else 'http_download_original', archive_status='excerpt_only_original_blocked' if excerpt else 'legal_reproduction_archived' if quality == 'legal_reproduction' else 'original_archived')
         txt = p.with_suffix('.txt')
-        if extract and p.suffix in ['.html', '.pdf']:
+        if (extract or not txt.exists()) and p.suffix in ['.html', '.pdf']:
             if p.suffix == '.pdf':
                 from pdfminer.high_level import extract_text
                 txt.write_text(extract_text(p))

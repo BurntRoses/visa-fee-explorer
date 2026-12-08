@@ -1,5 +1,5 @@
 import {createRoot} from 'react-dom/client';
-import Workbench from './Workbench';
+import Research from './Research';
 import {hydrateState,loadIndex,loadYear,withYearRows} from './data';
 
 function stylesReady(){
@@ -15,6 +15,6 @@ async function start(){
  const style=stylesReady();
  const [index]=await Promise.all([loadIndex(),style]),state=hydrateState(index);
  const requested=state.year===index.initialYear?index:withYearRows(index,await loadYear(index,state.year));
- createRoot(document.getElementById('root')!).render(<Workbench index={requested}/>);
+ createRoot(document.getElementById('root')!).render(<Research index={requested}/>);
 }
 start().catch(()=>{(window as Window&{showBootError?:()=>void}).showBootError?.();});

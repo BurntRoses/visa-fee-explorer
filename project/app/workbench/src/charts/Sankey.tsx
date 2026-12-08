@@ -19,7 +19,7 @@ export function SankeyPlot(p:PlotProps){
   const name=(code:string,side:'source'|'target')=>(side==='source'?sourceNodes:targetNodes).find(n=>n.code===code)!;
   return {graph,layout,labels:[...sourceLabels,...targetLabels],total:positive.reduce((sum,e)=>sum+e.amount,0),padding,left,right,name};
  },[analysis,state,w,h,mobile]);
- if(!data)return <EmptyPlot detail="所选范围暂无正金额费用流。已知免费方向可在热图中查看。"/>;
+ if(!data)return <EmptyPlot detail="所选范围暂无正金额费用流。零金额方向可在热图中查看。"/>;
  const linkGen=sankeyLinkHorizontal(),highlight=events.highlight,links=[...data.layout.links].sort((a:any,b:any)=>{
   const aa=!highlight||a.source.code===highlight||a.target.code===highlight,bb=!highlight||b.source.code===highlight||b.target.code===highlight;
   return aa!==bb?(aa?1:-1):b.value-a.value;

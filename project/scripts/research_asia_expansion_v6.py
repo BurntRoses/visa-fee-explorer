@@ -353,8 +353,8 @@ def main():
     # package can then be rebuilt even after a future integration replaces it.
     baseline_path=OUT/'r9_indonesia_baseline.json'
     if not baseline_path.exists():
-        ledger=json.loads((ROOT/'data/processed/flows.json').read_text())
-        baseline=[r for r in ledger if r.get('receiver')=='IDN']
+        from prior_model_inputs import old_edges
+        baseline=old_edges(ROOT,'IDN')
         check('baseline_is_expected_VOA_model',len(baseline)==2 and all(r['method_id']=='game_idn_voa_model' for r in baseline))
         baseline_path.write_text(json.dumps(baseline,ensure_ascii=False,indent=2)+'\n')
     baseline=json.loads(baseline_path.read_text())

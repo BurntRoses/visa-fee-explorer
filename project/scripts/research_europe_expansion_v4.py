@@ -220,7 +220,7 @@ class Research:
         # Identical frozen original already registered by the r7 package.
         source = next(s for s in json.loads((ROOT / 'data/research/global_asia_me_europe/sources.json').read_text())
                       if s['source_id'] == 'game_irl_nationalities')
-        assert hashlib.sha256((RAW / 'irl_nationality.csv').read_bytes()).hexdigest() == source['sha256']
+        assert hashlib.sha256((ROOT / source['local_path']).read_bytes()).hexdigest() == source['sha256']
         self.sources.append(source)
         sid = source['source_id']
         meta = self.source('irl_nationality_metadata', 'irl_nationality_resource.html',
@@ -240,7 +240,7 @@ class Research:
         assert 'payment completed' in mt and 'Appeal Granted' in mt and '1st instance' in mt
         monthly_text = BeautifulSoup((RAW / 'irl_month_resource.html').read_bytes(), 'html.parser').get_text(' ', strip=True)
         assert '1 to 5' in monthly_text and 'payment completed' in monthly_text
-        rows = list(csv.DictReader((RAW / 'irl_nationality.csv').open(encoding='cp1252')))
+        rows = list(csv.DictReader((ROOT / source['local_path']).open(encoding='cp1252')))
         mrows = list(csv.DictReader((RAW / 'irl_month.csv').open(encoding='cp1252')))
         assert len(rows) == 1038 and len(mrows) == 60
         assert {r['Last Updated'] for r in rows + mrows} == {'30/09/2026'}
